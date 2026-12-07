@@ -3,40 +3,44 @@
 const ss=window.speechSynthesis;if(!ss)return;
 const nativeSpeak=ss.speak.bind(ss),nativeCancel=ss.cancel.bind(ss);
 const prefix="ea-live-";const get=(k,d="")=>localStorage.getItem(prefix+k)||d;
-let queue=[],active=null,epoch=0,ctx=null,source=null,controller=null;
+let queue=[],active=null,epoch=0,ctx=null,session=null,turn=null,sources=new Set(),cache=new Map(),cacheBytes=0;
 function emit(u,type){try{u.dispatchEvent(new Event(type))}catch(_){}}
-function cancel(){epoch++;queue=[];active=null;controller?.abort();controller=null;try{source?.stop()}catch(_){}source=null;nativeCancel()}
-async function read(text,lang,rate,signal){
- const key=get("key");if(!key)throw Error("กรุณาตั้งค่า API Key");
- const response=await fetch("https://generativelanguage.googleapis.com/v1alpha/auth_tokens",{method:"POST",headers:{"Content-Type":"application/json","x-goog-api-key":key},body:JSON.stringify({uses:1,expireTime:new Date(Date.now()+120000).toISOString(),newSessionExpireTime:new Date(Date.now()+60000).toISOString()}),signal});
- if(!response.ok)throw Error("Live HTTP "+response.status);
- const token=await response.json();if(!token.name)throw Error("ไม่พบ Live token");
- return new Promise((resolve,reject)=>{
- const ws=new WebSocket("wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1alpha.GenerativeService.BidiGenerateContentConstrained?access_token="+encodeURIComponent(token.name));
- let done=false,parts=[],sampleRate=24000,chain=Promise.resolve();
- const finish=(err)=>{if(done)return;done=true;clearTimeout(timer);signal.removeEventListener("abort",abort);ws.close();if(err)return reject(err);if(!parts.length)return reject(Error("ไม่มีเสียง"));resolve({parts,sampleRate})};
- const abort=()=>finish(Error("cancelled"));const timer=setTimeout(()=>finish(Error("Live timeout")),25000);signal.addEventListener("abort",abort,{once:true});if(signal.aborted)return abort();
- ws.onopen=()=>ws.send(JSON.stringify({setup:{model:"models/"+get("model","gemini-3.1-flash-live-preview").replace(/^models\//,""),generationConfig:{responseModalities:["AUDIO"],speechConfig:{voiceConfig:{prebuiltVoiceConfig:{voiceName:get("voice","Kore")}}}},systemInstruction:{parts:[{text:"Read only the supplied JSON text value verbatim. Never add words, explanations or greetings. Language: "+lang+". English accent: "+get("accent","American")+". Speak clearly for language learners."}]}}}));
- ws.onmessage=e=>{chain=chain.then(async()=>{if(done)return;const m=JSON.parse(typeof e.data==="string"?e.data:await e.data.text());if(m.error)return finish(Error(m.error.message||"Live error"));if(m.setupComplete)ws.send(JSON.stringify({realtimeInput:{text:JSON.stringify({text})}}));const c=m.serverContent;if(c){for(const p of c.modelTurn?.parts||[]){if(p.inlineData?.data&&/audio/i.test(p.inlineData.mimeType||"")){sampleRate=Number(p.inlineData.mimeType.match(/rate=(\d+)/)?.[1])||24000;parts.push(Uint8Array.from(atob(p.inlineData.data),x=>x.charCodeAt(0)))}}if(c.turnComplete)finish()}}).catch(finish)};
- ws.onerror=()=>finish(Error("Live connection failed"));ws.onclose=()=>finish(Error("Live closed"));
- });
+function closeSession(){const old=session;session=null;if(old){clearTimeout(old.idle);old.abort.abort();try{old.ws?.close()}catch(_){}old.fail?.(Error("Live closed"))}}
+function cancel(){epoch++;queue=[];active=null;if(turn){turn.fail(Error("cancelled"));closeSession()}for(const s of sources){try{s.stop()}catch(_){}}sources.clear();nativeCancel()}
+function signature(){return JSON.stringify([get("model","gemini-3.1-flash-live-preview"),get("voice","Kore"),get("accent","American")])}
+function remember(k,parts){const size=parts.reduce((n,p)=>n+p.bytes.length,0);if(size>2000000||cache.has(k))return;while(cache.size>=100||cacheBytes+size>12000000){const first=cache.keys().next().value;if(first===undefined)break;cacheBytes-=cache.get(first).size;cache.delete(first)}cache.set(k,{parts,size});cacheBytes+=size}
+async function connect(){
+ const sig=signature(),key=get("key");if(!key)throw Error("กรุณาตั้งค่า API Key");
+ if(session?.sig===sig&&session.key===key){clearTimeout(session.idle);return session.ready}
+ closeSession();const q={sig,key,abort:new AbortController(),ws:null};session=q;
+ q.ready=(async()=>{const response=await fetch("https://generativelanguage.googleapis.com/v1alpha/auth_tokens",{method:"POST",headers:{"Content-Type":"application/json","x-goog-api-key":key},body:JSON.stringify({uses:1,expireTime:new Date(Date.now()+900000).toISOString(),newSessionExpireTime:new Date(Date.now()+60000).toISOString()}),signal:q.abort.signal});if(!response.ok)throw Error("Live HTTP "+response.status);const token=await response.json();if(!token.name||session!==q)throw Error("Live cancelled");
+ return new Promise((resolve,reject)=>{let ready=false,chain=Promise.resolve();const ws=q.ws=new WebSocket("wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1alpha.GenerativeService.BidiGenerateContentConstrained?access_token="+encodeURIComponent(token.name));const timer=setTimeout(()=>fail(Error("Live setup timeout")),10000);
+ function fail(e){clearTimeout(timer);if(session===q){session=null;if(turn)turn.fail(e)}try{ws.close()}catch(_){}if(!ready)reject(e)}q.fail=fail;
+ ws.onopen=()=>ws.send(JSON.stringify({setup:{model:"models/"+get("model","gemini-3.1-flash-live-preview").replace(/^models\//,""),generationConfig:{responseModalities:["AUDIO"],speechConfig:{voiceConfig:{prebuiltVoiceConfig:{voiceName:get("voice","Kore")}}}},systemInstruction:{parts:[{text:"Read only the supplied JSON text value verbatim. Never add words, explanations or greetings. Use supplied language and English accent "+get("accent","American")+". Speak clearly for language learners."}]}}}));
+ ws.onmessage=e=>{chain=chain.then(async()=>{if(session!==q)return;const m=JSON.parse(typeof e.data==="string"?e.data:await e.data.text());if(m.error)return fail(Error(m.error.message||"Live error"));if(m.setupComplete&&!ready){ready=true;clearTimeout(timer);resolve(q)}const c=m.serverContent,t=turn;if(c&&t){for(const p of c.modelTurn?.parts||[]){if(p.inlineData?.data&&/audio/i.test(p.inlineData.mimeType||""))t.chunk({rate:Number(p.inlineData.mimeType.match(/rate=(\d+)/)?.[1])||24000,bytes:Uint8Array.from(atob(p.inlineData.data),x=>x.charCodeAt(0))})}if(c.interrupted)t.fail(Error("Live interrupted"));else if(c.turnComplete)t.finish()}if(m.goAway){q.retire=true;if(!turn)closeSession()}}).catch(fail)};
+ ws.onerror=()=>fail(Error("Live connection failed"));ws.onclose=()=>fail(Error("Live closed"));
+ })})().catch(e=>{if(session===q)closeSession();throw e});return q.ready
 }
-async function pump(){if(active||!queue.length)return;const u=queue.shift(),id=epoch;active=u;controller=new AbortController();try{
- const result=await read(u.text,u.lang||"en-US",u.rate,controller.signal);if(id!==epoch)return;
- const size=result.parts.reduce((n,p)=>n+p.length,0),bytes=new Uint8Array(size);let pos=0;for(const p of result.parts){bytes.set(p,pos);pos+=p.length}
- const b=ctx.createBuffer(1,Math.floor(size/2),result.sampleRate),v=b.getChannelData(0),dv=new DataView(bytes.buffer);for(let i=0;i<v.length;i++)v[i]=dv.getInt16(i*2,true)/32768;
- source=ctx.createBufferSource();source.buffer=b;source.playbackRate.value=Math.max(.5,Math.min(1.5,Number(u.rate)||1));source.connect(ctx.destination);source.onended=()=>{if(id!==epoch)return;active=null;source=null;emit(u,"end");pump()};emit(u,"start");source.start();
- }catch(e){if(id!==epoch)return;window.dispatchEvent(new CustomEvent("ea-live-error",{detail:e.message}));active=null;const next=()=>{u.removeEventListener("end",next);u.removeEventListener("error",next);if(id===epoch){active=null;pump()}};active=u;u.addEventListener("end",next);u.addEventListener("error",next);try{nativeSpeak(u)}catch(_){next()}}
+async function read(u,onChunk){const q=await connect();if(session!==q||q.ws.readyState!==1)throw Error("Live disconnected");return new Promise((resolve,reject)=>{let parts=[],done=false;const timer=setTimeout(()=>{fail(Error("Live timeout"));closeSession()},15000);
+ function finish(){if(done)return;done=true;clearTimeout(timer);turn=null;if(q.retire)closeSession();else q.idle=setTimeout(()=>{if(session===q&&!turn)closeSession()},45000);parts.length?resolve(parts):reject(Error("ไม่มีเสียง"))}
+ function fail(e){if(done)return;done=true;clearTimeout(timer);turn=null;reject(e)}
+ turn={chunk(p){parts.push(p);onChunk(p)},finish,fail};try{q.ws.send(JSON.stringify({realtimeInput:{text:JSON.stringify({text:u.text,language:u.lang||"en-US"})}}))}catch(e){fail(e)}
+ })}
+async function pump(){if(active||!queue.length)return;const u=queue.shift(),id=epoch;active=u;let started=false,nextTime=0;const k=JSON.stringify([signature(),u.lang||"en-US",u.text]);const begin=performance.now();
+ function play(p){if(id!==epoch)return;const b=ctx.createBuffer(1,Math.floor(p.bytes.length/2),p.rate),v=b.getChannelData(0),dv=new DataView(p.bytes.buffer,p.bytes.byteOffset,p.bytes.byteLength);for(let i=0;i<v.length;i++)v[i]=dv.getInt16(i*2,true)/32768;const s=ctx.createBufferSource();s.buffer=b;s.playbackRate.value=Math.max(.5,Math.min(1.5,Number(u.rate)||1));s.connect(ctx.destination);sources.add(s);s.onended=()=>sources.delete(s);nextTime=Math.max(nextTime,ctx.currentTime+.025);s.start(nextTime);nextTime+=b.duration/s.playbackRate.value;if(!started){started=true;emit(u,"start");window.dispatchEvent(new CustomEvent("ea-live-status",{detail:(cache.has(k)?"แคช":"Gemini Live")+" • "+Math.round(performance.now()-begin)+" ms"}))}}
+ function complete(){if(id!==epoch)return;active=null;emit(u,"end");pump()}
+ try{const hit=cache.get(k);if(hit){for(const p of hit.parts)play(p)}else{let parts;try{parts=await read(u,play)}catch(e){if(started||id!==epoch)throw e;closeSession();parts=await read(u,play)}if(id!==epoch)return;remember(k,parts)}setTimeout(complete,Math.max(0,(nextTime-ctx.currentTime)*1000)+30)}
+ catch(e){if(id!==epoch)return;closeSession();window.dispatchEvent(new CustomEvent("ea-live-error",{detail:e.message}));if(started){setTimeout(complete,Math.max(0,(nextTime-ctx.currentTime)*1000)+30);return}const next=()=>{u.removeEventListener("end",next);u.removeEventListener("error",next);if(id===epoch){active=null;pump()}};u.addEventListener("end",next);u.addEventListener("error",next);try{nativeSpeak(u)}catch(_){next()}}
 }
 function speak(u){if(get("mode")!=="live"||!get("key"))return nativeSpeak(u);try{ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();void ctx.resume().catch(()=>{});queue.push(u);pump()}catch(_){nativeSpeak(u)}}
 try{ss.speak=speak;ss.cancel=cancel}catch(_){}
-window.addEventListener("pagehide",cancel);
-window.addEventListener("storage",e=>{if(e.key?.startsWith(prefix))cancel()});
+window.addEventListener("pagehide",()=>{cancel();closeSession()});
+window.addEventListener("storage",e=>{if(e.key?.startsWith(prefix)){cancel();closeSession();cache.clear();cacheBytes=0}});
 function settings(){const host=document.getElementById("settingsView");if(!host)return;const panel=document.createElement("div");panel.className="panel";panel.innerHTML='<h3>Gemini Live — ระบบเสียงทดลอง</h3><p>ใช้ API Key ของ English Adventure เท่านั้น คีย์เก็บในเบราว์เซอร์นี้ ไม่ส่งขึ้น GitHub ระบบเดิมยังเป็นค่าเริ่มต้น</p><div class="field"><label>ระบบเสียง</label><select data-k="mode"><option value="native">ระบบเดิม</option><option value="live">Gemini Live (ทดลอง)</option></select></div><div class="field"><label>API Key</label><input data-k="key" type="password" autocomplete="off"></div><div class="field"><label>โมเดล</label><input data-k="model"></div><div class="field"><label>เสียง</label><select data-k="voice"><option>Kore</option><option>Aoede</option><option>Puck</option><option>Charon</option></select></div><div class="field"><label>สำเนียง</label><select data-k="accent"><option>American</option><option>British</option><option>Australian</option></select></div><button type="button" data-save>บันทึก</button> <button type="button" data-test>ทดสอบเสียง</button> <button type="button" data-delete>ลบคีย์</button><p role="status"></p>';
  const status=panel.querySelector("[role=status]"),fields=[...panel.querySelectorAll("[data-k]")],defaults={mode:"native",model:"gemini-3.1-flash-live-preview",voice:"Kore",accent:"American"};for(const f of fields)f.value=get(f.dataset.k,defaults[f.dataset.k]||"");
- panel.querySelector("[data-save]").onclick=()=>{cancel();for(const f of fields)localStorage.setItem(prefix+f.dataset.k,f.value.trim());status.textContent="บันทึกแล้ว"};
- panel.querySelector("[data-delete]").onclick=()=>{cancel();localStorage.removeItem(prefix+"key");localStorage.setItem(prefix+"mode","native");fields.find(f=>f.dataset.k==="key").value="";fields.find(f=>f.dataset.k==="mode").value="native";status.textContent="ลบคีย์แล้ว"};
+ panel.querySelector("[data-save]").onclick=()=>{cancel();closeSession();cache.clear();cacheBytes=0;for(const f of fields)localStorage.setItem(prefix+f.dataset.k,f.value.trim());status.textContent="บันทึกแล้ว"};
+ panel.querySelector("[data-delete]").onclick=()=>{cancel();closeSession();cache.clear();cacheBytes=0;localStorage.removeItem(prefix+"key");localStorage.setItem(prefix+"mode","native");fields.find(f=>f.dataset.k==="key").value="";fields.find(f=>f.dataset.k==="mode").value="native";status.textContent="ลบคีย์แล้ว"};
  panel.querySelector("[data-test]").onclick=()=>{if(get("mode")!=="live"||!get("key")){status.textContent="เลือก Gemini Live และบันทึกคีย์ก่อน";return}cancel();status.textContent="กำลังทดสอบ";const u=new SpeechSynthesisUtterance("Hello! Welcome to English Adventure.");u.lang="en-US";u.onend=()=>{if(status.textContent==="กำลังทดสอบ")status.textContent="เล่นเสียงเสร็จแล้ว"};speak(u)};
- window.addEventListener("ea-live-error",e=>{status.textContent=e.detail+" — กลับไปใช้เสียงเดิม"});host.append(panel)}
+ window.addEventListener("ea-live-status",e=>{status.textContent=e.detail});window.addEventListener("ea-live-error",e=>{status.textContent=e.detail+" — เสียงสำรองเมื่อยังไม่เริ่มเล่น"});host.append(panel)}
  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",settings);else settings();
 })();
