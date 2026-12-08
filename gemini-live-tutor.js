@@ -24,7 +24,7 @@ function addMenu(key,ico,title,desc,nodes,visible=true){const node=document.crea
 const menuField=k=>q(k)?.closest("label")||q(k);
 addMenu("appearance","🎨","หน้าตาแชท","ตัวอักษรและสีพื้นหลัง",[menuField("font"),menuField("bg")]);
 addMenu("learning","📚","การเรียนภาษาอังกฤษ","ระดับภาษา เวลาฝึก และรูปแบบฝึก",[menuField("level"),menuField("min"),menuField("mode")]);
-addMenu("voice","🔊","เสียงและบุคลิก","บุคลิกเสียง ความเร็ว และสำเนียง",[menuField("tone"),menuField("speed"),menuField("accent")]);
+addMenu("voice","🔊","เสียงและบุคลิก","ตั้งค่าจากโปรไฟล์ → ตั้งค่าระบบเสียง",[menuField("tone"),menuField("speed"),menuField("accent")],false);window.addEventListener("ea-central-voice-saved",()=>{for(const k of ["voice","tone","speed","accent"]){const el=q(k),v=localStorage.getItem("ea-tutor-"+k);if(el&&v!==null)el.value=v}teacherName();refreshPic()});
 addMenu("teachers","👩‍🏫","ทำเนียบครู","เลือกคุณครูและปรับรูปโปรไฟล์",[portraitControls,picker]);
 addMenu("import","🖼️","นำเข้ารูปคุณครู","ตัดภาพและบันทึก",[importPanel],false);
 const menuPrivacy=document.createElement("p");menuPrivacy.textContent="ฝึกโดยมีผู้ปกครองดูแล เสียงและข้อความจะส่งไปยัง Google Gemini ไม่เปิดเผยข้อมูลส่วนตัว";
