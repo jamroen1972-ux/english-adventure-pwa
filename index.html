@@ -211,7 +211,7 @@
 </head>
 <body>
 <div class="intro-video-overlay" id="introVideoOverlay" role="dialog" aria-label="วิดีโอแนะนำ English Adventure" tabindex="0"><video class="intro-video-player" id="introVideoPlayer" autoplay playsinline preload="auto" poster="./home-intro-poster.jpg" aria-label="วิดีโอแนะนำแอป English Adventure"><source src="./home-intro.mp4" type="video/mp4"></video><div class="intro-start-hint" aria-hidden="true">แตะหน้าจอเพื่อเริ่มเรียน</div></div>
-<script src="./gemini-live-audio.js?v=10.10-api"></script>
+<script src="./gemini-live-audio.js?v=10.12-api"></script>
 <script>
 (()=>{const overlay=document.getElementById("introVideoOverlay"),video=document.getElementById("introVideoPlayer");if(!overlay||!video)return;let closed=false;const finish=()=>{if(closed)return;closed=true;video.pause();overlay.hidden=true};overlay.addEventListener("click",finish);overlay.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" ")finish()});video.addEventListener("ended",finish,{once:true});video.addEventListener("error",finish,{once:true});video.muted=false;video.volume=1;const play=video.play();if(play&&typeof play.catch==="function")play.catch(()=>{video.muted=true;video.play().catch(()=>{})})})();
 </script>
