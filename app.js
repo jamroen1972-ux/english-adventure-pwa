@@ -1,5 +1,5 @@
 const KEY='english-adventure-p2-v1';
-const APP_VERSION='10.8';
+const APP_VERSION='10.31';
 const APP_AUTHOR='Jamroen Suwanphum';
 let state=loadState();
 let selectedId=state.activeId||state.profiles[0].id;
@@ -139,3 +139,5 @@ function startIntroVideo(){
 syncCourse();renderAll();startIntroVideo();
 
 
+
+;(()=>{const root=document.getElementById("settingsView"),menu=document.getElementById("eaSettingsMenu"),title=document.getElementById("eaSettingsTitle"),back=document.getElementById("eaSettingsBack");if(!root||!menu)return;const names=["โปรไฟล์นักเรียน","ตั้งค่าการเรียน","ภาพหน้าปก","แชร์และติดตั้งแอป","ตั้งค่าสำหรับผู้ปกครอง","เกี่ยวกับแอป"];function page(i){menu.hidden=i!==null;back.hidden=i===null;title.textContent=i===null?"ตั้งค่า":names[i];root.querySelectorAll("[data-setting-page]").forEach(p=>p.hidden=String(i)!==p.dataset.settingPage);if(i===null){const p=child();document.getElementById("eaSummaryName").textContent=p.name;document.getElementById("eaSummaryStudy").textContent="ป."+(p.grade||2)+" · เป้าหมาย "+(p.dailyGoalMinutes||60)+" นาที/วัน";document.getElementById("eaSummaryAvatar").innerHTML=avatarContent(p)}}root.querySelectorAll("[data-setting]").forEach(b=>b.onclick=()=>page(Number(b.dataset.setting)));back.onclick=()=>page(null);document.getElementById("eaSettingsClose").onclick=()=>showView("homeView");root.querySelector(".ea-save-study").onclick=()=>document.getElementById("saveProfileBtn").click();root.querySelector(".ea-parent-open").onclick=()=>window.dispatchEvent(new Event("ea-open-parent-settings"));new MutationObserver(()=>{if(root.classList.contains("active"))page(null)}).observe(root,{attributes:true,attributeFilter:["class"]});page(null)})();
