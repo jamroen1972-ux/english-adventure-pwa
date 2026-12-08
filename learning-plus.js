@@ -283,6 +283,19 @@
   }
 
 
+  // Live tutoring uses the same per-child daily study counter as ordinary lessons.
+  window.addEventListener('ea-live-study-seconds',event=>{
+    const seconds=Math.max(0,Math.min(5,Math.floor(Number(event.detail?.seconds)||0)));
+    if(!seconds||document.visibilityState!=='visible')return;
+    const p=child(),today=dayKey();
+    if(event.detail?.profileId!==p.id)return;
+    p.studySecondsByDay=p.studySecondsByDay||{};
+    p.studySecondsByDay[today]=(p.studySecondsByDay[today]||0)+seconds;
+    saveTicks+=seconds;renderDailyTimer();
+    if(saveTicks>=10){persist();saveTicks=0}
+    maybeCelebrate();
+  });
+
   function readProgress(){const v=versionData();v.readDone=v.readDone||{};const keys=activeUnit.items.map((_,i)=>`${activeUnit.id}:${i}`);return{done:keys.filter(k=>v.readDone[k]).length,total:keys.length,complete:keys.every(k=>v.readDone[k])}}
   function lessonFlags(){const v=versionData();v.activityDone=v.activityDone||{};const s=v.activityDone[activeUnit.id]||{};return{listen:!!s.listen,order:!!s.order,spell:!!s.spell,talk:!!s.talk}}
   function allReady(){const r=readProgress(),f=lessonFlags();return r.complete&&f.listen&&f.order&&f.spell&&(!talkAvailable()||f.talk)}
