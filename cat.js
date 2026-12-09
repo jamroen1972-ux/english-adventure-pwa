@@ -5,7 +5,7 @@ const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[
 let sid=0,hideT=0,tk=0,coachedAt=0,last=null,greeted='',curSig='';const W={},H={};
 function place(){const r=m.getBoundingClientRect(),w=b.offsetWidth,h=b.offsetHeight;b.style.right='auto';b.style.bottom='auto';let l=Math.min(Math.max(8,r.left+29-w/2),innerWidth-w-8),t=r.top-h-12;if(t<8)t=r.bottom+12;b.style.left=l+'px';b.style.top=t+'px'}
 function show(html,ms){b.innerHTML=html;place();b.classList.add('show');clearTimeout(hideT);hideT=setTimeout(()=>b.classList.remove('show'),ms||Math.max(4500,html.replace(/<[^>]+>/g,'').length*105))}
-function say(parts){last=parts;const id=++sid;if(!on()||!window.speechSynthesis)return;speechSynthesis.cancel();m.classList.add('talking');let i=0;
+function say(parts){last=parts;if(window.eaLessonAssistant?.busy())return;const id=++sid;if(!on()||!window.speechSynthesis)return;speechSynthesis.cancel();m.classList.add('talking');let i=0;
  (function nx(){if(id!==sid)return;if(i>=parts.length){m.classList.remove('talking');return}const p=parts[i++],u=new SpeechSynthesisUtterance(p.t);u.lang=p.l||'th-TH';u.rate=p.r||(u.lang[0]==='t'?.94:.8);u.pitch=1.12;
   const v=speechSynthesis.getVoices().find(x=>x.lang.toLowerCase().startsWith(u.lang.slice(0,2)));if(v)u.voice=v;u.onend=u.onerror=nx;speechSynthesis.speak(u)})()}
 const TH=t=>({t,l:'th-TH'}),EN=(t,r)=>({t,l:'en-US',r});
@@ -29,7 +29,7 @@ function fb(){document.querySelectorAll('.feedback').forEach(el=>{const t=el.tex
  const later=fn=>setTimeout(()=>{if(Date.now()-coachedAt>1600)fn();},320);
  if(/น้อง/.test(t)){if(/เก่ง|ถูก/.test(t)){m.classList.remove('help');show(esc(t));}return}
  if(/^(ถูกต้อง|เรียงได้ถูกต้อง)/.test(t)){const[th,en]=RIGHT(n)[ri++%4];const nt=th+' 🌟';el.textContent=nt;seen.set(el,nt);m.classList.remove('help');show(`${esc(th)}<span class="en">${en}</span>`);later(()=>say([TH(th),EN(en)]));return}
- if(/ลอง|ยังไม่/.test(t)&&!/^ไม่เป็นไร/.test(t)){const s=sigOf(c);W[s]=(W[s]||0)+1;const nt=`ไม่เป็นไรค่ะ น้อง${n} ${t}`;el.textContent=nt;seen.set(el,nt);m.classList.add('help');show(`${esc(nt)}<small>กดครูแมวถ้าอยากได้คำใบ้ค่ะ 💡</small>`);later(()=>say([TH(nt)]))}})}
+ if(/ลอง|ยังไม่/.test(t)&&!/^ไม่เป็นไร/.test(t)){const s=sigOf(c);W[s]=(W[s]||0)+1;const nt=`ไม่เป็นไรค่ะ น้อง${n} ${t}`;el.textContent=nt;seen.set(el,nt);m.classList.add('help');show(`${esc(nt)}<small>กดครูผู้ช่วยถ้าอยากได้คำใบ้ค่ะ 💡</small>`);later(()=>say([TH(nt)]))}})}
 function hint(c,lv){const n=nm();
  if(c.type==='talk'){const q=c.item,ans=window.__talkAnswer?window.__talkAnswer(q):q.answer,st=ans.split(/\s+/).slice(0,3).join(' ');
   if(lv===1){const h=String(q.hint||(q.meaning?'คำถามนี้แปลว่า '+q.meaning:'ลองตอบเป็นประโยคสั้น ๆ นะคะ')).replace(/[“”]/g,'');return talk(`ใบ้ให้ค่ะ น้อง${esc(n)} ${esc(h)}`,[TH(`ใบ้ให้ค่ะ น้อง${n} ${h}`)])}
@@ -49,15 +49,16 @@ function hint(c,lv){const n=nm();
   if(lv===1)return talk(`ประโยคนี้แปลว่า ${esc(it[4]||'')} ลองหาคำแรกของประโยคนะคะ`,[TH(`ประโยคนี้แปลว่า ${it[4]||''} ลองหาคำแรกของประโยคนะคะ`)]);
   if(lv===2){document.querySelectorAll('.word-chip[data-word]').forEach(x=>{if(x.textContent.trim().toLowerCase()===fw.toLowerCase())x.classList.add('cat-hint')});return talk(`คำแรกคือ <span class="en">${esc(fw)}</span>ค่ะ`,[TH('คำแรกคือ'),EN(fw,.7)])}
   return talk(`เฉลยค่ะ<span class="en">${esc(it[3])}</span>`,[TH('เฉลยค่ะ'),EN(it[3],.7)])}}
-window.__catTap=function(){const c=ctx(),n=nm();
- if(!c){const L=[`สู้ๆ นะคะ น้อง${n} ครูแมวอยู่ข้างๆ เสมอค่ะ`,`วันนี้น้อง${n} เก่งขึ้นอีกนิดแล้วนะคะ`,`ค่อยๆ เรียนไปทีละคำนะคะ น้อง${n}`,`ครูแมวเชียร์น้อง${n} อยู่ค่ะ`],t=L[Math.floor(Math.random()*L.length)];return talk(esc(t),[TH(t)])}
+function refreshAssistant(){const t=window.eaLessonAssistant?.teacher();if(!t)return;const label=t.name+" · ครูผู้ช่วย";if(m.getAttribute("aria-label")!==label)m.setAttribute("aria-label",label);const src=t.portrait||"";if(m.dataset.assistantPortrait!==src){m.dataset.assistantPortrait=src;m.style.backgroundImage=src?"url("+JSON.stringify(src)+")":"";m.style.backgroundSize="cover";m.style.backgroundPosition="center"}const icon=src?"":t.male?"👨‍🏫":"👩‍🏫";if(m.textContent!==icon)m.textContent=icon}
+window.__catTap=function(){const c=ctx(),n=nm();if(window.eaLessonAssistant&&!window.eaLessonAssistant.busy()&&localStorage.getItem("ea-live-key")){speechSynthesis.cancel();const u=U();return window.eaLessonAssistant.open({topic:u?.th||"",activity:c?.type||"general",exercise:c?.item||null})}
+ if(!c){const L=[`สู้ๆ นะคะ น้อง${n} ครูผู้ช่วยอยู่ข้างๆ เสมอค่ะ`,`วันนี้น้อง${n} เก่งขึ้นอีกนิดแล้วนะคะ`,`ค่อยๆ เรียนไปทีละคำนะคะ น้อง${n}`,`ครูผู้ช่วยเชียร์น้อง${n} อยู่ค่ะ`],t=L[Math.floor(Math.random()*L.length)];return talk(esc(t),[TH(t)])}
  const s=sigOf(c);
- if(!W[s]&&c.type!=='talk')return talk(`ลองคิดก่อนนะคะ น้อง${esc(n)} ถ้าตอบไม่ถูก กดครูแมวมาขอคำใบ้ได้เลยค่ะ`,[TH(`ลองคิดก่อนนะคะ น้อง${n} ถ้าตอบไม่ถูก กดครูแมวมาขอคำใบ้ได้เลยค่ะ`)]);
+ if(!W[s]&&c.type!=='talk')return talk(`ลองคิดก่อนนะคะ น้อง${esc(n)} ถ้าตอบไม่ถูก กดครูผู้ช่วยมาขอคำใบ้ได้เลยค่ะ`,[TH(`ลองคิดก่อนนะคะ น้อง${n} ถ้าตอบไม่ถูก กดครูผู้ช่วยมาขอคำใบ้ได้เลยค่ะ`)]);
  H[s]=Math.min(3,(H[s]||0)+1);hint(c,H[s])};
-function greet(){const u=U();if(!u||greeted===u.id||!document.querySelector('.activity-welcome'))return;greeted=u.id;const n=nm();
+function greet(){refreshAssistant();const u=U();if(!u||greeted===u.id||!document.querySelector('.activity-welcome'))return;greeted=u.id;const n=nm();if(Date.now()-coachedAt<2000)return;
  setTimeout(()=>talk(`วันนี้เรามาเรียนเรื่อง ${esc(u.th)} กันนะคะ น้อง${esc(n)}<span class="en">${esc(u.title)}</span>`,[TH(`วันนี้เรามาเรียนเรื่อง${u.th} กันนะคะ น้อง${n}`),EN(u.title)]),700)}
 function wrapCeleb(){const f=window.showSuccessCelebration;if(typeof f==='function'&&!f.__cat){const g=function(){const u=U();if(u)setTimeout(()=>{if(Date.now()-coachedAt>2000)talk(`เรียนครบ ${u.items.length} คำแล้วค่ะ น้อง${esc(nm())} เก่งมากเลย<span class="en">Well done!</span>`,[TH(`เรียนครบ ${u.items.length} คำแล้วค่ะ น้อง${nm()} เก่งมากเลย`),EN('Well done!')])},900);return f.apply(this,arguments)};g.__cat=1;window.showSuccessCelebration=g}}
 let st=0;addEventListener('scroll',()=>{m.classList.add('away');clearTimeout(st);st=setTimeout(()=>m.classList.remove('away'),700)},true);
 let q=0;new MutationObserver(()=>{if(q)return;q=requestAnimationFrame(()=>{q=0;fb();greet()})}).observe(document.body,{childList:true,subtree:true,characterData:true});
-setInterval(()=>{const s=sigOf(ctx());if(s!==curSig){curSig=s;m.classList.toggle('help',!!W[s])}wrapCeleb()},700);
+setInterval(()=>{refreshAssistant();const s=sigOf(ctx());if(s!==curSig){curSig=s;m.classList.toggle('help',!!W[s])}wrapCeleb()},700);
 })();
