@@ -5,7 +5,7 @@ const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[
 let sid=0,hideT=0,tk=0,coachedAt=0,last=null,greeted='',curSig='';const W={},H={};
 function place(){const r=m.getBoundingClientRect(),w=b.offsetWidth,h=b.offsetHeight;b.style.right='auto';b.style.bottom='auto';let l=Math.min(Math.max(8,r.left+29-w/2),innerWidth-w-8),t=r.top-h-12;if(t<8)t=r.bottom+12;b.style.left=l+'px';b.style.top=t+'px'}
 function show(html,ms){b.innerHTML=html;place();b.classList.add('show');clearTimeout(hideT);hideT=setTimeout(()=>b.classList.remove('show'),ms||Math.max(4500,html.replace(/<[^>]+>/g,'').length*105))}
-function say(parts){last=parts;const id=++sid;if(!on()||!window.speechSynthesis)return;speechSynthesis.cancel();m.classList.add('talking');let i=0;
+function say(parts){if(window.eaIndependentAssistant?.busy())return;last=parts;const id=++sid;if(!on()||!window.speechSynthesis)return;speechSynthesis.cancel();m.classList.add('talking');let i=0;
  (function nx(){if(id!==sid)return;if(i>=parts.length){m.classList.remove('talking');return}const p=parts[i++],u=new SpeechSynthesisUtterance(p.t);u.lang=p.l||'th-TH';u.rate=p.r||(u.lang[0]==='t'?.94:.8);u.pitch=1.12;
   const v=speechSynthesis.getVoices().find(x=>x.lang.toLowerCase().startsWith(u.lang.slice(0,2)));if(v)u.voice=v;u.onend=u.onerror=nx;speechSynthesis.speak(u)})()}
 const TH=t=>({t,l:'th-TH'}),EN=(t,r)=>({t,l:'en-US',r});
