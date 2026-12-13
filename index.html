@@ -345,8 +345,8 @@ body.ea-settings-dark #settingsView .share-action-tiles button.action-square{wid
   <iframe id="phonics3DFrame" title="เกมผสมเสียง 3D ภาษาอังกฤษ" allow="autoplay; fullscreen" allowfullscreen></iframe>
 </div>
 <script src="./polish.js" defer></script><script src="./motion.js" defer></script><script src="./cat.js" defer></script>
-<script>(()=>{const b=document.getElementById("eaErrorReport");if(!b)return;b.addEventListener("click",async()=>{const now=Date.now();let events=[];try{events=JSON.parse(localStorage.getItem("ea-smart-diagnostics")||"[]").filter(x=>now-x.t<604800000).slice(-250).map(x=>({t:Number(x.t),v:String(x.v).replace(/[^0-9.]/g,"").slice(0,12),code:String(x.code).replace(/[^A-Z_]/g,"").slice(0,60),n:Number(x.n)||0}))}catch(_){}const file=new File([JSON.stringify({app:"English Adventure",version:"10.95",exportedAt:new Date(now).toISOString(),events},null,2)],"English-Adventure-Error-Log-"+now+".json",{type:"application/json"});if(navigator.share&&navigator.canShare?.({files:[file]})){try{await navigator.share({files:[file],title:"English Adventure Error Log"});return}catch(e){if(e.name==="AbortError")return}}const u=URL.createObjectURL(file),a=document.createElement("a");a.href=u;a.download=file.name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),30000)})})();</script>
-<script src="./gemini-live-tutor.js?v=10.95-diagnostics-detail"></script>
+<script>(()=>{const b=document.getElementById("eaErrorReport");if(!b)return;b.addEventListener("click",async()=>{const now=Date.now();let events=[];try{events=JSON.parse(localStorage.getItem("ea-smart-diagnostics")||"[]").filter(x=>now-x.t<604800000).slice(-250).map(x=>({t:Number(x.t),v:String(x.v).replace(/[^0-9.]/g,"").slice(0,12),code:String(x.code).replace(/[^A-Z_]/g,"").slice(0,60),n:Number(x.n)||0}))}catch(_){}const file=new File([JSON.stringify({app:"English Adventure",version:"10.96",exportedAt:new Date(now).toISOString(),events},null,2)],"English-Adventure-Error-Log-"+now+".json",{type:"application/json"});if(navigator.share&&navigator.canShare?.({files:[file]})){try{await navigator.share({files:[file],title:"English Adventure Error Log"});return}catch(e){if(e.name==="AbortError")return}}const u=URL.createObjectURL(file),a=document.createElement("a");a.href=u;a.download=file.name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),30000)})})();</script>
+<script src="./gemini-live-tutor.js?v=10.96-diagnostics-detail"></script>
 <script defer src="./gemini-live-assistant.js?v=10.61"></script>
 <script>
 (()=>{"use strict";
@@ -429,8 +429,19 @@ body:has(#translateView.active) .nav-item[data-view="toolsView"],body:has(#inter
 #homeView > .section-head h2{font-size:17px!important}
 #homeView.active{gap:6px!important}
 
-/* V10.95 compact home banners */
-@media(max-width:600px){#homeView .ea-live-launcher.ea-custom-banner img{max-height:clamp(110px,23dvh,185px)!important;object-fit:contain!important}#homeView .ea-live-launcher.ea-custom-banner{padding:0!important;flex-shrink:0!important}#homeView .hero-banner{flex:1 0 145px!important;min-height:145px!important;max-height:260px!important}#homeView .hero{min-height:0!important}#homeView .ea-live-launcher+button{margin:0!important;padding:2px 0!important;min-height:26px!important}#homeView.active{gap:4px!important}}
+/* V10.96 responsive home layout: preserve full width, allow vertical scrolling */
+@media(max-width:600px){
+#homeView.active{gap:5px!important;overflow-y:auto!important;overflow-x:hidden!important}
+#homeView.active>*{flex-shrink:0!important}
+#homeView .ea-live-launcher.ea-custom-banner{padding:0!important;flex:none!important;width:100%!important}
+#homeView .ea-live-launcher.ea-custom-banner>button{display:block!important;width:100%!important;padding:0!important}
+#homeView .ea-live-launcher.ea-custom-banner img{width:100%!important;height:clamp(105px,21dvh,170px)!important;max-height:none!important;object-fit:fill!important}
+#homeView .hero-message{flex:0 0 auto!important;min-height:max-content!important;padding:2px 3px!important;position:relative!important}
+#homeView .hero-banner{flex:1 0 125px!important;min-height:125px!important;max-height:260px!important;position:relative!important}
+#homeView .hero{min-height:0!important}
+#homeView .ea-live-launcher+button{margin:0!important;padding:2px 0!important;min-height:26px!important;flex:none!important}
+#homeView .hero-btn,#homeView .daily-timer,#homeView .stats,#homeView .section-head{flex-shrink:0!important}
+}
 </style><script>(()=>{"use strict";
 const ids="Kore Aoede Zephyr Leda Autonoe Callirrhoe Sulafat Achernar Despina Erinome Gacrux Laomedeia Pulcherrima Vindemiatrix Puck Charon Fenrir Orus Enceladus Achird Algenib Algieba Alnilam Iapetus Rasalgethi Sadachbia Sadaltager Schedar Umbriel Zubenelgenubi".split(" ");
 const imageKeys=[...ids.map(id=>"ea-tutor-portrait-"+id),"ea-app-banner-home","ea-app-banner-settings","ea-tutor-picture-female","ea-tutor-picture-male","ea-tutor-wall"];
