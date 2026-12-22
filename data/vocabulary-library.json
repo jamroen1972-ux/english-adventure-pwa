@@ -3217,7 +3217,7 @@
       "id": "Manatee",
       "englishName": "Manatee",
       "thaiName": "แมนนาที",
-      "visualToken": "🦭",
+      "visualToken": "🐾",
       "category": "mammals",
       "source": "animal-subcatalog",
       "status": "existing"
@@ -3640,7 +3640,7 @@
       "id": "okapi",
       "englishName": "Okapi",
       "thaiName": "โอคาพี",
-      "visualToken": "🦓",
+      "visualToken": "🐾",
       "category": "mammals",
       "source": "animal-subcatalog",
       "status": "existing"
@@ -3937,7 +3937,7 @@
       "id": "platypus",
       "englishName": "Platypus",
       "thaiName": "ตุ่นปากเป็ด",
-      "visualToken": "🦦",
+      "visualToken": "🐾",
       "category": "mammals",
       "source": "animal-subcatalog",
       "status": "existing"
