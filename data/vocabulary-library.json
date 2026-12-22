@@ -868,7 +868,7 @@
       "id": "blue_dragon",
       "englishName": "Blue dragon sea slug",
       "thaiName": "ทากทะเลมังกรสีน้ำเงิน",
-      "visualToken": "🐌",
+      "visualToken": "🐛",
       "category": "mollusks",
       "source": "animal-subcatalog",
       "status": "existing"
@@ -2577,8 +2577,8 @@
     {
       "id": "daddy_longlegs",
       "englishName": "Harvestman",
-      "thaiName": "แมงมุมขายาว",
-      "visualToken": "🕷️",
+      "thaiName": "แมงขายาว (ฮาร์เวสต์แมน)",
+      "visualToken": "🐛",
       "category": "arachnids",
       "source": "animal-subcatalog",
       "status": "existing"
@@ -2704,8 +2704,8 @@
       "id": "horseshoe_crab",
       "englishName": "Horseshoe crab",
       "thaiName": "แมงดาทะเล",
-      "visualToken": "🦀",
-      "category": "crustaceans",
+      "visualToken": "🐛",
+      "category": "invertebrates",
       "source": "animal-subcatalog",
       "status": "existing"
     },
@@ -3586,7 +3586,7 @@
       "id": "nudibranch",
       "englishName": "Nudibranch",
       "thaiName": "ทากเปลือยทะเล",
-      "visualToken": "🐌",
+      "visualToken": "🐛",
       "category": "mollusks",
       "source": "animal-subcatalog",
       "status": "existing"
@@ -4423,7 +4423,7 @@
       "id": "sea_cucumber",
       "englishName": "Sea cucumber",
       "thaiName": "แตงกวาทะเล (ปลิงทะเล)",
-      "visualToken": "🪸",
+      "visualToken": "🪱",
       "category": "invertebrates",
       "source": "animal-subcatalog",
       "status": "existing"
@@ -4981,7 +4981,7 @@
       "id": "tick",
       "englishName": "Tick",
       "thaiName": "เห็บ",
-      "visualToken": "🕷️",
+      "visualToken": "🐛",
       "category": "arachnids",
       "source": "animal-subcatalog",
       "status": "existing"
