@@ -38,7 +38,7 @@ Preserve and reuse the existing animal catalog and all verified vocabulary alrea
 | 18 | Community, health & safety | 36 |
 | | **Total** | **1,200** |
 
-The 17 non-animal categories contribute 612 entries. The 588 existing animal records are retained, giving 1,200. If audit of the original game/course vocabulary finds additional unique terms that belong in these categories, count them toward the relevant 36-entry target rather than adding duplicates. Replace unsuitable or duplicate candidates with useful missing terms while preserving the total.
+The 17 non-animal categories contribute 612 entries. The 588 existing animal records are retained, giving 1,200. The final category totals were adjusted after auditing the existing game, course units, and daily-life vocabulary; see `docs/EXISTING_VOCABULARY_AUDIT.md` and `data/vocabulary-library-manifest.json` for the final allocation.
 
 ## Vocabulary selection principles
 
@@ -101,7 +101,9 @@ Before accepting a batch:
 - Existing animal subcatalog: 588 records; retained unchanged and verified for duplicate IDs, English names, and Thai names.
 - Initial read-only source scan completed; see `docs/EXISTING_VOCABULARY_AUDIT.md`.
 - Existing game has five vocabulary groups; course source has 12 grade/term packs and 38 unit declarations. Exact unique course-word count still requires parsing actual entry arrays separately from sentence templates.
-- General vocabulary master catalog: not yet created.
-- Cross-source duplicate audit: pending.
-- New general vocabulary entries and matching visuals: not yet added.
+- Unified vocabulary catalog: built at `data/vocabulary-library.json` with 1,200 unique English entries.
+- Existing non-animal vocabulary reused: 422 unique entries; new non-animal entries added: 190.
+- Cross-source exact-English duplicate check: passed for the unified catalog.
+- Every entry has an emoji-style visual token; these are not separate photo files.
+- Thai translation, category, and visual suitability review: pending before integration.
 - Game source, main branch, merge, and deployment: untouched.
