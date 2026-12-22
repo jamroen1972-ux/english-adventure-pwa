@@ -145,3 +145,11 @@ Every record has one emoji-style visual token. This matches the existing game's 
 - Found 41 stale animal records in the subcatalog, where Thai labels, visual tokens, or category placement lagged behind the reviewed unified catalog. Synchronized those records to the unified source.
 - Added the existing course-sourced Turtle record to the animal subcatalog so it now contains all 589 animal-category records represented in the unified library.
 - Preserved existing IDs; no game source was modified. The subcatalog is now a synchronized data source, not a claim that all 589 animals have been taxonomically validated.
+
+
+## Post-synchronization validation (2026-12-22)
+- Freshly fetched and parsed the unified library and animal subcatalog after batch 9.
+- Confirmed 1,200 total records: 589 animal-category entries and 611 non-animal entries.
+- Confirmed 1,200 unique IDs, 1,200 unique normalized English names, 1,200 unique normalized Thai names, and zero missing required fields.
+- Confirmed the animal subcatalog contains 589 records, has no duplicate English names, and matches the unified animal records on Thai name, visual token, and category with zero synchronization differences.
+- Feature flag remains disabled. The original gameplay files remain unchanged; integration and deployment have not been performed.
