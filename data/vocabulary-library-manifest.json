@@ -4,7 +4,7 @@
   "title": "English Adventure Vocabulary Library",
   "targetCount": 1200,
   "visualTargetCount": 1200,
-  "status": "inventory-in-progress",
+  "status": "library-built-review-pending",
   "featureEnabled": false,
   "rules": {
     "preserveExistingVocabulary": true,
@@ -15,154 +15,121 @@
   "categories": [
     {
       "id": "animals",
-      "title": "Animals",
-      "thai": "สัตว์",
       "targetCount": 588,
-      "sourceFile": "data/animal-emoji-library.json",
-      "existingCount": 588,
-      "status": "retained-existing-subcatalog"
+      "actualCount": 588,
+      "status": "built-review-pending"
     },
     {
       "id": "numbers_quantities",
-      "title": "Numbers & quantities",
-      "thai": "ตัวเลขและจำนวน",
       "targetCount": 36,
-      "existingCount": null,
-      "status": "inventory-pending"
+      "actualCount": 36,
+      "status": "built-review-pending"
     },
     {
       "id": "colors_shapes",
-      "title": "Colors & shapes",
-      "thai": "สีและรูปทรง",
-      "targetCount": 36,
-      "existingCount": null,
-      "status": "inventory-pending"
+      "targetCount": 30,
+      "actualCount": 30,
+      "status": "built-review-pending"
     },
     {
       "id": "body_parts",
-      "title": "Body parts",
-      "thai": "อวัยวะร่างกาย",
-      "targetCount": 36,
-      "existingCount": null,
-      "status": "inventory-pending"
+      "targetCount": 31,
+      "actualCount": 31,
+      "status": "built-review-pending"
     },
     {
       "id": "clothing",
-      "title": "Clothing",
-      "thai": "เสื้อผ้า",
-      "targetCount": 36,
-      "existingCount": null,
-      "status": "inventory-pending"
+      "targetCount": 30,
+      "actualCount": 30,
+      "status": "built-review-pending"
     },
     {
       "id": "accessories_personal_items",
-      "title": "Accessories & personal items",
-      "thai": "เครื่องแต่งกายและของใช้ส่วนตัว",
-      "targetCount": 36,
-      "existingCount": null,
-      "status": "inventory-pending"
+      "targetCount": 22,
+      "actualCount": 22,
+      "status": "built-review-pending"
     },
     {
       "id": "food_drinks",
-      "title": "Food & drinks",
-      "thai": "อาหารและเครื่องดื่ม",
-      "targetCount": 36,
-      "existingCount": null,
-      "status": "inventory-pending"
+      "targetCount": 31,
+      "actualCount": 31,
+      "status": "built-review-pending"
     },
     {
       "id": "fruits_vegetables",
-      "title": "Fruits & vegetables",
-      "thai": "ผักและผลไม้",
-      "targetCount": 36,
-      "existingCount": null,
-      "status": "inventory-pending"
+      "targetCount": 30,
+      "actualCount": 30,
+      "status": "built-review-pending"
     },
     {
       "id": "household_furniture",
-      "title": "Household items & furniture",
-      "thai": "ของใช้ในบ้านและเฟอร์นิเจอร์",
-      "targetCount": 36,
-      "existingCount": null,
-      "status": "inventory-pending"
+      "targetCount": 28,
+      "actualCount": 28,
+      "status": "built-review-pending"
     },
     {
       "id": "appliances",
-      "title": "Appliances",
-      "thai": "เครื่องใช้ไฟฟ้า",
-      "targetCount": 36,
-      "existingCount": null,
-      "status": "inventory-pending"
+      "targetCount": 22,
+      "actualCount": 22,
+      "status": "built-review-pending"
     },
     {
       "id": "school_supplies",
-      "title": "School supplies",
-      "thai": "โรงเรียนและเครื่องเขียน",
-      "targetCount": 36,
-      "existingCount": null,
-      "status": "inventory-pending"
+      "targetCount": 30,
+      "actualCount": 30,
+      "status": "built-review-pending"
     },
     {
       "id": "transportation",
-      "title": "Transportation",
-      "thai": "ยานพาหนะ",
-      "targetCount": 36,
-      "existingCount": null,
-      "status": "inventory-pending"
+      "targetCount": 24,
+      "actualCount": 24,
+      "status": "built-review-pending"
     },
     {
       "id": "places_buildings",
-      "title": "Places & buildings",
-      "thai": "สถานที่และอาคาร",
-      "targetCount": 36,
-      "existingCount": null,
-      "status": "inventory-pending"
+      "targetCount": 45,
+      "actualCount": 45,
+      "status": "built-review-pending"
     },
     {
       "id": "people_occupations",
-      "title": "People & occupations",
-      "thai": "บุคคลและอาชีพ",
-      "targetCount": 36,
-      "existingCount": null,
-      "status": "inventory-pending"
+      "targetCount": 33,
+      "actualCount": 33,
+      "status": "built-review-pending"
     },
     {
       "id": "nature_weather",
-      "title": "Nature & weather",
-      "thai": "ธรรมชาติและสภาพอากาศ",
-      "targetCount": 36,
-      "existingCount": null,
-      "status": "inventory-pending"
+      "targetCount": 32,
+      "actualCount": 32,
+      "status": "built-review-pending"
     },
     {
       "id": "sports_activities",
-      "title": "Sports & activities",
-      "thai": "กีฬาและกิจกรรม",
-      "targetCount": 36,
-      "existingCount": null,
-      "status": "inventory-pending"
+      "targetCount": 42,
+      "actualCount": 42,
+      "status": "built-review-pending"
     },
     {
       "id": "actions_routines",
-      "title": "Actions & daily routines",
-      "thai": "การกระทำและกิจวัตรประจำวัน",
-      "targetCount": 36,
-      "existingCount": null,
-      "status": "inventory-pending"
+      "targetCount": 69,
+      "actualCount": 69,
+      "status": "built-review-pending"
     },
     {
       "id": "community_health_safety",
-      "title": "Community, health & safety",
-      "thai": "ชุมชน สุขภาพ และความปลอดภัย",
-      "targetCount": 36,
-      "existingCount": null,
-      "status": "inventory-pending"
+      "targetCount": 77,
+      "actualCount": 77,
+      "status": "built-review-pending"
     }
   ],
-  "items": [],
+  "files": {
+    "library": "data/vocabulary-library.json",
+    "animalSubcatalog": "data/animal-emoji-library.json"
+  },
   "notes": [
-    "The animal subcatalog remains in data/animal-emoji-library.json and is not copied into this manifest yet.",
-    "Existing course/game vocabulary must be parsed and deduplicated before general entries are added.",
-    "A visual token is not necessarily a separate image file; visual format and coverage must be tracked accurately."
+    "1,200 unique English entries assembled: 588 existing animals + 422 existing non-animal vocabulary + 190 new curated non-animal entries.",
+    "Each record has one emoji-style visual token; these are not 1,200 separate photo files.",
+    "Original game and course sources remain unchanged. The library is not integrated or enabled yet.",
+    "Thai translations, semantic category assignment, and visual match still require dedicated review before integration."
   ]
 }
