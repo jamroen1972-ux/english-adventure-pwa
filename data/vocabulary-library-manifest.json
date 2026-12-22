@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "libraryId": "english-adventure-vocabulary-1200",
+  "title": "English Adventure Vocabulary Library",
+  "targetCount": 1200,
+  "visualTargetCount": 1200,
+  "status": "inventory-in-progress",
+  "featureEnabled": false,
+  "rules": {
+    "preserveExistingVocabulary": true,
+    "deduplicateAcrossSources": true,
+    "oneMatchingVisualPerEntry": true,
+    "doNotModifyGameSourceBeforeLibraryReview": true
+  },
+  "categories": [
+    {
+      "id": "animals",
+      "title": "Animals",
+      "thai": "สัตว์",
+      "targetCount": 588,
+      "sourceFile": "data/animal-emoji-library.json",
+      "existingCount": 588,
+      "status": "retained-existing-subcatalog"
+    },
+    {
+      "id": "numbers_quantities",
+      "title": "Numbers & quantities",
+      "thai": "ตัวเลขและจำนวน",
+      "targetCount": 36,
+      "existingCount": null,
+      "status": "inventory-pending"
+    },
+    {
+      "id": "colors_shapes",
+      "title": "Colors & shapes",
+      "thai": "สีและรูปทรง",
+      "targetCount": 36,
+      "existingCount": null,
+      "status": "inventory-pending"
+    },
+    {
+      "id": "body_parts",
+      "title": "Body parts",
+      "thai": "อวัยวะร่างกาย",
+      "targetCount": 36,
+      "existingCount": null,
+      "status": "inventory-pending"
+    },
+    {
+      "id": "clothing",
+      "title": "Clothing",
+      "thai": "เสื้อผ้า",
+      "targetCount": 36,
+      "existingCount": null,
+      "status": "inventory-pending"
+    },
+    {
+      "id": "accessories_personal_items",
+      "title": "Accessories & personal items",
+      "thai": "เครื่องแต่งกายและของใช้ส่วนตัว",
+      "targetCount": 36,
+      "existingCount": null,
+      "status": "inventory-pending"
+    },
+    {
+      "id": "food_drinks",
+      "title": "Food & drinks",
+      "thai": "อาหารและเครื่องดื่ม",
+      "targetCount": 36,
+      "existingCount": null,
+      "status": "inventory-pending"
+    },
+    {
+      "id": "fruits_vegetables",
+      "title": "Fruits & vegetables",
+      "thai": "ผักและผลไม้",
+      "targetCount": 36,
+      "existingCount": null,
+      "status": "inventory-pending"
+    },
+    {
+      "id": "household_furniture",
+      "title": "Household items & furniture",
+      "thai": "ของใช้ในบ้านและเฟอร์นิเจอร์",
+      "targetCount": 36,
+      "existingCount": null,
+      "status": "inventory-pending"
+    },
+    {
+      "id": "appliances",
+      "title": "Appliances",
+      "thai": "เครื่องใช้ไฟฟ้า",
+      "targetCount": 36,
+      "existingCount": null,
+      "status": "inventory-pending"
+    },
+    {
+      "id": "school_supplies",
+      "title": "School supplies",
+      "thai": "โรงเรียนและเครื่องเขียน",
+      "targetCount": 36,
+      "existingCount": null,
+      "status": "inventory-pending"
+    },
+    {
+      "id": "transportation",
+      "title": "Transportation",
+      "thai": "ยานพาหนะ",
+      "targetCount": 36,
+      "existingCount": null,
+      "status": "inventory-pending"
+    },
+    {
+      "id": "places_buildings",
+      "title": "Places & buildings",
+      "thai": "สถานที่และอาคาร",
+      "targetCount": 36,
+      "existingCount": null,
+      "status": "inventory-pending"
+    },
+    {
+      "id": "people_occupations",
+      "title": "People & occupations",
+      "thai": "บุคคลและอาชีพ",
+      "targetCount": 36,
+      "existingCount": null,
+      "status": "inventory-pending"
+    },
+    {
+      "id": "nature_weather",
+      "title": "Nature & weather",
+      "thai": "ธรรมชาติและสภาพอากาศ",
+      "targetCount": 36,
+      "existingCount": null,
+      "status": "inventory-pending"
+    },
+    {
+      "id": "sports_activities",
+      "title": "Sports & activities",
+      "thai": "กีฬาและกิจกรรม",
+      "targetCount": 36,
+      "existingCount": null,
+      "status": "inventory-pending"
+    },
+    {
+      "id": "actions_routines",
+      "title": "Actions & daily routines",
+      "thai": "การกระทำและกิจวัตรประจำวัน",
+      "targetCount": 36,
+      "existingCount": null,
+      "status": "inventory-pending"
+    },
+    {
+      "id": "community_health_safety",
+      "title": "Community, health & safety",
+      "thai": "ชุมชน สุขภาพ และความปลอดภัย",
+      "targetCount": 36,
+      "existingCount": null,
+      "status": "inventory-pending"
+    }
+  ],
+  "items": [],
+  "notes": [
+    "The animal subcatalog remains in data/animal-emoji-library.json and is not copied into this manifest yet.",
+    "Existing course/game vocabulary must be parsed and deduplicated before general entries are added.",
+    "A visual token is not necessarily a separate image file; visual format and coverage must be tracked accurately."
+  ]
+}
