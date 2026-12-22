@@ -4054,7 +4054,7 @@
       "id": "puffin",
       "englishName": "Puffin",
       "thaiName": "นกพัฟฟิน",
-      "visualToken": "🐧",
+      "visualToken": "🐦",
       "category": "birds",
       "source": "animal-subcatalog",
       "status": "existing"
@@ -4522,7 +4522,7 @@
       "id": "secretary_bird",
       "englishName": "Secretary bird",
       "thaiName": "นกเลขานุการ",
-      "visualToken": "🦅",
+      "visualToken": "🐦",
       "category": "birds",
       "source": "animal-subcatalog",
       "status": "existing"
