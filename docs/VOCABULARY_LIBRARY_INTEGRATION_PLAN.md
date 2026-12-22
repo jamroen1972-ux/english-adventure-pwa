@@ -30,5 +30,16 @@
 - Score, progress, restart, category selection, and saved best score remain functional.
 - The original 12-animal pool is still available as a rollback path.
 
-## Current status
-This is a planning document only. No gameplay source has been changed, the feature flag remains false, and no integration, merge, or deployment has occurred. Proceed to implementation only after explicit approval of the integration stage.
+## Implementation status (2026-12-22)
+- Added `vocabulary-library-loader.js`: fetches the unified JSON only when called, validates schema version, library ID, 1,200-item count, required fields, duplicate IDs/English/Thai names, and supported categories.
+- The loader groups the 589 animal entries into one `animals` game category and maps the 611 non-animal entries into the 17 everyday-learning categories.
+- Added a disabled-by-default integration hook in `animal-words.html`. When enabled, it loads the selected category data through the loader; if loading or validation fails, the original hard-coded game pools remain the fallback.
+- No changes were made to `courses.js`, scoring, question flow, saved-score keys, rendering logic, or the existing 12-animal fallback.
+- `USE_EXPANDED_LIBRARY` remains `false`; the manifest's `featureEnabled` remains `false`. No merge or deployment has occurred.
+
+## Checks completed
+- Confirmed the source JSON contains 1,200 entries: 589 animals and 611 non-animals.
+- Confirmed the loader is referenced by the game page and the default feature flag is off.
+- Confirmed the original animal fallback is still present.
+- Confirmed the loader groups all catalog records into 18 game categories (animals plus 17 non-animal categories).
+- These are static/source checks only. Browser gameplay, mobile/head-unit rendering, network-failure fallback, and enabled-mode acceptance checks have not yet been run.
