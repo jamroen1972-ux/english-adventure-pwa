@@ -17,7 +17,7 @@
       "id": "animals",
       "targetCount": 589,
       "actualCount": 589,
-      "status": "reptile-fish-amphibian-insect-review-batch"
+      "status": "crustacean-mollusk-invertebrate-arachnid-review-batch"
     },
     {
       "id": "numbers_quantities",
@@ -138,6 +138,7 @@
     "Animal review batch 3: continued mammal visual review; replaced misleading seal, zebra and otter symbols for manatee, okapi and platypus, and used a neutral symbol for spotted hyena. Full mammal category review is still in progress.",
     "Animal review batch 4: began bird review; corrected clear Thai naming errors for black-necked stilt, bustard, common loon and common raven. The bird review is incremental and remaining bird entries still need review.",
     "Animal review batch 5: continued the bird pass across the remaining bird records, checking Thai labels and whether the emoji suggested an unrelated species. Replaced the penguin symbol for puffin and the eagle symbol for secretary bird with a neutral bird symbol because neither had a suitable dedicated emoji. This avoids presenting a different species as the target. Bird review remains incremental; generic bird symbols are representative rather than species-accurate illustrations.",
-    "Animal review batch 6: checked reptiles, fish, amphibians, and insects for clear Thai-label or emoji mismatches. Updated the Thai wording for Asian common toad, caecilian, marsh frog, painted turtle, Atlantic herring, and sea cucumber. Replaced clearly misleading ant/fly/beetle/cricket-like emoji assignments for several insects with a neutral small-creature symbol; emoji remain representative cues, not exact species images. Review is incremental and not a claim of full taxonomic validation."
+    "Animal review batch 6: checked reptiles, fish, amphibians, and insects for clear Thai-label or emoji mismatches. Updated the Thai wording for Asian common toad, caecilian, marsh frog, painted turtle, Atlantic herring, and sea cucumber. Replaced clearly misleading ant/fly/beetle/cricket-like emoji assignments for several insects with a neutral small-creature symbol; emoji remain representative cues, not exact species images. Review is incremental and not a claim of full taxonomic validation.",
+    "Animal review batch 7: reviewed crustaceans, mollusks, invertebrates and arachnids; reclassified horseshoe crab under invertebrates, clarified Harvestman Thai naming, and replaced several misleading emoji with neutral representative cues. Catalog remains 1,200 entries with 589 animals and 611 non-animal items; full taxonomic validation is not claimed."
   ]
 }
