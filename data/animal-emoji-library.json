@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "visualMode": "emoji",
+  "featureEnabled": false,
+  "baselineSource": "animal-words.html ANIMALS (verified current source, 2026-12-22)",
+  "targetCount": 1000,
+  "items": [
+    {
+      "id": "dog",
+      "englishName": "DOG",
+      "thaiName": "หมา",
+      "visualToken": "🐶",
+      "category": "mammals"
+    },
+    {
+      "id": "cat",
+      "englishName": "CAT",
+      "thaiName": "แมว",
+      "visualToken": "🐱",
+      "category": "mammals"
+    },
+    {
+      "id": "bird",
+      "englishName": "BIRD",
+      "thaiName": "นก",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "fish",
+      "englishName": "FISH",
+      "thaiName": "ปลา",
+      "visualToken": "🐟",
+      "category": "fish"
+    },
+    {
+      "id": "duck",
+      "englishName": "DUCK",
+      "thaiName": "เป็ด",
+      "visualToken": "🦆",
+      "category": "birds"
+    },
+    {
+      "id": "pig",
+      "englishName": "PIG",
+      "thaiName": "หมู",
+      "visualToken": "🐷",
+      "category": "mammals"
+    },
+    {
+      "id": "cow",
+      "englishName": "COW",
+      "thaiName": "วัว",
+      "visualToken": "🐮",
+      "category": "mammals"
+    },
+    {
+      "id": "rabbit",
+      "englishName": "RABBIT",
+      "thaiName": "กระต่าย",
+      "visualToken": "🐰",
+      "category": "mammals"
+    },
+    {
+      "id": "elephant",
+      "englishName": "ELEPHANT",
+      "thaiName": "ช้าง",
+      "visualToken": "🐘",
+      "category": "mammals"
+    },
+    {
+      "id": "monkey",
+      "englishName": "MONKEY",
+      "thaiName": "ลิง",
+      "visualToken": "🐵",
+      "category": "mammals"
+    },
+    {
+      "id": "lion",
+      "englishName": "LION",
+      "thaiName": "สิงโต",
+      "visualToken": "🦁",
+      "category": "mammals"
+    },
+    {
+      "id": "frog",
+      "englishName": "FROG",
+      "thaiName": "กบ",
+      "visualToken": "🐸",
+      "category": "amphibians"
+    }
+  ]
+}
