@@ -204,8 +204,22 @@ function finish(){
   say('You got '+right+' out of '+TOTAL+'. '+(right>=8?'Great job!':right>=5?'Good job!':'Keep trying!'));
   if(right>=5)[523,659,784,1047].forEach((f,i)=>beep(f,.3,'triangle',0,.18,i*.14));
 }
-function menu(){
+async function menu(){
   loadBest();
+  if(USE_EXPANDED_LIBRARY&&!libraryReady){
+    panel.innerHTML='<h1>Word Jump</h1><p>กำลังเตรียมคลังคำศัพท์…</p>';
+    panel.style.display='block';
+    try{
+      const library=await VocabLibraryLoader.load();
+      Object.keys(library.categories).forEach(k=>{CATS[k]=library.categories[k]});
+      libraryReady=true;
+      if(!CATS[cat])cat='animals';
+    }catch(error){
+      console.warn('Vocabulary library fallback:',error);
+      libraryReady=false;
+      CATS.animals={n:'🐶 สัตว์',d:ANIMALS};
+    }
+  }
   panel.innerHTML='<h1>Word Jump</h1><p>เลือกหมวด</p><div>'+Object.keys(CATS).map(k=>'<button class="chip'+(k===cat?' sel':'')+'" data-cat="'+k+'">'+CATS[k].n+'</button>').join('')+'</div><p>เลือกโหมด</p><div><button class="chip'+(mode==='word'?' sel':'')+'" data-mode="word">🔤 เลือกคำ</button><button class="chip'+(mode==='spell'?' sel':'')+'" data-mode="spell">✏️ สะกดคำ</button></div>'+(best?'<p style="font-size:14px;opacity:.7">คะแนนสูงสุด '+best+'</p>':'')+'<button class="go" data-a="go">เริ่มเล่น</button>';
   panel.style.display='block';
 }
