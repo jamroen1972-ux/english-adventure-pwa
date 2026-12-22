@@ -435,7 +435,7 @@
     {
       "id": "house_frog",
       "englishName": "Asian common toad",
-      "thaiName": "คางคกบ้านเอเชีย",
+      "thaiName": "คางคกเอเชียทั่วไป",
       "visualToken": "🐸",
       "category": "amphibians",
       "source": "animal-subcatalog",
@@ -480,7 +480,7 @@
     {
       "id": "herring",
       "englishName": "Atlantic herring",
-      "thaiName": "ปลาเฮร์ริงแอตแลนติก",
+      "thaiName": "ปลาแฮร์ริงแอตแลนติก",
       "visualToken": "🐟",
       "category": "fish",
       "source": "animal-subcatalog",
@@ -1155,7 +1155,7 @@
     {
       "id": "caecilian",
       "englishName": "Caecilian",
-      "thaiName": "เขียดงู",
+      "thaiName": "เขียดงู (สัตว์สะเทินน้ำสะเทินบกไม่มีขา)",
       "visualToken": "🐸",
       "category": "amphibians",
       "source": "animal-subcatalog",
@@ -1714,7 +1714,7 @@
       "id": "dragonfly",
       "englishName": "Dragonfly",
       "thaiName": "แมลงปอ",
-      "visualToken": "🪰",
+      "visualToken": "🐛",
       "category": "insects",
       "source": "animal-subcatalog",
       "status": "existing"
@@ -1723,7 +1723,7 @@
       "id": "dragonfly_nymph",
       "englishName": "Dragonfly nymph",
       "thaiName": "ตัวอ่อนแมลงปอ",
-      "visualToken": "🪲",
+      "visualToken": "🐛",
       "category": "insects",
       "source": "animal-subcatalog",
       "status": "existing"
@@ -1975,7 +1975,7 @@
       "id": "flea",
       "englishName": "Flea",
       "thaiName": "หมัด",
-      "visualToken": "🐜",
+      "visualToken": "🐛",
       "category": "insects",
       "source": "animal-subcatalog",
       "status": "existing"
@@ -3037,7 +3037,7 @@
       "id": "Leaf insect",
       "englishName": "Leaf insect",
       "thaiName": "แมลงใบไม้",
-      "visualToken": "🦗",
+      "visualToken": "🐛",
       "category": "insects",
       "source": "animal-subcatalog",
       "status": "existing"
@@ -3145,7 +3145,7 @@
       "id": "louse",
       "englishName": "Louse",
       "thaiName": "เหา",
-      "visualToken": "🐜",
+      "visualToken": "🐛",
       "category": "insects",
       "source": "animal-subcatalog",
       "status": "existing"
@@ -3279,7 +3279,7 @@
     {
       "id": "marsh_frog",
       "englishName": "Marsh frog",
-      "thaiName": "กบหนอง",
+      "thaiName": "กบหนองน้ำ",
       "visualToken": "🐸",
       "category": "amphibians",
       "source": "animal-subcatalog",
@@ -3298,7 +3298,7 @@
       "id": "Mayfly",
       "englishName": "Mayfly",
       "thaiName": "แมลงชีปะขาว",
-      "visualToken": "🪰",
+      "visualToken": "🐛",
       "category": "insects",
       "source": "animal-subcatalog",
       "status": "existing"
@@ -3747,7 +3747,7 @@
     {
       "id": "painted_turtle",
       "englishName": "Painted turtle",
-      "thaiName": "เต่าทาสี",
+      "thaiName": "เต่าเพนต์",
       "visualToken": "🐢",
       "category": "reptiles",
       "source": "animal-subcatalog",
@@ -4422,7 +4422,7 @@
     {
       "id": "sea_cucumber",
       "englishName": "Sea cucumber",
-      "thaiName": "ปลิงทะเล",
+      "thaiName": "แตงกวาทะเล (ปลิงทะเล)",
       "visualToken": "🪸",
       "category": "invertebrates",
       "source": "animal-subcatalog",
@@ -5035,7 +5035,7 @@
       "id": "Tsetse fly",
       "englishName": "Tsetse fly",
       "thaiName": "แมลงวันเซตซี",
-      "visualToken": "🪰",
+      "visualToken": "🐛",
       "category": "insects",
       "source": "animal-subcatalog",
       "status": "existing"
@@ -5170,7 +5170,7 @@
       "id": "water_strider",
       "englishName": "Water strider",
       "thaiName": "จิงโจ้น้ำ",
-      "visualToken": "🐜",
+      "visualToken": "🐛",
       "category": "insects",
       "source": "animal-subcatalog",
       "status": "existing"
@@ -5260,7 +5260,7 @@
       "id": "Whitefly",
       "englishName": "Whitefly",
       "thaiName": "แมลงหวี่ขาว",
-      "visualToken": "🪰",
+      "visualToken": "🐛",
       "category": "insects",
       "source": "animal-subcatalog",
       "status": "existing"
