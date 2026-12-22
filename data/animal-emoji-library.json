@@ -3371,6 +3371,125 @@
       "thaiName": "ปูหิมะ",
       "visualToken": "🦀",
       "category": "crustaceans"
+    },
+    {
+      "id": "bactrian_camel",
+      "englishName": "Bactrian camel",
+      "thaiName": "อูฐสองหนอก",
+      "visualToken": "🐫",
+      "category": "mammals"
+    },
+    {
+      "id": "black_footed_ferret",
+      "englishName": "Black-footed ferret",
+      "thaiName": "เฟอร์เร็ตเท้าดำ",
+      "visualToken": "🦦",
+      "category": "mammals"
+    },
+    {
+      "id": "african_fish_eagle",
+      "englishName": "African fish eagle",
+      "thaiName": "นกอินทรีปลาแอฟริกา",
+      "visualToken": "🦅",
+      "category": "birds"
+    },
+    {
+      "id": "american_flamingo",
+      "englishName": "American flamingo",
+      "thaiName": "นกฟลามิงโกอเมริกัน",
+      "visualToken": "🦩",
+      "category": "birds"
+    },
+    {
+      "id": "atlantic_puffin",
+      "englishName": "Atlantic puffin",
+      "thaiName": "นกพัฟฟินแอตแลนติก",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "belted_kingfisher",
+      "englishName": "Belted kingfisher",
+      "thaiName": "นกกระเต็นคาดอก",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "black_swan",
+      "englishName": "Black swan",
+      "thaiName": "หงส์ดำ",
+      "visualToken": "🦢",
+      "category": "birds"
+    },
+    {
+      "id": "common_raven",
+      "englishName": "Common raven",
+      "thaiName": "อีกาดำ",
+      "visualToken": "🐦‍⬛",
+      "category": "birds"
+    },
+    {
+      "id": "great_blue_heron",
+      "englishName": "Great blue heron",
+      "thaiName": "นกกระสาสีน้ำเงินใหญ่",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "green_heron",
+      "englishName": "Green heron",
+      "thaiName": "นกกระสาเขียว",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "kea",
+      "englishName": "Kea",
+      "thaiName": "นกแก้วเคีย",
+      "visualToken": "🦜",
+      "category": "birds"
+    },
+    {
+      "id": "african_spurred_tortoise",
+      "englishName": "African spurred tortoise",
+      "thaiName": "เต่าซูคาตา",
+      "visualToken": "🐢",
+      "category": "reptiles"
+    },
+    {
+      "id": "basilisk_lizard",
+      "englishName": "Basilisk lizard",
+      "thaiName": "กิ้งก่าบาซิลิสก์",
+      "visualToken": "🦎",
+      "category": "reptiles"
+    },
+    {
+      "id": "gharial",
+      "englishName": "Gharial",
+      "thaiName": "ตะโขง",
+      "visualToken": "🐊",
+      "category": "reptiles"
+    },
+    {
+      "id": "leatherback_sea_turtle",
+      "englishName": "Leatherback sea turtle",
+      "thaiName": "เต่ามะเฟือง",
+      "visualToken": "🐢",
+      "category": "reptiles"
+    },
+    {
+      "id": "milk_snake",
+      "englishName": "Milk snake",
+      "thaiName": "งูนม",
+      "visualToken": "🐍",
+      "category": "reptiles"
+    },
+    {
+      "id": "puff_adder",
+      "englishName": "Puff adder",
+      "thaiName": "งูพัฟแอดเดอร์",
+      "visualToken": "🐍",
+      "category": "reptiles"
     }
   ]
 }
