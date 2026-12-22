@@ -73,3 +73,11 @@ Every record has one emoji-style visual token. This matches the existing game's 
 - Corrected several clearly mismatched visual tokens: tofu, dragon fruit, guava, raspberry, neck, belt, earrings, pepper, tape, and pencil case.
 - The review is incremental, not a claim that all 1,200 entries have been individually verified. Some concepts have no exact dedicated emoji and use a reasonable representative symbol.
 - Revalidated 1,200 records, unique English names, unique IDs, unique Thai display names, and all required fields after the corrections.
+
+
+## Existing non-animal vocabulary review (2026-12-22)
+- Reviewed the 422 pre-existing non-animal source records for Thai translation clarity, category fit, and visual relevance.
+- Corrected weekday labels to include วัน and replaced number-like weekday visuals with calendar symbols; clarified lemon as เลมอน; adjusted visual tokens for eraser, catch, and collect stamps; changed favorite to ที่ชื่นชอบ.
+- Reclassified classroom under places_buildings and turtle under reptiles. This changes the animal-category count to 589 and non-animal count to 611 while preserving the 1,200-entry total.
+- Updated category totals in the manifest and revalidated unique IDs, English names, Thai display names, and required fields.
+- This is a review pass, not a guarantee that every emoji is an exact depiction; some terms use representative symbols.
