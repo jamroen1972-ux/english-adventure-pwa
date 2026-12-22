@@ -42,4 +42,7 @@
 - Confirmed the loader is referenced by the game page and the default feature flag is off.
 - Confirmed the original animal fallback is still present.
 - Confirmed the loader groups all catalog records into 18 game categories (animals plus 17 non-animal categories).
-- These are static/source checks only. Browser gameplay, mobile/head-unit rendering, network-failure fallback, and enabled-mode acceptance checks have not yet been run.
+- Ran an isolated JavaScript simulation of the loader against the actual 1,200-entry JSON: successful load, 18 categories, 589/611 split, duplicate-ID rejection, missing-field rejection, offline rejection, and malformed-schema rejection all passed.
+- Parsed the loader and the game's inline JavaScript with the JavaScript Function constructor; both passed syntax checks.
+- Updated the game menu to await the library load before displaying categories when the feature flag is enabled. The menu therefore exposes the expanded categories only after a successful load.
+- These are source-level and isolated loader tests, not a real browser session. Three.js rendering, audio, touch interaction, full gameplay, and Android/head-unit rendering remain unverified.
