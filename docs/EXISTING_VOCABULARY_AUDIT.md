@@ -109,3 +109,10 @@ Every record has one emoji-style visual token. This matches the existing game's 
 - Began review of bird entries for Thai-name accuracy and category clarity.
 - Corrected clear translation issues: Black-necked stilt to นกตีนเทียนคอดำ; Bustard to นกกระทาใหญ่; Common loon to นกดำน้ำใหญ่; Common raven to อีกาใหญ่.
 - Revalidated the complete catalog: 1,200 records, 589 animal-category entries, unique IDs/English/Thai names, and no missing required fields. Bird review remains in progress.
+
+
+## Animal review — bird batch 2 (2026-12-22)
+- Continued the bird review beyond the first 70 records, checking Thai labels, category placement, and whether visual tokens suggested an unrelated species.
+- Replaced the penguin symbol for Puffin and the eagle symbol for Secretary bird with a neutral bird symbol; neither has a suitable dedicated emoji in the current visual style.
+- Other generic bird symbols remain representative cues, not species-accurate illustrations. Remaining animal categories still require review before integration.
+- The 1,200-entry library remains separate from game source; feature flag remains disabled.
