@@ -9307,10 +9307,10 @@
       "status": "new"
     },
     {
-      "id": "vocab-coral",
-      "englishName": "coral",
-      "thaiName": "สีปะการัง",
-      "visualToken": "🪸",
+      "id": "vocab-charcoal",
+      "englishName": "charcoal",
+      "thaiName": "สีเทาถ่าน",
+      "visualToken": "🩶",
       "category": "colors_shapes",
       "source": "new-curated",
       "status": "new"
@@ -9874,10 +9874,10 @@
       "status": "new"
     },
     {
-      "id": "vocab-chicken",
-      "englishName": "chicken",
-      "thaiName": "เนื้อไก่",
-      "visualToken": "🍗",
+      "id": "vocab-tofu",
+      "englishName": "tofu",
+      "thaiName": "เต้าหู้",
+      "visualToken": "🥢",
       "category": "food_drinks",
       "source": "new-curated",
       "status": "new"
