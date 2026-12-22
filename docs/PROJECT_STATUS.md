@@ -31,3 +31,12 @@ Both feature/gemini-live-audio and feature/smart-live-classroom contain gemini-l
 
 ## Recovery policy revision (supersedes ten-digit requirement)
 Both Live branches now allow user-selected recovery strings of at least six characters, no fixed length or required character mix. Existing normalization removes whitespace and lowercases; legacy hashes still accepted. PIN remains six digits. Cache parent-pin-v3. Commits 6bce727 and cb3337e. Email OTP and deployment/device QA remain pending. No data or existing credentials cleared.
+
+
+## การเชื่อมบัญชีเดิมและ Cloud Hosting (บันทึก 2026-12-22)
+- GitHub เป็นที่เก็บ source code; Cloudflare Pages น่าจะเป็น host ของ URL `.pages.dev` ที่ใช้ทดสอบ แต่ยังไม่ได้ตรวจ Dashboard ยืนยัน project/account จริง
+- ต้องใช้บัญชี GitHub เดิมที่เข้าถึง repository และบัญชี Cloudflare เดิมที่เป็นเจ้าของ Pages project (หรือได้รับ authorization) เพื่อเชื่อม Git integration
+- Production branch ต้องคงเป็น `main`; branch `feature/animal-photo-library-1000` ใช้ Preview เท่านั้น
+- ตรวจ deployment record, branch และ commit SHA ก่อนทดสอบ URL; ห้าม merge หรือ deploy production โดยไม่มีอนุมัติ
+- ยังไม่ยืนยันค่า build settings หรือสถานะ Git integration ใน Cloudflare Dashboard. README ยังกล่าวถึง GitHub Pages จึงต้องตรวจความต่างของเอกสารกับ hosting จริงก่อนแก้การตั้งค่า
+- ห้ามส่งรหัสผ่าน, API token หรือ secret ผ่านแชต. ใช้ขั้นตอน authorize ของผู้ให้บริการเท่านั้น.
