@@ -9490,7 +9490,7 @@
       "id": "vocab-neck",
       "englishName": "neck",
       "thaiName": "คอ",
-      "visualToken": "🧣",
+      "visualToken": "🧍",
       "category": "body_parts",
       "source": "new-curated",
       "status": "new"
@@ -9661,7 +9661,7 @@
       "id": "vocab-belt",
       "englishName": "belt",
       "thaiName": "เข็มขัด",
-      "visualToken": "🥋",
+      "visualToken": "👖",
       "category": "clothing",
       "source": "new-curated",
       "status": "new"
@@ -9805,7 +9805,7 @@
       "id": "vocab-earrings",
       "englishName": "earrings",
       "thaiName": "ต่างหู",
-      "visualToken": "💎",
+      "visualToken": "👂",
       "category": "accessories_personal_items",
       "source": "new-curated",
       "status": "new"
@@ -9877,7 +9877,7 @@
       "id": "vocab-tofu",
       "englishName": "tofu",
       "thaiName": "เต้าหู้",
-      "visualToken": "🥢",
+      "visualToken": "🍲",
       "category": "food_drinks",
       "source": "new-curated",
       "status": "new"
@@ -10030,7 +10030,7 @@
       "id": "vocab-pepper",
       "englishName": "pepper",
       "thaiName": "พริกไทย",
-      "visualToken": "🌶️",
+      "visualToken": "🫙",
       "category": "food_drinks",
       "source": "new-curated",
       "status": "new"
@@ -10057,7 +10057,7 @@
       "id": "vocab-guava",
       "englishName": "guava",
       "thaiName": "ฝรั่ง",
-      "visualToken": "🟢",
+      "visualToken": "🍐",
       "category": "fruits_vegetables",
       "source": "new-curated",
       "status": "new"
@@ -10066,7 +10066,7 @@
       "id": "vocab-dragon-fruit",
       "englishName": "dragon fruit",
       "thaiName": "แก้วมังกร",
-      "visualToken": "🐉",
+      "visualToken": "🍈",
       "category": "fruits_vegetables",
       "source": "new-curated",
       "status": "new"
@@ -10120,7 +10120,7 @@
       "id": "vocab-raspberry",
       "englishName": "raspberry",
       "thaiName": "ราสป์เบอร์รี",
-      "visualToken": "🍇",
+      "visualToken": "🍓",
       "category": "fruits_vegetables",
       "source": "new-curated",
       "status": "new"
@@ -10516,7 +10516,7 @@
       "id": "vocab-tape",
       "englishName": "tape",
       "thaiName": "เทปกาว",
-      "visualToken": "📏",
+      "visualToken": "🩹",
       "category": "school_supplies",
       "source": "new-curated",
       "status": "new"
@@ -10570,7 +10570,7 @@
       "id": "vocab-pencil-case",
       "englishName": "pencil case",
       "thaiName": "กล่องดินสอ",
-      "visualToken": "🖊️",
+      "visualToken": "🧰",
       "category": "school_supplies",
       "source": "new-curated",
       "status": "new"
