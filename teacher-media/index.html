@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#4f73ec">
+<title>คลังสื่อการสอนสำหรับครู | English Adventure</title>
+<style>
+:root{font-family:Nunito,"Noto Sans Thai",system-ui,sans-serif;color:#203252;background:#f5f7fc}*{box-sizing:border-box}body{margin:0}.wrap{max-width:1100px;margin:auto;padding:22px 16px 50px}.head{background:linear-gradient(120deg,#496dea,#8da5ff);color:white;border-radius:24px;padding:24px}.head h1{margin:0 0 6px;font-size:clamp(24px,5vw,34px)}.head p{margin:0;line-height:1.6}.stats{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}.stat{background:white;border:1px solid #e4eaf5;border-radius:14px;padding:12px 16px;font-weight:800}.tools{display:grid;grid-template-columns:1fr;gap:12px;margin:18px 0}.search{width:100%;border:1px solid #d9e2f2;border-radius:14px;padding:13px 15px;font:inherit;background:white}.cats{display:flex;gap:8px;overflow:auto;padding:2px 0 8px}.cat{white-space:nowrap;border:1px solid #dbe3f1;border-radius:999px;background:white;padding:9px 13px;font:inherit;font-weight:800;color:#415477}.cat.active{background:#4f73ec;color:white;border-color:#4f73ec}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:12px}.item{background:white;border:1px solid #e4eaf5;border-radius:17px;padding:12px;min-width:0}.visual{height:116px;border-radius:12px;background:#f1f5ff;display:grid;place-items:center;overflow:hidden;font-size:62px}.visual img{width:100%;height:100%;object-fit:cover}.en{font-size:16px;font-weight:900;margin-top:9px}.th{font-size:13px;color:#63718b}.tag{display:inline-block;margin-top:8px;padding:4px 8px;background:#eef2ff;color:#526fe0;border-radius:8px;font-size:11px;font-weight:800}.empty{padding:35px;text-align:center;color:#65738d}.note{font-size:12px;color:#6a7890;line-height:1.7;margin-top:16px}@media(min-width:700px){.tools{grid-template-columns:1fr}.grid{grid-template-columns:repeat(auto-fill,minmax(175px,1fr))}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header class="head">
+<h1>📚 คลังสื่อการสอน English Adventure</h1>
+<p>พื้นที่แยกสำหรับครูค้นหาและเปิดดูภาพประกอบคำศัพท์ ใช้เป็นสื่อหน้าชั้นเรียนได้ โดยไม่เปลี่ยนระบบเกมเดิม</p>
+</header>
+<div class="stats"><div class="stat" id="count">กำลังโหลดคลังข้อมูล…</div><div class="stat" id="photoCount">กำลังตรวจสอบภาพถ่าย…</div></div>
+<section class="tools">
+<input id="search" class="search" type="search" placeholder="ค้นหาคำศัพท์ภาษาอังกฤษหรือภาษาไทย…" autocomplete="off">
+<div class="cats" id="categories" aria-label="หมวดหมู่"></div>
+</section>
+<section class="grid" id="items" aria-live="polite"></section>
+<p class="note">หมายเหตุ: คลังคำศัพท์ 1,200 รายการเดิมใช้สัญลักษณ์ภาพประกอบ (Emoji) เป็นภาพแทนคำศัพท์ ไม่ใช่ไฟล์ภาพถ่ายจริงทั้งหมด ขณะเริ่มต้นมีภาพถ่ายจริงที่ผ่านการบันทึกแหล่งที่มาและสัญญาอนุญาต 3 ภาพเท่านั้น ภาพเพิ่มเติมจะต้องตรวจสอบคุณภาพและสิทธิ์การใช้งานก่อนนำเข้า</p>
+</main>
+<script>
+(()=> {
+const $=id=>document.getElementById(id);
+const state={all:[],photos:[],category:"all",query:""};
+const labels={all:"ทั้งหมด",animals:"สัตว์",numbers_quantities:"ตัวเลขและปริมาณ",colors_shapes:"สีและรูปทรง",body_parts:"ร่างกาย",clothing:"เสื้อผ้า",accessories_personal_items:"เครื่องแต่งกายและของใช้",food_drinks:"อาหารและเครื่องดื่ม",fruits_vegetables:"ผักและผลไม้",household_furniture:"ของใช้ในบ้าน",appliances:"เครื่องใช้ไฟฟ้า",school_supplies:"อุปกรณ์การเรียน",transportation:"การเดินทาง",places_buildings:"สถานที่และอาคาร",people_occupations:"บุคคลและอาชีพ",nature_weather:"ธรรมชาติและอากาศ",sports_activities:"กีฬาและกิจกรรม",actions_routines:"การกระทำและกิจวัตร",community_health_safety:"ชุมชน สุขภาพ และความปลอดภัย"};
+function isAnimal(x){return x.source==="animal-subcatalog"}
+function groupOf(x){return isAnimal(x)?"animals":x.category}
+function renderCats(){
+ const keys=["all",...Object.keys(labels).filter(k=>k!=="all")];
+ $("categories").innerHTML=keys.map(k=>'<button class="cat '+(state.category===k?'active':'')+'" data-cat="'+k+'">'+labels[k]+'</button>').join("");
+ $("categories").querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{state.category=b.dataset.cat;renderCats();render()}));
+}
+function render(){
+ const q=state.query.toLocaleLowerCase();
+ const list=state.all.filter(x=>(state.category==="all"||groupOf(x)===state.category)&&(!q||(x.englishName+" "+x.thaiName).toLocaleLowerCase().includes(q)));
+ $("count").textContent="แสดง "+list.length.toLocaleString("th-TH")+" / "+state.all.length.toLocaleString("th-TH")+" รายการ";
+ if(!list.length){$("items").innerHTML='<div class="empty">ไม่พบคำศัพท์ที่ค้นหา</div>';return}
+ const photoByName=new Map(state.photos.map(p=>[p.englishName.toLowerCase(),p]));
+ $("items").innerHTML=list.slice(0,240).map(x=>{
+  const p=photoByName.get(x.englishName.toLowerCase());
+  const visual=p?'<img loading="lazy" src="'+p.imageUrl+'" alt="'+(p.altTh||x.thaiName).replace(/"/g,"&quot;")+'">':(x.visualToken||"📘");
+  return '<article class="item"><div class="visual">'+visual+'</div><div class="en">'+x.englishName+'</div><div class="th">'+x.thaiName+'</div><span class="tag">'+(p?"ภาพถ่ายจริง":"ภาพสัญลักษณ์")+'</span></article>';
+ }).join("");
+ if(list.length>240)$("items").insertAdjacentHTML("beforeend",'<div class="empty">แสดง 240 รายการแรกจากผลค้นหา กรุณาพิมพ์คำค้นเพื่อจำกัดผลลัพธ์</div>');
+}
+async function init(){
+ try{
+  const [v,p]=await Promise.all([fetch("./data/vocabulary-library.json").then(r=>{if(!r.ok)throw Error("โหลดคำศัพท์ไม่สำเร็จ");return r.json()}),fetch("./data/animal-photo-library.json").then(r=>{if(!r.ok)throw Error("โหลดข้อมูลภาพไม่สำเร็จ");return r.json()})]);
+  if(!Array.isArray(v.items)||v.items.length!==1200)throw Error("จำนวนคำศัพท์ไม่ตรงตามที่กำหนด");
+  state.all=v.items;state.photos=Array.isArray(p.items)?p.items:[];
+  $("photoCount").textContent="ภาพถ่ายจริง "+state.photos.length+" ภาพ";
+  renderCats();render();
+ }catch(e){$("count").textContent="โหลดคลังข้อมูลไม่สำเร็จ";$("items").innerHTML='<div class="empty">'+e.message+'</div>'}
+}
+$("search").addEventListener("input",e=>{state.query=e.target.value;render()});
+init();
+})();
+</script>
+</body>
+</html>
