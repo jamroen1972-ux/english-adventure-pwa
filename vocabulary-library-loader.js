@@ -7,7 +7,7 @@
   const LABELS={
     animals:'🐾 สัตว์',numbers:'🔢 ตัวเลข',colors:'🎨 สี',
     body:'🖐️ ร่างกาย',clothing:'👕 เสื้อผ้า',accessories_personal_items:'🎒 ของใช้ส่วนตัว',
-    food_drinks:'🍽️ อาหารและเครื่องดื่ม',fruits_vegetables:'🍎 ผักและผลไม้',
+    food_drinks:'🍽️ อาหารและเครื่องดื่ม',fruits:'🍎 ผักและผลไม้',
     household_furniture:'🪑 ของใช้ในบ้าน',appliances:'🔌 เครื่องใช้ไฟฟ้า',
     school_supplies:'✏️ อุปกรณ์การเรียน',transportation:'🚌 การเดินทาง',
     places_buildings:'🏫 สถานที่และอาคาร',people_occupations:'👨‍🍳 ผู้คนและอาชีพ',
