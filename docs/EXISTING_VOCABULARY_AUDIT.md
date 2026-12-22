@@ -48,8 +48,16 @@ Added **190** new non-animal entries, selected to expand underrepresented catego
 | Community, health & safety | 77 |
 | **Total** | **1,200** |
 
+## Validation results
+A fresh fetch of the committed unified catalog confirmed:
+- 1,200 records and 1,200 unique normalized English names.
+- 1,200 unique record IDs.
+- 1,200 unique Thai display names after resolving six duplicate-translation cases (including plural/singular distinctions and color/food ambiguity).
+- 0 missing required fields (ID, English name, Thai name, visual token, category).
+- The 18-category target allocation sums to exactly 1,200.
+
 ## Visual coverage
-Every record has one emoji-style visual token. This matches the existing game's visual approach and canvas texture pipeline. It does **not** mean the repository contains 1,200 separate photo or illustration files.
+Every record has one emoji-style visual token. This matches the existing game's visual approach and canvas texture pipeline. Color entries use explicit color swatches where supported. It does **not** mean the repository contains 1,200 separate photo or illustration files. Exact visual suitability and age-appropriate presentation still need a dedicated review before integration.
 
 ## Safety and implementation status
 - The unified catalog is stored separately in `data/vocabulary-library.json`.
