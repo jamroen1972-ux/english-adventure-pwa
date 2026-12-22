@@ -5,8 +5,8 @@
   const SCHEMA_VERSION=1;
   const ANIMAL_GROUPS=new Set(['mammals','birds','reptiles','fish','amphibians','insects','crustaceans','mollusks','invertebrates','arachnids']);
   const LABELS={
-    animals:'🐾 สัตว์',numbers_quantities:'🔢 ตัวเลขและจำนวน',colors_shapes:'🎨 สีและรูปทรง',
-    body_parts:'🖐️ ร่างกาย',clothing:'👕 เสื้อผ้า',accessories_personal_items:'🎒 ของใช้ส่วนตัว',
+    animals:'🐾 สัตว์',numbers:'🔢 ตัวเลข',colors:'🎨 สี',
+    body:'🖐️ ร่างกาย',clothing:'👕 เสื้อผ้า',accessories_personal_items:'🎒 ของใช้ส่วนตัว',
     food_drinks:'🍽️ อาหารและเครื่องดื่ม',fruits_vegetables:'🍎 ผักและผลไม้',
     household_furniture:'🪑 ของใช้ในบ้าน',appliances:'🔌 เครื่องใช้ไฟฟ้า',
     school_supplies:'✏️ อุปกรณ์การเรียน',transportation:'🚌 การเดินทาง',
@@ -15,7 +15,11 @@
     actions_routines:'🏃 การกระทำและกิจวัตร',community_health_safety:'🏥 ชุมชน สุขภาพและความปลอดภัย'
   };
   const TOP_LEVEL=new Set(Object.keys(LABELS));
-  function groupFor(category){return ANIMAL_GROUPS.has(category)?'animals':category;}
+  function groupFor(category){
+    if(ANIMAL_GROUPS.has(category))return 'animals';
+    const aliases={numbers_quantities:'numbers',colors_shapes:'colors',body_parts:'body',fruits_vegetables:'fruits'};
+    return aliases[category]||category;
+  }
   function validate(payload){
     if(!payload||payload.schemaVersion!==SCHEMA_VERSION||payload.libraryId!=='english-adventure-vocabulary-1200')throw new Error('รูปแบบคลังคำศัพท์ไม่ตรงรุ่น');
     if(payload.targetCount!==EXPECTED_COUNT||!Array.isArray(payload.items)||payload.items.length!==EXPECTED_COUNT)throw new Error('จำนวนคำศัพท์ไม่ครบ 1,200 รายการ');
