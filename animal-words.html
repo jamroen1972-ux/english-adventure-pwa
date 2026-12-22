@@ -35,7 +35,9 @@ canvas{display:block;width:100%;height:100%;touch-action:none}
 <div id="hint"></div>
 <div id="panel"></div>
 <script src="./word-jump-grades-3-6/three.min.js"></script>
+<script src="./vocabulary-library-loader.js"></script>
 <script>
+const USE_EXPANDED_LIBRARY = false;
 const ANIMALS=[["DOG","หมา","🐶"],["CAT","แมว","🐱"],["BIRD","นก","🐦"],["FISH","ปลา","🐟"],["DUCK","เป็ด","🦆"],["PIG","หมู","🐷"],["COW","วัว","🐮"],["RABBIT","กระต่าย","🐰"],["ELEPHANT","ช้าง","🐘"],["MONKEY","ลิง","🐵"],["LION","สิงโต","🦁"],["FROG","กบ","🐸"]];
 const TOTAL=9;
 const CATS={
@@ -45,7 +47,7 @@ colors:{n:'🎨 สี',d:[["RED","สีแดง","#e53935"],["BLUE","สี�
 numbers:{n:'🔢 ตัวเลข',d:[["ONE","หนึ่ง","1"],["TWO","สอง","2"],["THREE","สาม","3"],["FOUR","สี่","4"],["FIVE","ห้า","5"],["SIX","หก","6"],["SEVEN","เจ็ด","7"],["EIGHT","แปด","8"],["NINE","เก้า","9"],["TEN","สิบ","10"]]},
 body:{n:'🖐️ ร่างกาย',d:[["EYE","ตา","👁️"],["EAR","หู","👂"],["NOSE","จมูก","👃"],["MOUTH","ปาก","👄"],["HAND","มือ","✋"],["FOOT","เท้า","🦶"],["LEG","ขา","🦵"],["ARM","แขน","💪"],["TOOTH","ฟัน","🦷"]]}
 };
-let POOL=ANIMALS,cat='animals',mode='word',ans='';
+let POOL=ANIMALS,cat='animals',mode='word',ans='',libraryReady=false;
 const hint=document.getElementById('hint');
 const dark=matchMedia('(prefers-color-scheme: dark)').matches;
 const canvas=document.getElementById('c');
@@ -135,8 +137,20 @@ function loadBest(){best=0;try{best=+localStorage.getItem(bk())||0}catch(e){}}
 const sc=document.getElementById('sc'),pg=document.getElementById('pg'),fb=document.getElementById('fb'),panel=document.getElementById('panel'),opts=[...document.querySelectorAll('.opt')];
 menu();
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function startGame(){
+async function startGame(){
   try{actx=actx||new (window.AudioContext||window.webkitAudioContext)();if(actx.state==='suspended')actx.resume()}catch(e){}
+  if(USE_EXPANDED_LIBRARY){
+    try{
+      const library=await VocabLibraryLoader.load();
+      Object.keys(library.categories).forEach(k=>{CATS[k]=library.categories[k]});
+      libraryReady=true;
+      if(!CATS[cat])cat='animals';
+    }catch(error){
+      libraryReady=false;
+      console.warn('Vocabulary library fallback:',error);
+      CATS.animals={n:'🐶 สัตว์',d:ANIMALS};
+    }
+  }
   POOL=CATS[cat].d;qs=shuffle(POOL).slice(0,TOTAL);qi=0;score=0;right=0;missed=[];
   sc.textContent='⭐ 0';panel.style.display='none';fb.style.display='none';
   nextQ();
