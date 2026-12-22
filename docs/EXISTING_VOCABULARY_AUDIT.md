@@ -66,3 +66,10 @@ Every record has one emoji-style visual token. This matches the existing game's 
 - The feature flag remains false.
 - No integration, merge, or deployment has been performed.
 - Thai translation, category assignment, and exact visual suitability still need dedicated review before game integration.
+
+
+## First semantic and visual review batch (2026-12-22)
+- Reviewed the 190 newly curated non-animal entries for Thai naming, category placement, and emoji relevance.
+- Corrected several clearly mismatched visual tokens: tofu, dragon fruit, guava, raspberry, neck, belt, earrings, pepper, tape, and pencil case.
+- The review is incremental, not a claim that all 1,200 entries have been individually verified. Some concepts have no exact dedicated emoji and use a reasonable representative symbol.
+- Revalidated 1,200 records, unique English names, unique IDs, unique Thai display names, and all required fields after the corrections.
