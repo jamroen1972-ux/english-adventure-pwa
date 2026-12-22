@@ -98,8 +98,10 @@ Before accepting a batch:
 ## Current phase status
 
 - Master plan: approved; documented in this file.
-- Existing animal subcatalog: 588 records; retained unchanged.
-- General vocabulary catalog: not yet created.
+- Existing animal subcatalog: 588 records; retained unchanged and verified for duplicate IDs, English names, and Thai names.
+- Initial read-only source scan completed; see `docs/EXISTING_VOCABULARY_AUDIT.md`.
+- Existing game has five vocabulary groups; course source has 12 grade/term packs and 38 unit declarations. Exact unique course-word count still requires parsing actual entry arrays separately from sentence templates.
+- General vocabulary master catalog: not yet created.
 - Cross-source duplicate audit: pending.
 - New general vocabulary entries and matching visuals: not yet added.
 - Game source, main branch, merge, and deployment: untouched.
