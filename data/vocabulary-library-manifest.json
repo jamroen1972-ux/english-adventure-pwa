@@ -17,7 +17,7 @@
       "id": "animals",
       "targetCount": 589,
       "actualCount": 589,
-      "status": "reviewed-batch-1"
+      "status": "mammal-review-batch-2"
     },
     {
       "id": "numbers_quantities",
@@ -133,6 +133,7 @@
     "Original game and course sources remain unchanged. The library is not integrated or enabled yet.",
     "Semantic Thai translation review, category suitability review, and visual match review remain before game integration.",
     "Review batch 2: reviewed all 422 pre-existing non-animal source records. Corrected weekday Thai labels and visuals, clarified lemon as เลมอน, improved several ambiguous visual tokens, moved classroom to places_buildings, and classified turtle under reptiles. Remaining entries have been reviewed at catalog level; emoji are representative rather than photographic assets.",
-    "Animal review batch 1: corrected several clear Thai-name and visual-token mismatches (African wild dog, blue dragon sea slug, sea urchin, water strider, teal duck, viper); catalog-level validation remains 1,200 unique entries. Remaining animal records still require review."
+    "Animal review batch 1: corrected several clear Thai-name and visual-token mismatches (African wild dog, blue dragon sea slug, sea urchin, water strider, teal duck, viper); catalog-level validation remains 1,200 unique entries. Remaining animal records still require review.",
+    "Animal review batch 2: reviewed a first mammal group; clarified aardwolf as ไฮยีนาดิน, added a child-friendly clarification for echidna, and replaced misleading other-species emoji for black-footed ferret, capybara, dugong and several mammals without a dedicated emoji with neutral paw symbols. Catalog validation remains 1,200 records with unique IDs, English and Thai names and no missing required fields."
   ]
 }
