@@ -90,3 +90,10 @@ Every record has one emoji-style visual token. This matches the existing game's 
 - Clarified viper as งูวงศ์ไวเปอร์.
 - Recalculated the library's top-level category totals from the actual records, resolving the stale 588-animal count in the catalog header. This is an incremental review; the remaining animal entries still require review.
 - Validation after edits: 1200 entries; 1200 unique IDs; 1200 unique English names; 1200 unique Thai names; 0 missing required fields; category sum 1200.
+
+
+## Animal review — mammal batch 2 (2026-12-22)
+- Reviewed a first batch of mammal records for Thai naming and misleading visual tokens.
+- Clarified aardwolf as ไฮยีนาดิน; added a child-friendly clarification for echidna; removed visually misleading tokens where the available emoji depicted another species (including black-footed ferret, capybara, and dugong).
+- Used neutral paw symbols for species without a dedicated emoji rather than substituting an unrelated animal. Emoji coverage remains symbolic, not species-accurate artwork.
+- Revalidated the unified catalog: 1,200 records; 1,200 unique IDs; 1,200 unique normalized English names; 1,200 unique Thai display names; 0 missing required fields; animal-category entries remain 589.
