@@ -138,3 +138,10 @@ Every record has one emoji-style visual token. This matches the existing game's 
 - Clarified Jackal as หมาจิ้งจอก to distinguish it from หมาใน (dhole); clarified Moose as กวางมูส; used the more standard child-facing สุนัข for Dog; and expanded Manatee as แมนนาที (วัวทะเล) to distinguish it from dugong.
 - Improved the Thai wording for Black-crowned night heron to นกยางกลางคืนมงกุฎดำ. Retained neutral bird symbols for Kiwi and Secretary bird because the available emoji do not depict those species accurately.
 - This remains an incremental review; no claim is made that all mammal or bird entries have been fully taxonomically verified. The 1,200-entry catalog balance and disabled feature flag are preserved.
+
+
+## Animal subcatalog synchronization — review batch 9 (2026-12-22)
+- Compared the animal-only subcatalog against the reviewed animal records in the unified 1,200-entry library.
+- Found 41 stale animal records in the subcatalog, where Thai labels, visual tokens, or category placement lagged behind the reviewed unified catalog. Synchronized those records to the unified source.
+- Added the existing course-sourced Turtle record to the animal subcatalog so it now contains all 589 animal-category records represented in the unified library.
+- Preserved existing IDs; no game source was modified. The subcatalog is now a synchronized data source, not a claim that all 589 animals have been taxonomically validated.
