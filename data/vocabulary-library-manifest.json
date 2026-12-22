@@ -4,7 +4,7 @@
   "title": "English Adventure Vocabulary Library",
   "targetCount": 1200,
   "visualTargetCount": 1200,
-  "status": "catalog-built-validated-review-pending",
+  "status": "animal-review-in-progress",
   "featureEnabled": false,
   "rules": {
     "preserveExistingVocabulary": true,
@@ -132,6 +132,7 @@
     "Each record has one emoji-style visual token; color entries use explicit swatches where supported. These are not 1,200 separate photo files.",
     "Original game and course sources remain unchanged. The library is not integrated or enabled yet.",
     "Semantic Thai translation review, category suitability review, and visual match review remain before game integration.",
-    "Review batch 2: reviewed all 422 pre-existing non-animal source records. Corrected weekday Thai labels and visuals, clarified lemon as เลมอน, improved several ambiguous visual tokens, moved classroom to places_buildings, and classified turtle under reptiles. Remaining entries have been reviewed at catalog level; emoji are representative rather than photographic assets."
+    "Review batch 2: reviewed all 422 pre-existing non-animal source records. Corrected weekday Thai labels and visuals, clarified lemon as เลมอน, improved several ambiguous visual tokens, moved classroom to places_buildings, and classified turtle under reptiles. Remaining entries have been reviewed at catalog level; emoji are representative rather than photographic assets.",
+    "Animal review batch 1: corrected several clear Thai-name and visual-token mismatches (African wild dog, blue dragon sea slug, sea urchin, water strider, teal duck, viper); catalog-level validation remains 1,200 unique entries. Remaining animal records still require review."
   ]
 }
