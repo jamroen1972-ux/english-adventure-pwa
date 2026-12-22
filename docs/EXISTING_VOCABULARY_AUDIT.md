@@ -97,3 +97,9 @@ Every record has one emoji-style visual token. This matches the existing game's 
 - Clarified aardwolf as ไฮยีนาดิน; added a child-friendly clarification for echidna; removed visually misleading tokens where the available emoji depicted another species (including black-footed ferret, capybara, and dugong).
 - Used neutral paw symbols for species without a dedicated emoji rather than substituting an unrelated animal. Emoji coverage remains symbolic, not species-accurate artwork.
 - Revalidated the unified catalog: 1,200 records; 1,200 unique IDs; 1,200 unique normalized English names; 1,200 unique Thai display names; 0 missing required fields; animal-category entries remain 589.
+
+
+## Animal review — mammal batch 3 (2026-12-22)
+- Continued checking mammal entries for obvious species-to-emoji mismatches.
+- Replaced the seal token for manatee, zebra token for okapi, and otter token for platypus; used a neutral paw token for spotted hyena because no exact dedicated emoji is available.
+- Revalidated the 1,200-entry catalog and uniqueness/required-field checks. Mammal review remains in progress.
