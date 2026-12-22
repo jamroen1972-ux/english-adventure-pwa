@@ -14,6 +14,12 @@ Build a library of 1,000 distinct animal vocabulary entries with lightweight emo
 - The source snapshot has an animals unit in `courses.js`; keep course vocabulary and game vocabulary aligned only through a deliberate, tested integration.
 - Do not claim that the current repository contains 600 animal entries: that count has not been verified in the current source snapshot. First inspect Git history/assets or user-provided evidence if the earlier 600-item library needs to be recovered.
 
+## Balanced animal coverage (2026-12-22)
+- Keep the collection balanced: do not overrepresent predators, dangerous wildlife, or exotic species.
+- Prioritize animals children may encounter in everyday surroundings: pets, farm animals, neighborhood birds, garden insects, common reptiles/amphibians, and familiar freshwater or household aquarium fish.
+- Include wild and less familiar animals for biodiversity, but balance them with common local and domestic animals.
+- Prefer clear, recognizable, age-appropriate emoji tokens; reuse a token when no species-specific emoji exists rather than choosing a misleading symbol.
+
 ## Visual rules
 - Prefer native emoji glyphs rendered through the current canvas texture path.
 - Emoji availability differs by device/OS. Provide a safe fallback glyph or simple colored symbol for unsupported emoji.
@@ -52,9 +58,9 @@ Mammals, birds, reptiles, amphibians, fish, insects, arachnids, crustaceans, mol
 - Do not merge or deploy until both the expanded catalog and the original mode pass tests and the user approves.
 
 ## Current implementation status
-- Canonical emoji data file currently contains 551 entries: 12 original game entries plus 539 additions across the mammal/invertebrate, bird, and reptile/amphibian/fish/marine vocabulary batches.
-- Batch checks confirmed unique IDs, English names, and Thai names at each write. The latest batch added 53 entries across mammals, birds, and reptiles. Thai common names, category assignments, and taxonomic accuracy still require a dedicated review pass before game integration.
-- The 1,000-entry target is **not yet complete**; 449 additional entries remain. The missing historical 600-entry source has not been fabricated.
+- Canonical emoji data file currently contains 588 entries: 12 original game entries plus 576 additions. Batch 8 added 37 everyday and community animals, including household pets, farm-animal terms, familiar neighborhood birds, garden/household fauna, and common freshwater species.
+- Batch checks confirmed unique IDs, English names, and Thai names at each write. Batch 8 added 37 entries across mammals, birds, reptiles, amphibians, fish, crustaceans, insects, invertebrates, and arachnids. The latest data validation found no duplicate IDs, English names, or Thai names and no missing required fields. Thai common names, category assignments, and taxonomic accuracy still require a dedicated review pass before game integration.
+- The 1,000-entry target is **not yet complete**; 412 additional entries remain. The missing historical 600-entry source has not been fabricated.
 - No game source file has been changed in this phase, so the current 12-item gameplay remains intact.
 
 ## Acceptance criteria
