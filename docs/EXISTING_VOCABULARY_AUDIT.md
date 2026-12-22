@@ -81,3 +81,12 @@ Every record has one emoji-style visual token. This matches the existing game's 
 - Reclassified classroom under places_buildings and turtle under reptiles. This changes the animal-category count to 589 and non-animal count to 611 while preserving the 1,200-entry total.
 - Updated category totals in the manifest and revalidated unique IDs, English names, Thai display names, and required fields.
 - This is a review pass, not a guarantee that every emoji is an exact depiction; some terms use representative symbols.
+
+
+## Animal review — first correction batch (2026-12-22)
+- Began the animal-library review, checking Thai naming and whether visual tokens identify the animal rather than merely its broad class.
+- Corrected clear issues: African wild dog Thai name to สุนัขป่าแอฟริกา; replaced the dragon icon for blue dragon sea slug; changed the sea urchin icon that depicted a land hedgehog; replaced a beetle icon for water strider; and used a duck icon for teal duck rather than a color swatch.
+- Kept representative marine-invertebrate symbols where no exact emoji exists; these remain approximate visual cues, not species-accurate illustrations.
+- Clarified viper as งูวงศ์ไวเปอร์.
+- Recalculated the library's top-level category totals from the actual records, resolving the stale 588-animal count in the catalog header. This is an incremental review; the remaining animal entries still require review.
+- Validation after edits: 1200 entries; 1200 unique IDs; 1200 unique English names; 1200 unique Thai names; 0 missing required fields; category sum 1200.
