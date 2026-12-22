@@ -3,7 +3,7 @@
   "visualMode": "emoji",
   "featureEnabled": false,
   "baselineSource": "animal-words.html ANIMALS (verified current source, 2026-12-22)",
-  "targetCount": 1000,
+  "targetCount": 588,
   "items": [
     {
       "id": "aardvark",
@@ -4121,5 +4121,6 @@
       "visualToken": "🕊️",
       "category": "birds"
     }
-  ]
+  ],
+  "catalogScope": "animals-only"
 }
