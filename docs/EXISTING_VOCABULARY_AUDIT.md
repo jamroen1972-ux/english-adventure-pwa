@@ -131,3 +131,10 @@ Every record has one emoji-style visual token. This matches the existing game's 
 - Replaced misleading snail/shell/spider-like emoji for blue dragon sea slug, nudibranch, harvestman, and tick with a neutral small-creature cue; changed sea cucumber to a worm-like cue. These are representative emoji, not exact illustrations.
 - Clarified Harvestman in Thai as แมงขายาว (ฮาร์เวสต์แมน) to avoid incorrectly teaching it as a true spider.
 - This is an incremental language/category/visual review, not a claim of complete taxonomic validation. The library remains 1,200 entries (589 animals and 611 non-animal entries); feature flag remains disabled and no game source, main branch, merge, or deployment was changed.
+
+
+## Animal review — additional mammal and bird corrections (2026-12-22)
+- Continued the incremental mammal and bird review, focusing only on clear wording or visual-cue issues found in this pass.
+- Clarified Jackal as หมาจิ้งจอก to distinguish it from หมาใน (dhole); clarified Moose as กวางมูส; used the more standard child-facing สุนัข for Dog; and expanded Manatee as แมนนาที (วัวทะเล) to distinguish it from dugong.
+- Improved the Thai wording for Black-crowned night heron to นกยางกลางคืนมงกุฎดำ. Retained neutral bird symbols for Kiwi and Secretary bird because the available emoji do not depict those species accurately.
+- This remains an incremental review; no claim is made that all mammal or bird entries have been fully taxonomically verified. The 1,200-entry catalog balance and disabled feature flag are preserved.
