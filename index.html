@@ -346,7 +346,7 @@ body.ea-settings-dark #settingsView .share-action-tiles button.action-square{wid
 </div>
 <script src="./polish.js" defer></script><script src="./motion.js" defer></script><script src="./cat.js" defer></script>
 <script>(()=>{const b=document.getElementById("eaErrorReport");if(!b)return;b.addEventListener("click",async()=>{const now=Date.now();let events=[];try{events=JSON.parse(localStorage.getItem("ea-smart-diagnostics")||"[]").filter(x=>now-x.t<604800000).slice(-250).map(x=>({t:Number(x.t),v:String(x.v).replace(/[^0-9.]/g,"").slice(0,12),code:String(x.code).replace(/[^A-Z_]/g,"").slice(0,60),n:Number(x.n)||0}))}catch(_){}const file=new File([JSON.stringify({app:"English Adventure",version:"11.01",exportedAt:new Date(now).toISOString(),events},null,2)],"English-Adventure-Error-Log-"+now+".json",{type:"application/json"});if(navigator.share&&navigator.canShare?.({files:[file]})){try{await navigator.share({files:[file],title:"English Adventure Error Log"});return}catch(e){if(e.name==="AbortError")return}}const u=URL.createObjectURL(file),a=document.createElement("a");a.href=u;a.download=file.name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),30000)})})();</script>
-<script src="./gemini-live-tutor.js?v=11.01-diagnostics-detail"></script>
+<script src="./gemini-live-tutor.js?v=11.02-original-visual-restore"></script>
 <script defer src="./gemini-live-assistant.js?v=10.61"></script>
 <script>
 (()=>{"use strict";
