@@ -56,6 +56,74 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "altEn": "A male African lion resting in the shade.",
       "altTh": "ภาพถ่ายสิงโตแอฟริกาเพศผู้กำลังนอนพักอยู่ในร่ม"
+    },
+    {
+      "id": "apple-001",
+      "englishName": "apple",
+      "thaiName": "แอปเปิล",
+      "category": "fruits_vegetables",
+      "tags": [
+        "fruit",
+        "food"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Apples_fruit.jpg/960px-Apples_fruit.jpg",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Apples_fruit.jpg",
+      "creator": "safaritravelplus",
+      "licenseName": "CC0 1.0 Universal Public Domain Dedication",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "altEn": "Green and red apples photographed together.",
+      "altTh": "ภาพถ่ายแอปเปิลสีเขียวและสีแดง"
+    },
+    {
+      "id": "banana-001",
+      "englishName": "banana",
+      "thaiName": "กล้วย",
+      "category": "fruits_vegetables",
+      "tags": [
+        "fruit",
+        "food"
+      ],
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Banana_Fruit.JPG/960px-Banana_Fruit.JPG",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Banana_Fruit.JPG",
+      "creator": "ZooFari",
+      "licenseName": "Public domain (released by author)",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Banana_Fruit.JPG",
+      "altEn": "A small bunch of ripe yellow bananas.",
+      "altTh": "ภาพถ่ายกล้วยสุกสีเหลืองหลายผล"
+    },
+    {
+      "id": "pencil-001",
+      "englishName": "pencil",
+      "thaiName": "ดินสอ",
+      "category": "school_supplies",
+      "tags": [
+        "school",
+        "stationery"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Pencil_time.jpg/960px-Pencil_time.jpg",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Pencil_time.jpg",
+      "creator": "Skeletons are the axiom",
+      "licenseName": "CC0 1.0 Universal Public Domain Dedication",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "altEn": "A close-up photograph of a pencil on a desk.",
+      "altTh": "ภาพถ่ายดินสอวางอยู่บนโต๊ะ"
+    },
+    {
+      "id": "scissors-001",
+      "englishName": "scissors",
+      "thaiName": "กรรไกร",
+      "category": "school_supplies",
+      "tags": [
+        "school",
+        "stationery"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/School_Supplies.jpg/960px-School_Supplies.jpg",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:School_Supplies.jpg",
+      "creator": "TheUltimateGrass",
+      "licenseName": "CC0 1.0 Universal Public Domain Dedication",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "altEn": "School supplies including a clearly visible pair of scissors, pencils, glue and a notebook.",
+      "altTh": "ภาพถ่ายอุปกรณ์การเรียน มีกรรไกร ดินสอ กาว และสมุด"
     }
   ]
 }
