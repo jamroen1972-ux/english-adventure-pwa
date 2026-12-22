@@ -1,98 +1,60 @@
-# English Adventure — Existing Vocabulary Source Audit
+# Existing Vocabulary Audit and Library Build
 
-## Scope and method
+## Source snapshot
+Read-only source inspection on 2026-12-22:
+- `courses.js` on `main`: `afdbe8f0c063f2d346c23fdef56a77864f066e50`
+- `animal-words.html` on `main`: `d5d9d3b69bd0eceb6ff2b26296c836c7b7812d5d`
+- Animal subcatalog on `feature/animal-photo-library-1000`: `42317e9a89abcc30084d1394a154f72e3458c668`
 
-Initial read-only inventory of the current `main` branch source files on 2026-12-22. This audit is a discovery record only; it does not modify the game or course source.
+## Existing source counts
+- 38 course unit declarations, each with 10 vocabulary entries: 380 rows.
+- Daily-life conversation arrays and extras: 84 tuple rows.
+- Existing non-animal game categories: 39 rows.
+- Raw non-animal source rows scanned: 503.
+- After exact normalized-English deduplication across course units, daily-life entries, and game categories, and excluding terms already in the 588-entry animal catalog: **422 unique existing non-animal vocabulary entries**.
+- Existing animal subcatalog: **588 entries**.
+- Existing library total before new additions: **1,010 unique entries**.
 
-Sources inspected:
-- `animal-words.html` — blob `d5d9d3b69bd0eceb6ff2b26296c836c7b7812d5d`
-- `courses.js` — blob `afdbe8f0c063f2d346c23fdef56a77864f066e50`
+## New additions
+Added **190** new non-animal entries, selected to expand underrepresented categories including clothing subtypes, food, fruits and vegetables, household objects, appliances, school supplies, and transportation.
 
-## Current game vocabulary groups
+## Final count
+- Existing animals: 588
+- Existing non-animal words reused: 422
+- New non-animal words: 190
+- **Total: 1,200 unique English entries**
 
-The `animal-words.html` source currently defines these five game categories:
-- Animals: 12 core terms
-- Fruits: 10 terms
-- Colors: 10 terms
-- Numbers: 10 terms
-- Body parts: 9 terms
+## Category allocation
 
-These groups are part of the existing game and must be retained. The animal terms overlap with the 588-entry animal subcatalog and must be deduplicated by normalized English name before integration.
+| Category | Final count |
+|---|---:|
+| Animals | 588 |
+| Numbers & quantities | 36 |
+| Colors & shapes | 30 |
+| Body parts | 31 |
+| Clothing | 30 |
+| Accessories & personal items | 22 |
+| Food & drinks | 31 |
+| Fruits & vegetables | 30 |
+| Household items & furniture | 28 |
+| Appliances | 22 |
+| School supplies | 30 |
+| Transportation | 24 |
+| Places & buildings | 45 |
+| People & occupations | 33 |
+| Nature & weather | 32 |
+| Sports & activities | 42 |
+| Actions & daily routines | 69 |
+| Community, health & safety | 77 |
+| **Total** | **1,200** |
 
-## Existing course structure
+## Visual coverage
+Every record has one emoji-style visual token. This matches the existing game's visual approach and canvas texture pipeline. It does **not** mean the repository contains 1,200 separate photo or illustration files.
 
-The current `courses.js` source defines 12 grade/term course packs (Grades 1–6, terms 1–2) and 38 named lesson units. The course units already cover many of the proposed master categories, including:
-- classroom and school supplies
-- colors and numbers
-- family and people
-- toys and games
-- body parts
-- snacks and food
-- clothing
-- places and directions
-- actions and daily routines
-- playground, hobbies, and sports-like activities
-- rooms and household items
-- community helpers and occupations
-- transportation
-- health and healthy habits
-- nature, environment, and weather
-- shopping, culture, technology, and travel
-
-## Course unit names found
-
-1. Sounds A–F
-2. My Classroom
-2. Colors Around Me
-3. Count with Me
-4. My Family
-5. Toys and Games
-6. My Body
-7. Snack Time
-8. My Daily Routine
-9. What I Wear
-10. Places Near Me
-11. Let’s Help
-12. At the Playground
-13. Feelings and Kind Words
-14. Fun After School
-15. My Week
-16. Rooms at Home
-17. Community Helpers
-18. Getting Around
-19. Healthy Habits
-20. School Subjects
-21. Around Town
-22. Helping at Home
-23. At the Shops
-24. Find the Way
-25. Nature Watch
-26. Health Matters
-27. Our Environment
-28. Weather Report
-29. Compare and Choose
-30. Culture Connects Us
-31. Solve a Problem
-32. Technology Today
-33. Plan a Trip
-34. My Future
-35. Stories and Ideas
-36. Give Good Advice
-38. Make a Project
-
-The source scan reports 38 `unit(...)` declarations, including Sounds A–F.
-
-## Important limitation
-
-This first scan confirms that the project already contains vocabulary beyond the 588 animal entries. It does **not** yet establish the exact number of unique course vocabulary records: the course file contains reusable sentence-pattern templates as well as vocabulary tuples, so a simple text-pattern count would overcount templates as words.
-
-Do not claim that all existing non-animal vocabulary has been counted or deduplicated yet. The next audit must parse the actual `unit(...)` entry arrays and compare their English terms against one another, the five game categories, and the animal catalog.
-
-## Next steps
-
-1. Parse actual course unit entry arrays (not sentence-pattern templates).
-2. Normalize English terms and Thai meanings; review plural/singular, phrase variants, and near-duplicates.
-3. Map every existing unique term to one of the 17 non-animal master categories.
-4. Count existing validated terms toward each category's target of 36.
-5. Add only the missing words and one matching visual per missing record.
-6. Keep `main` unchanged until the catalog is complete and integration is separately approved.
+## Safety and implementation status
+- The unified catalog is stored separately in `data/vocabulary-library.json`.
+- The 588 animal records remain preserved in `data/animal-emoji-library.json`.
+- Original `animal-words.html` and `courses.js` were not modified.
+- The feature flag remains false.
+- No integration, merge, or deployment has been performed.
+- Thai translation, category assignment, and exact visual suitability still need dedicated review before game integration.
