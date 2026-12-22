@@ -123,3 +123,11 @@ Every record has one emoji-style visual token. This matches the existing game's 
 - Updated Thai labels for Asian common toad, caecilian, marsh frog, painted turtle, Atlantic herring, and sea cucumber.
 - Replaced misleading insect emoji assignments for dragonfly, dragonfly nymph, flea, louse, leaf insect, water strider, mayfly, tsetse fly and whitefly with a neutral small-creature symbol. This is a representative emoji, not an exact illustration.
 - The catalog remains 1,200 entries (589 animals and 611 non-animal vocabulary items). Review is ongoing; no game source, main branch, deployment, or feature flag was changed.
+
+
+## Animal review — crustaceans, mollusks and other invertebrates (2026-12-22)
+- Reviewed all 15 crustacean, 21 mollusk, 11 invertebrate, and 5 arachnid records for obvious Thai naming, category, and emoji mismatches.
+- Reclassified horseshoe crab out of crustaceans: it is a chelicerate, not a true crustacean; placed it under the broader invertebrates category.
+- Replaced misleading snail/shell/spider-like emoji for blue dragon sea slug, nudibranch, harvestman, and tick with a neutral small-creature cue; changed sea cucumber to a worm-like cue. These are representative emoji, not exact illustrations.
+- Clarified Harvestman in Thai as แมงขายาว (ฮาร์เวสต์แมน) to avoid incorrectly teaching it as a true spider.
+- This is an incremental language/category/visual review, not a claim of complete taxonomic validation. The library remains 1,200 entries (589 animals and 611 non-animal entries); feature flag remains disabled and no game source, main branch, merge, or deployment was changed.
