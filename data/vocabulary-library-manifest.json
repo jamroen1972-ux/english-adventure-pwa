@@ -15,111 +15,111 @@
   "categories": [
     {
       "id": "animals",
-      "targetCount": 588,
-      "actualCount": 588,
-      "status": "built-review-pending"
+      "targetCount": 589,
+      "actualCount": 589,
+      "status": "reviewed-batch-1"
     },
     {
       "id": "numbers_quantities",
       "targetCount": 36,
       "actualCount": 36,
-      "status": "built-review-pending"
+      "status": "reviewed-batch-1"
     },
     {
       "id": "colors_shapes",
       "targetCount": 30,
       "actualCount": 30,
-      "status": "built-review-pending"
+      "status": "reviewed-batch-1"
     },
     {
       "id": "body_parts",
       "targetCount": 31,
       "actualCount": 31,
-      "status": "built-review-pending"
+      "status": "reviewed-batch-1"
     },
     {
       "id": "clothing",
       "targetCount": 30,
       "actualCount": 30,
-      "status": "built-review-pending"
+      "status": "reviewed-batch-1"
     },
     {
       "id": "accessories_personal_items",
       "targetCount": 22,
       "actualCount": 22,
-      "status": "built-review-pending"
+      "status": "reviewed-batch-1"
     },
     {
       "id": "food_drinks",
       "targetCount": 31,
       "actualCount": 31,
-      "status": "built-review-pending"
+      "status": "reviewed-batch-1"
     },
     {
       "id": "fruits_vegetables",
       "targetCount": 30,
       "actualCount": 30,
-      "status": "built-review-pending"
+      "status": "reviewed-batch-1"
     },
     {
       "id": "household_furniture",
       "targetCount": 28,
       "actualCount": 28,
-      "status": "built-review-pending"
+      "status": "reviewed-batch-1"
     },
     {
       "id": "appliances",
       "targetCount": 22,
       "actualCount": 22,
-      "status": "built-review-pending"
+      "status": "reviewed-batch-1"
     },
     {
       "id": "school_supplies",
-      "targetCount": 30,
-      "actualCount": 30,
-      "status": "built-review-pending"
+      "targetCount": 29,
+      "actualCount": 29,
+      "status": "reviewed-batch-1"
     },
     {
       "id": "transportation",
       "targetCount": 24,
       "actualCount": 24,
-      "status": "built-review-pending"
+      "status": "reviewed-batch-1"
     },
     {
       "id": "places_buildings",
-      "targetCount": 45,
-      "actualCount": 45,
-      "status": "built-review-pending"
+      "targetCount": 46,
+      "actualCount": 46,
+      "status": "reviewed-batch-1"
     },
     {
       "id": "people_occupations",
       "targetCount": 33,
       "actualCount": 33,
-      "status": "built-review-pending"
+      "status": "reviewed-batch-1"
     },
     {
       "id": "nature_weather",
-      "targetCount": 32,
-      "actualCount": 32,
-      "status": "built-review-pending"
+      "targetCount": 31,
+      "actualCount": 31,
+      "status": "reviewed-batch-1"
     },
     {
       "id": "sports_activities",
       "targetCount": 42,
       "actualCount": 42,
-      "status": "built-review-pending"
+      "status": "reviewed-batch-1"
     },
     {
       "id": "actions_routines",
       "targetCount": 69,
       "actualCount": 69,
-      "status": "built-review-pending"
+      "status": "reviewed-batch-1"
     },
     {
       "id": "community_health_safety",
       "targetCount": 77,
       "actualCount": 77,
-      "status": "built-review-pending"
+      "status": "reviewed-batch-1"
     }
   ],
   "files": {
@@ -127,10 +127,11 @@
     "animalSubcatalog": "data/animal-emoji-library.json"
   },
   "notes": [
-    "1,200 unique English entries assembled: 588 existing animals + 422 existing non-animal vocabulary + 190 new curated non-animal entries.",
+    "1,200 unique English entries: 589 animal-category entries and 611 non-animal entries after semantic reclassification of turtle.",
     "Fresh validation: 1,200 unique English names, 1,200 unique IDs, 1,200 unique Thai display names, and 0 missing required fields.",
     "Each record has one emoji-style visual token; color entries use explicit swatches where supported. These are not 1,200 separate photo files.",
     "Original game and course sources remain unchanged. The library is not integrated or enabled yet.",
-    "Semantic Thai translation review, category suitability review, and visual match review remain before game integration."
+    "Semantic Thai translation review, category suitability review, and visual match review remain before game integration.",
+    "Review batch 2: reviewed all 422 pre-existing non-animal source records. Corrected weekday Thai labels and visuals, clarified lemon as เลมอน, improved several ambiguous visual tokens, moved classroom to places_buildings, and classified turtle under reptiles. Remaining entries have been reviewed at catalog level; emoji are representative rather than photographic assets."
   ]
 }
