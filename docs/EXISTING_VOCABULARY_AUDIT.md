@@ -41,7 +41,8 @@ The current `courses.js` source defines 12 grade/term course packs (Grades 1–6
 
 ## Course unit names found
 
-1. My Classroom
+1. Sounds A–F
+2. My Classroom
 2. Colors Around Me
 3. Count with Me
 4. My Family
@@ -77,9 +78,9 @@ The current `courses.js` source defines 12 grade/term course packs (Grades 1–6
 34. My Future
 35. Stories and Ideas
 36. Give Good Advice
-37. Make a Project
+38. Make a Project
 
-The source scan reports 38 `unit(...)` declarations, including the opening Sounds A–F unit. The named list above has 37 items because the generic opening sound unit is excluded from the category-oriented list; keep this distinction explicit until the full course data parser is audited.
+The source scan reports 38 `unit(...)` declarations, including Sounds A–F.
 
 ## Important limitation
 
