@@ -111,7 +111,7 @@
     {
       "id": "aardwolf",
       "englishName": "Aardwolf",
-      "thaiName": "หมาป่าเอิร์ธวูล์ฟ",
+      "thaiName": "ไฮยีนาดิน",
       "visualToken": "🐺",
       "category": "mammals",
       "source": "animal-subcatalog",
@@ -823,7 +823,7 @@
       "id": "black_footed_ferret",
       "englishName": "Black-footed ferret",
       "thaiName": "เฟอร์เร็ตเท้าดำ",
-      "visualToken": "🦦",
+      "visualToken": "🐾",
       "category": "mammals",
       "source": "animal-subcatalog",
       "status": "existing"
@@ -1210,7 +1210,7 @@
       "id": "capybara",
       "englishName": "Capybara",
       "thaiName": "คาปิบารา",
-      "visualToken": "🐹",
+      "visualToken": "🐾",
       "category": "mammals",
       "source": "animal-subcatalog",
       "status": "existing"
@@ -1750,7 +1750,7 @@
       "id": "dugong",
       "englishName": "Dugong",
       "thaiName": "พะยูน",
-      "visualToken": "🦭",
+      "visualToken": "🐾",
       "category": "mammals",
       "source": "animal-subcatalog",
       "status": "existing"
@@ -1803,8 +1803,8 @@
     {
       "id": "Echidna",
       "englishName": "Echidna",
-      "thaiName": "อีคิดนา",
-      "visualToken": "🦔",
+      "thaiName": "อีคิดนา (ตัวกินมดหนาม)",
+      "visualToken": "🐾",
       "category": "mammals",
       "source": "animal-subcatalog",
       "status": "existing"
