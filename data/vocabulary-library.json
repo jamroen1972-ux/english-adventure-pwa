@@ -5458,7 +5458,7 @@
       "id": "vocab-eraser",
       "englishName": "eraser",
       "thaiName": "ยางลบ",
-      "visualToken": "🧽",
+      "visualToken": "🧼",
       "category": "school_supplies",
       "source": "course:p1class",
       "status": "existing"
@@ -6457,7 +6457,7 @@
       "id": "vocab-catch",
       "englishName": "catch",
       "thaiName": "รับ / จับ",
-      "visualToken": "🧤",
+      "visualToken": "👐",
       "category": "sports_activities",
       "source": "course:p2playground",
       "status": "existing"
@@ -6637,7 +6637,7 @@
       "id": "vocab-collect-stamps",
       "englishName": "collect stamps",
       "thaiName": "สะสมแสตมป์",
-      "visualToken": "📮",
+      "visualToken": "💌",
       "category": "sports_activities",
       "source": "course:p3hobbies",
       "status": "existing"
@@ -6681,8 +6681,8 @@
     {
       "id": "vocab-monday",
       "englishName": "Monday",
-      "thaiName": "จันทร์",
-      "visualToken": "1️⃣",
+      "thaiName": "วันจันทร์",
+      "visualToken": "📅",
       "category": "numbers_quantities",
       "source": "course:p3time",
       "status": "existing"
@@ -6690,8 +6690,8 @@
     {
       "id": "vocab-tuesday",
       "englishName": "Tuesday",
-      "thaiName": "อังคาร",
-      "visualToken": "2️⃣",
+      "thaiName": "วันอังคาร",
+      "visualToken": "📅",
       "category": "numbers_quantities",
       "source": "course:p3time",
       "status": "existing"
@@ -6699,8 +6699,8 @@
     {
       "id": "vocab-wednesday",
       "englishName": "Wednesday",
-      "thaiName": "พุธ",
-      "visualToken": "3️⃣",
+      "thaiName": "วันพุธ",
+      "visualToken": "📅",
       "category": "numbers_quantities",
       "source": "course:p3time",
       "status": "existing"
@@ -6708,8 +6708,8 @@
     {
       "id": "vocab-thursday",
       "englishName": "Thursday",
-      "thaiName": "พฤหัสบดี",
-      "visualToken": "4️⃣",
+      "thaiName": "วันพฤหัสบดี",
+      "visualToken": "📅",
       "category": "numbers_quantities",
       "source": "course:p3time",
       "status": "existing"
@@ -6717,8 +6717,8 @@
     {
       "id": "vocab-friday",
       "englishName": "Friday",
-      "thaiName": "ศุกร์",
-      "visualToken": "5️⃣",
+      "thaiName": "วันศุกร์",
+      "visualToken": "📅",
       "category": "numbers_quantities",
       "source": "course:p3time",
       "status": "existing"
@@ -6726,8 +6726,8 @@
     {
       "id": "vocab-saturday",
       "englishName": "Saturday",
-      "thaiName": "เสาร์",
-      "visualToken": "🎉",
+      "thaiName": "วันเสาร์",
+      "visualToken": "📅",
       "category": "numbers_quantities",
       "source": "course:p3time",
       "status": "existing"
@@ -6735,8 +6735,8 @@
     {
       "id": "vocab-sunday",
       "englishName": "Sunday",
-      "thaiName": "อาทิตย์",
-      "visualToken": "🌞",
+      "thaiName": "วันอาทิตย์",
+      "visualToken": "📅",
       "category": "numbers_quantities",
       "source": "course:p3time",
       "status": "existing"
@@ -7592,7 +7592,7 @@
       "englishName": "turtle",
       "thaiName": "เต่า",
       "visualToken": "🐢",
-      "category": "nature_weather",
+      "category": "reptiles",
       "source": "course:p4nature",
       "status": "existing"
     },
@@ -8670,7 +8670,7 @@
     {
       "id": "vocab-lemon",
       "englishName": "lemon",
-      "thaiName": "มะนาว",
+      "thaiName": "เลมอน",
       "visualToken": "🍋",
       "category": "fruits_vegetables",
       "source": "game:fruits",
@@ -8897,14 +8897,14 @@
       "englishName": "classroom",
       "thaiName": "ห้องเรียน",
       "visualToken": "🏫",
-      "category": "school_supplies",
+      "category": "places_buildings",
       "source": "course:daily-life",
       "status": "existing"
     },
     {
       "id": "vocab-favorite",
       "englishName": "favorite",
-      "thaiName": "สิ่งที่ชอบ",
+      "thaiName": "ที่ชื่นชอบ",
       "visualToken": "⭐",
       "category": "community_health_safety",
       "source": "course:daily-life",
