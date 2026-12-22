@@ -17,7 +17,7 @@
       "id": "animals",
       "targetCount": 589,
       "actualCount": 589,
-      "status": "mammal-bird-review-batch-8"
+      "status": "subcatalog-synchronized-batch-9"
     },
     {
       "id": "numbers_quantities",
@@ -140,6 +140,7 @@
     "Animal review batch 5: continued the bird pass across the remaining bird records, checking Thai labels and whether the emoji suggested an unrelated species. Replaced the penguin symbol for puffin and the eagle symbol for secretary bird with a neutral bird symbol because neither had a suitable dedicated emoji. This avoids presenting a different species as the target. Bird review remains incremental; generic bird symbols are representative rather than species-accurate illustrations.",
     "Animal review batch 6: checked reptiles, fish, amphibians, and insects for clear Thai-label or emoji mismatches. Updated the Thai wording for Asian common toad, caecilian, marsh frog, painted turtle, Atlantic herring, and sea cucumber. Replaced clearly misleading ant/fly/beetle/cricket-like emoji assignments for several insects with a neutral small-creature symbol; emoji remain representative cues, not exact species images. Review is incremental and not a claim of full taxonomic validation.",
     "Animal review batch 7: reviewed crustaceans, mollusks, invertebrates and arachnids; reclassified horseshoe crab under invertebrates, clarified Harvestman Thai naming, and replaced several misleading emoji with neutral representative cues. Catalog remains 1,200 entries with 589 animals and 611 non-animal items; full taxonomic validation is not claimed.",
-    "Animal review batch 8: continued mammal and bird checks; clarified Jackal, Moose, Dog and Manatee Thai labels, improved Black-crowned night heron wording, and retained neutral bird cues where no accurate species emoji exists. Review remains incremental."
+    "Animal review batch 8: continued mammal and bird checks; clarified Jackal, Moose, Dog and Manatee Thai labels, improved Black-crowned night heron wording, and retained neutral bird cues where no accurate species emoji exists. Review remains incremental.",
+    "Animal review batch 9: synchronized 41 stale animal subcatalog records with the reviewed unified library, and added the existing course-sourced Turtle entry so the animal subcatalog now matches all 589 animal-category records. Existing IDs were preserved; this is data synchronization, not full taxonomic validation."
   ]
 }
