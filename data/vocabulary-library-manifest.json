@@ -4,7 +4,7 @@
   "title": "English Adventure Vocabulary Library",
   "targetCount": 1200,
   "visualTargetCount": 1200,
-  "status": "library-built-review-pending",
+  "status": "catalog-built-validated-review-pending",
   "featureEnabled": false,
   "rules": {
     "preserveExistingVocabulary": true,
@@ -128,8 +128,9 @@
   },
   "notes": [
     "1,200 unique English entries assembled: 588 existing animals + 422 existing non-animal vocabulary + 190 new curated non-animal entries.",
-    "Each record has one emoji-style visual token; these are not 1,200 separate photo files.",
+    "Fresh validation: 1,200 unique English names, 1,200 unique IDs, 1,200 unique Thai display names, and 0 missing required fields.",
+    "Each record has one emoji-style visual token; color entries use explicit swatches where supported. These are not 1,200 separate photo files.",
     "Original game and course sources remain unchanged. The library is not integrated or enabled yet.",
-    "Thai translations, semantic category assignment, and visual match still require dedicated review before integration."
+    "Semantic Thai translation review, category suitability review, and visual match review remain before game integration."
   ]
 }
