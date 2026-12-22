@@ -5,8 +5,8 @@
   "items": [
     {
       "id": "domestic-cat-001",
-      "englishName": "Domestic cat",
-      "thaiName": "แมวบ้าน",
+      "englishName": "CAT",
+      "thaiName": "แมว",
       "scientificName": "Felis catus",
       "category": "mammals",
       "tags": [
@@ -41,8 +41,8 @@
     },
     {
       "id": "african-lion-001",
-      "englishName": "African lion",
-      "thaiName": "สิงโตแอฟริกา",
+      "englishName": "LION",
+      "thaiName": "สิงโต",
       "scientificName": "Panthera leo",
       "category": "mammals",
       "tags": [
