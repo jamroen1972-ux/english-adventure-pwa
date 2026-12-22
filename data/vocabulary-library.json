@@ -840,7 +840,7 @@
     {
       "id": "black_necked_stilt",
       "englishName": "Black-necked stilt",
-      "thaiName": "นกขาเทาดำ",
+      "thaiName": "นกตีนเทียนคอดำ",
       "visualToken": "🐦",
       "category": "birds",
       "source": "animal-subcatalog",
@@ -1119,7 +1119,7 @@
     {
       "id": "bustard",
       "englishName": "Bustard",
-      "thaiName": "นกอีแร้งทุ่ง",
+      "thaiName": "นกกระทาใหญ่",
       "visualToken": "🐦",
       "category": "birds",
       "source": "animal-subcatalog",
@@ -1452,7 +1452,7 @@
     {
       "id": "loon",
       "englishName": "Common loon",
-      "thaiName": "นก loon",
+      "thaiName": "นกดำน้ำใหญ่",
       "visualToken": "🐦",
       "category": "birds",
       "source": "animal-subcatalog",
@@ -1470,7 +1470,7 @@
     {
       "id": "common_raven",
       "englishName": "Common raven",
-      "thaiName": "อีกาดำ",
+      "thaiName": "อีกาใหญ่",
       "visualToken": "🐦‍⬛",
       "category": "birds",
       "source": "animal-subcatalog",
