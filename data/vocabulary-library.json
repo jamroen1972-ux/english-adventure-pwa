@@ -813,7 +813,7 @@
     {
       "id": "black_crowned_night_heron",
       "englishName": "Black-crowned night heron",
-      "thaiName": "นกกระสากลางคืนมงกุฎดำ",
+      "thaiName": "นกยางกลางคืนมงกุฎดำ",
       "visualToken": "🐦",
       "category": "birds",
       "source": "animal-subcatalog",
@@ -1677,7 +1677,7 @@
     {
       "id": "dog",
       "englishName": "DOG",
-      "thaiName": "หมา",
+      "thaiName": "สุนัข",
       "visualToken": "🐶",
       "category": "mammals",
       "source": "animal-subcatalog",
@@ -2838,7 +2838,7 @@
     {
       "id": "jackal",
       "englishName": "Jackal",
-      "thaiName": "หมาใน",
+      "thaiName": "หมาจิ้งจอก",
       "visualToken": "🐺",
       "category": "mammals",
       "source": "animal-subcatalog",
@@ -3216,7 +3216,7 @@
     {
       "id": "Manatee",
       "englishName": "Manatee",
-      "thaiName": "แมนนาที",
+      "thaiName": "แมนนาที (วัวทะเล)",
       "visualToken": "🐾",
       "category": "mammals",
       "source": "animal-subcatalog",
@@ -3378,7 +3378,7 @@
     {
       "id": "moose",
       "englishName": "Moose",
-      "thaiName": "มูส",
+      "thaiName": "กวางมูส",
       "visualToken": "🫎",
       "category": "mammals",
       "source": "animal-subcatalog",
