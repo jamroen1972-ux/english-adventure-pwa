@@ -8,6 +8,7 @@ Build a library of 1,000 distinct animal vocabulary entries with lightweight emo
 
 ## Verified baseline
 - The current `animal-words.html` source contains 12 animal vocabulary entries in `ANIMALS`.
+- A history audit covered the repository's available commit history back to the initial November 8, 2026 commit and inspected the November 13–16 uploads. The earliest `animal-words.html` snapshot found (commit `37c0f1bdf985`) also contains the same 12 animal entries. No 600-entry catalog or matching asset collection was found in the repository history or available branches. This does not rule out a local ZIP, backup, or another repository.
 - It draws emoji glyphs into a canvas texture for the Three.js animal sprite.
 - The game currently asks 9 questions per round (`TOTAL=9`).
 - The source snapshot has an animals unit in `courses.js`; keep course vocabulary and game vocabulary aligned only through a deliberate, tested integration.
@@ -36,9 +37,9 @@ Avoid duplicate animal entries under alternate spellings. Keep common names age-
 Mammals, birds, reptiles, amphibians, fish, insects, arachnids, crustaceans, mollusks, and other invertebrates. Track the exact number of unique entries and category totals in the data file.
 
 ## Safe implementation sequence
-1. Audit repository history and current vocabulary data to determine whether an earlier 600-entry catalog can be recovered.
-2. Design a single canonical animal catalog and validation rules before expanding it.
-3. Add entries in reviewable batches, checking unique IDs, English names, Thai names, and category totals.
+1. **Completed:** audit repository history and current vocabulary data. No earlier 600-entry catalog was recoverable from the inspected repository history/branches. If the user has a local ZIP or backup, it can still be imported.
+2. **Completed:** establish the canonical emoji catalog schema in `data/animal-emoji-library.json`, seeded with the 12 verified source entries.
+3. **Pending:** expand the catalog from 12 to exactly 1,000 reviewed entries in batches, checking unique IDs, English names, Thai names, and category totals. Do not invent a recovered 600-item baseline.
 4. Integrate the catalog into the existing animal game with the smallest possible code change. Preserve the existing 3D scene, controls, scoring, speech, sound, and game flow.
 5. Keep the original 12-item mode available as a fallback during testing.
 6. Test on Android and desktop, including emoji rendering differences, offline behavior, and game round selection.
@@ -49,6 +50,11 @@ Mammals, birds, reptiles, amphibians, fish, insects, arachnids, crustaceans, mol
 - Do not delete or overwrite the existing game code.
 - Use a feature flag or a clearly isolated data-source switch so the original 12-item mode can be restored immediately.
 - Do not merge or deploy until both the expanded catalog and the original mode pass tests and the user approves.
+
+## Current implementation status
+- Canonical emoji data file currently contains the 12 entries verified in the game source.
+- The 1,000-entry target is **not yet complete**. Expansion requires a reviewed vocabulary dataset; the missing historical 600-entry source must not be fabricated.
+- No game source file has been changed in this phase, so the current 12-item gameplay remains intact.
 
 ## Acceptance criteria
 - Exactly 1,000 unique, valid animal vocabulary records before claiming completion.
