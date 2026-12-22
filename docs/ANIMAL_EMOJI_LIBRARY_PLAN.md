@@ -52,8 +52,9 @@ Mammals, birds, reptiles, amphibians, fish, insects, arachnids, crustaceans, mol
 - Do not merge or deploy until both the expanded catalog and the original mode pass tests and the user approves.
 
 ## Current implementation status
-- Canonical emoji data file currently contains the 12 entries verified in the game source.
-- The 1,000-entry target is **not yet complete**. Expansion requires a reviewed vocabulary dataset; the missing historical 600-entry source must not be fabricated.
+- Canonical emoji data file currently contains 220 entries: 12 original game entries plus 208 additions across the first mammal/invertebrate and bird vocabulary batches.
+- Batch checks confirmed unique IDs and unique English names at each write. Thai common names and taxonomic accuracy still require a dedicated review pass before game integration.
+- The 1,000-entry target is **not yet complete**; 780 additional entries remain. The missing historical 600-entry source has not been fabricated.
 - No game source file has been changed in this phase, so the current 12-item gameplay remains intact.
 
 ## Acceptance criteria
