@@ -49,11 +49,25 @@ Prefer openly licensed media from Wikimedia Commons or another source with expli
 5. Update `sw.js` cache/version strategy only after the chosen hosting model is known. Do not precache 1,000 large remote photos.
 6. Test desktop and Android, online/offline behavior, slow connections, missing images, and game scoring.
 
+## Rollback and backward-compatibility requirements
+This feature must be reversible without losing the current working experience.
+
+- Keep all work on `feature/animal-photo-library-1000`. Do not modify `main` during development.
+- Preserve the existing emoji/canvas texture implementation as the fallback. Do not delete or overwrite the legacy assets or code when adding photo support.
+- Put photo-library activation behind a single feature flag/configuration switch. The default remains the existing behavior until the new library has passed validation and testing.
+- If the photo manifest is missing, invalid, a photo fails to load, the network is unavailable, or the feature flag is disabled, fall back to the legacy texture and keep the game playable.
+- Keep the photo loader isolated from game mechanics, scoring, question flow, speech synthesis, sounds, and category logic.
+- Keep changes in small, reviewable commits. Record the baseline commit and the feature commits so the feature can be reverted cleanly with Git without resetting unrelated work.
+- Before any merge to `main), test both modes: legacy mode and photo mode. Confirm that switching the feature off restores the original experience.
+- Do not change the production/default branch or deploy the feature until the user explicitly approves after review.
+
 ## Acceptance criteria
 - Exactly 1,000 unique animal records; no duplicate IDs, image URLs, or identical animals under alternate spellings.
 - Every record has English and Thai names, verified photo, source, creator, and license.
 - All photos are actual photographs and visually depict the named animal.
 - The game remains playable and existing scoring and speech behavior are unchanged.
+- A missing or failed photo never blocks gameplay; legacy fallback works.
+- Both feature-on and feature-off modes pass tests.
 - No changes are made directly to `main` until the feature branch passes review and tests.
 
 ## Current status
