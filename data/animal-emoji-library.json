@@ -6,10 +6,143 @@
   "targetCount": 1000,
   "items": [
     {
-      "id": "dog",
-      "englishName": "DOG",
-      "thaiName": "หมา",
-      "visualToken": "🐶",
+      "id": "alpaca",
+      "englishName": "Alpaca",
+      "thaiName": "อัลปากา",
+      "visualToken": "🦙",
+      "category": "mammals"
+    },
+    {
+      "id": "ant",
+      "englishName": "Ant",
+      "thaiName": "มด",
+      "visualToken": "🐜",
+      "category": "insects"
+    },
+    {
+      "id": "anteater",
+      "englishName": "Giant anteater",
+      "thaiName": "ตัวกินมดยักษ์",
+      "visualToken": "🐾",
+      "category": "mammals"
+    },
+    {
+      "id": "antelope",
+      "englishName": "Antelope",
+      "thaiName": "แอนทิโลป",
+      "visualToken": "🦌",
+      "category": "mammals"
+    },
+    {
+      "id": "armadillo",
+      "englishName": "Armadillo",
+      "thaiName": "อาร์มาดิลโล",
+      "visualToken": "🐾",
+      "category": "mammals"
+    },
+    {
+      "id": "badger",
+      "englishName": "Badger",
+      "thaiName": "แบดเจอร์",
+      "visualToken": "🦡",
+      "category": "mammals"
+    },
+    {
+      "id": "barnacle",
+      "englishName": "Barnacle",
+      "thaiName": "เพรียงหิน",
+      "visualToken": "🦪",
+      "category": "crustaceans"
+    },
+    {
+      "id": "bat",
+      "englishName": "Bat",
+      "thaiName": "ค้างคาว",
+      "visualToken": "🦇",
+      "category": "mammals"
+    },
+    {
+      "id": "beaver",
+      "englishName": "Beaver",
+      "thaiName": "บีเวอร์",
+      "visualToken": "🦫",
+      "category": "mammals"
+    },
+    {
+      "id": "bee",
+      "englishName": "Honey bee",
+      "thaiName": "ผึ้ง",
+      "visualToken": "🐝",
+      "category": "insects"
+    },
+    {
+      "id": "beetle",
+      "englishName": "Beetle",
+      "thaiName": "ด้วง",
+      "visualToken": "🪲",
+      "category": "insects"
+    },
+    {
+      "id": "bird",
+      "englishName": "BIRD",
+      "thaiName": "นก",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "bison",
+      "englishName": "Bison",
+      "thaiName": "ไบซัน",
+      "visualToken": "🦬",
+      "category": "mammals"
+    },
+    {
+      "id": "black_bear",
+      "englishName": "American black bear",
+      "thaiName": "หมีดำอเมริกัน",
+      "visualToken": "🐻",
+      "category": "mammals"
+    },
+    {
+      "id": "bobcat",
+      "englishName": "Bobcat",
+      "thaiName": "บ็อบแคต",
+      "visualToken": "🐈",
+      "category": "mammals"
+    },
+    {
+      "id": "brown_bear",
+      "englishName": "Brown bear",
+      "thaiName": "หมีสีน้ำตาล",
+      "visualToken": "🐻",
+      "category": "mammals"
+    },
+    {
+      "id": "buffalo",
+      "englishName": "Water buffalo",
+      "thaiName": "ควาย",
+      "visualToken": "🐃",
+      "category": "mammals"
+    },
+    {
+      "id": "butterfly",
+      "englishName": "Butterfly",
+      "thaiName": "ผีเสื้อ",
+      "visualToken": "🦋",
+      "category": "insects"
+    },
+    {
+      "id": "camel",
+      "englishName": "Camel",
+      "thaiName": "อูฐ",
+      "visualToken": "🐫",
+      "category": "mammals"
+    },
+    {
+      "id": "capybara",
+      "englishName": "Capybara",
+      "thaiName": "คาปิบารา",
+      "visualToken": "🐹",
       "category": "mammals"
     },
     {
@@ -20,31 +153,52 @@
       "category": "mammals"
     },
     {
-      "id": "bird",
-      "englishName": "BIRD",
-      "thaiName": "นก",
-      "visualToken": "🐦",
-      "category": "birds"
+      "id": "cheetah",
+      "englishName": "Cheetah",
+      "thaiName": "เสือชีตาห์",
+      "visualToken": "🐆",
+      "category": "mammals"
     },
     {
-      "id": "fish",
-      "englishName": "FISH",
-      "thaiName": "ปลา",
-      "visualToken": "🐟",
-      "category": "fish"
+      "id": "chipmunk",
+      "englishName": "Chipmunk",
+      "thaiName": "ชิปมังก์",
+      "visualToken": "🐿️",
+      "category": "mammals"
     },
     {
-      "id": "duck",
-      "englishName": "DUCK",
-      "thaiName": "เป็ด",
-      "visualToken": "🦆",
-      "category": "birds"
+      "id": "cicada",
+      "englishName": "Cicada",
+      "thaiName": "จักจั่น",
+      "visualToken": "🪲",
+      "category": "insects"
     },
     {
-      "id": "pig",
-      "englishName": "PIG",
-      "thaiName": "หมู",
-      "visualToken": "🐷",
+      "id": "clam",
+      "englishName": "Clam",
+      "thaiName": "หอยกาบ",
+      "visualToken": "🦪",
+      "category": "mollusks"
+    },
+    {
+      "id": "cockroach",
+      "englishName": "Cockroach",
+      "thaiName": "แมลงสาบ",
+      "visualToken": "🪳",
+      "category": "insects"
+    },
+    {
+      "id": "coral",
+      "englishName": "Coral",
+      "thaiName": "ปะการัง",
+      "visualToken": "🪸",
+      "category": "invertebrates"
+    },
+    {
+      "id": "cougar",
+      "englishName": "Cougar",
+      "thaiName": "เสือพูมา",
+      "visualToken": "🐈",
       "category": "mammals"
     },
     {
@@ -55,11 +209,74 @@
       "category": "mammals"
     },
     {
-      "id": "rabbit",
-      "englishName": "RABBIT",
-      "thaiName": "กระต่าย",
-      "visualToken": "🐰",
+      "id": "coyote",
+      "englishName": "Coyote",
+      "thaiName": "โคโยตี",
+      "visualToken": "🐺",
       "category": "mammals"
+    },
+    {
+      "id": "crab",
+      "englishName": "Crab",
+      "thaiName": "ปู",
+      "visualToken": "🦀",
+      "category": "crustaceans"
+    },
+    {
+      "id": "crayfish",
+      "englishName": "Crayfish",
+      "thaiName": "กุ้งเครย์ฟิช",
+      "visualToken": "🦞",
+      "category": "crustaceans"
+    },
+    {
+      "id": "cricket",
+      "englishName": "Cricket",
+      "thaiName": "จิ้งหรีด",
+      "visualToken": "🦗",
+      "category": "insects"
+    },
+    {
+      "id": "cuttlefish",
+      "englishName": "Cuttlefish",
+      "thaiName": "หมึกกระดอง",
+      "visualToken": "🦑",
+      "category": "mollusks"
+    },
+    {
+      "id": "deer",
+      "englishName": "Deer",
+      "thaiName": "กวาง",
+      "visualToken": "🦌",
+      "category": "mammals"
+    },
+    {
+      "id": "dog",
+      "englishName": "DOG",
+      "thaiName": "หมา",
+      "visualToken": "🐶",
+      "category": "mammals"
+    },
+    {
+      "id": "donkey",
+      "englishName": "Donkey",
+      "thaiName": "ลา",
+      "visualToken": "🫏",
+      "category": "mammals"
+    },
+    {
+      "id": "dragonfly",
+      "englishName": "Dragonfly",
+      "thaiName": "แมลงปอ",
+      "visualToken": "🪰",
+      "category": "insects"
+    },
+    {
+      "id": "duck",
+      "englishName": "DUCK",
+      "thaiName": "เป็ด",
+      "visualToken": "🦆",
+      "category": "birds"
     },
     {
       "id": "elephant",
@@ -69,10 +286,164 @@
       "category": "mammals"
     },
     {
-      "id": "monkey",
-      "englishName": "MONKEY",
-      "thaiName": "ลิง",
-      "visualToken": "🐵",
+      "id": "firefly",
+      "englishName": "Firefly",
+      "thaiName": "หิ่งห้อย",
+      "visualToken": "✨",
+      "category": "insects"
+    },
+    {
+      "id": "fish",
+      "englishName": "FISH",
+      "thaiName": "ปลา",
+      "visualToken": "🐟",
+      "category": "fish"
+    },
+    {
+      "id": "flea",
+      "englishName": "Flea",
+      "thaiName": "หมัด",
+      "visualToken": "🐜",
+      "category": "insects"
+    },
+    {
+      "id": "fly",
+      "englishName": "Housefly",
+      "thaiName": "แมลงวัน",
+      "visualToken": "🪰",
+      "category": "insects"
+    },
+    {
+      "id": "fox",
+      "englishName": "Red fox",
+      "thaiName": "สุนัขจิ้งจอกแดง",
+      "visualToken": "🦊",
+      "category": "mammals"
+    },
+    {
+      "id": "frog",
+      "englishName": "FROG",
+      "thaiName": "กบ",
+      "visualToken": "🐸",
+      "category": "amphibians"
+    },
+    {
+      "id": "gazelle",
+      "englishName": "Gazelle",
+      "thaiName": "ละมั่ง",
+      "visualToken": "🦌",
+      "category": "mammals"
+    },
+    {
+      "id": "giraffe",
+      "englishName": "Giraffe",
+      "thaiName": "ยีราฟ",
+      "visualToken": "🦒",
+      "category": "mammals"
+    },
+    {
+      "id": "goat",
+      "englishName": "Goat",
+      "thaiName": "แพะ",
+      "visualToken": "🐐",
+      "category": "mammals"
+    },
+    {
+      "id": "grasshopper",
+      "englishName": "Grasshopper",
+      "thaiName": "ตั๊กแตน",
+      "visualToken": "🦗",
+      "category": "insects"
+    },
+    {
+      "id": "guinea_pig",
+      "englishName": "Guinea pig",
+      "thaiName": "หนูตะเภา",
+      "visualToken": "🐹",
+      "category": "mammals"
+    },
+    {
+      "id": "hamster",
+      "englishName": "Hamster",
+      "thaiName": "แฮมสเตอร์",
+      "visualToken": "🐹",
+      "category": "mammals"
+    },
+    {
+      "id": "hedgehog",
+      "englishName": "Hedgehog",
+      "thaiName": "เม่นแคระ",
+      "visualToken": "🦔",
+      "category": "mammals"
+    },
+    {
+      "id": "hippopotamus",
+      "englishName": "Hippopotamus",
+      "thaiName": "ฮิปโปโปเตมัส",
+      "visualToken": "🦛",
+      "category": "mammals"
+    },
+    {
+      "id": "horse",
+      "englishName": "Horse",
+      "thaiName": "ม้า",
+      "visualToken": "🐴",
+      "category": "mammals"
+    },
+    {
+      "id": "hyena",
+      "englishName": "Spotted hyena",
+      "thaiName": "ไฮยีนาลายจุด",
+      "visualToken": "🐾",
+      "category": "mammals"
+    },
+    {
+      "id": "jackal",
+      "englishName": "Jackal",
+      "thaiName": "หมาใน",
+      "visualToken": "🐺",
+      "category": "mammals"
+    },
+    {
+      "id": "jaguar",
+      "englishName": "Jaguar",
+      "thaiName": "เสือจากัวร์",
+      "visualToken": "🐆",
+      "category": "mammals"
+    },
+    {
+      "id": "jellyfish",
+      "englishName": "Jellyfish",
+      "thaiName": "แมงกะพรุน",
+      "visualToken": "🪼",
+      "category": "invertebrates"
+    },
+    {
+      "id": "kangaroo",
+      "englishName": "Kangaroo",
+      "thaiName": "จิงโจ้",
+      "visualToken": "🦘",
+      "category": "mammals"
+    },
+    {
+      "id": "koala",
+      "englishName": "Koala",
+      "thaiName": "โคอาลา",
+      "visualToken": "🐨",
+      "category": "mammals"
+    },
+    {
+      "id": "ladybug",
+      "englishName": "Ladybug",
+      "thaiName": "เต่าทอง",
+      "visualToken": "🐞",
+      "category": "insects"
+    },
+    {
+      "id": "leopard",
+      "englishName": "Leopard",
+      "thaiName": "เสือดาว",
+      "visualToken": "🐆",
       "category": "mammals"
     },
     {
@@ -83,11 +454,361 @@
       "category": "mammals"
     },
     {
-      "id": "frog",
-      "englishName": "FROG",
-      "thaiName": "กบ",
-      "visualToken": "🐸",
-      "category": "amphibians"
+      "id": "llama",
+      "englishName": "Llama",
+      "thaiName": "ลามะ",
+      "visualToken": "🦙",
+      "category": "mammals"
+    },
+    {
+      "id": "lobster",
+      "englishName": "Lobster",
+      "thaiName": "กุ้งมังกร",
+      "visualToken": "🦞",
+      "category": "crustaceans"
+    },
+    {
+      "id": "louse",
+      "englishName": "Louse",
+      "thaiName": "เหา",
+      "visualToken": "🐜",
+      "category": "insects"
+    },
+    {
+      "id": "lynx",
+      "englishName": "Lynx",
+      "thaiName": "ลิงซ์",
+      "visualToken": "🐈",
+      "category": "mammals"
+    },
+    {
+      "id": "meerkat",
+      "englishName": "Meerkat",
+      "thaiName": "เมียร์แคต",
+      "visualToken": "🐾",
+      "category": "mammals"
+    },
+    {
+      "id": "mongoose",
+      "englishName": "Mongoose",
+      "thaiName": "พังพอน",
+      "visualToken": "🐾",
+      "category": "mammals"
+    },
+    {
+      "id": "monkey",
+      "englishName": "MONKEY",
+      "thaiName": "ลิง",
+      "visualToken": "🐵",
+      "category": "mammals"
+    },
+    {
+      "id": "moose",
+      "englishName": "Moose",
+      "thaiName": "มูส",
+      "visualToken": "🫎",
+      "category": "mammals"
+    },
+    {
+      "id": "mosquito",
+      "englishName": "Mosquito",
+      "thaiName": "ยุง",
+      "visualToken": "🦟",
+      "category": "insects"
+    },
+    {
+      "id": "moth",
+      "englishName": "Moth",
+      "thaiName": "ผีเสื้อกลางคืน",
+      "visualToken": "🦋",
+      "category": "insects"
+    },
+    {
+      "id": "mouse",
+      "englishName": "Mouse",
+      "thaiName": "หนู",
+      "visualToken": "🐭",
+      "category": "mammals"
+    },
+    {
+      "id": "mussel",
+      "englishName": "Mussel",
+      "thaiName": "หอยแมลงภู่",
+      "visualToken": "🦪",
+      "category": "mollusks"
+    },
+    {
+      "id": "octopus",
+      "englishName": "Octopus",
+      "thaiName": "ปลาหมึกยักษ์",
+      "visualToken": "🐙",
+      "category": "mollusks"
+    },
+    {
+      "id": "opossum",
+      "englishName": "Opossum",
+      "thaiName": "โอพอสซัม",
+      "visualToken": "🐾",
+      "category": "mammals"
+    },
+    {
+      "id": "otter",
+      "englishName": "Otter",
+      "thaiName": "นาก",
+      "visualToken": "🦦",
+      "category": "mammals"
+    },
+    {
+      "id": "oyster",
+      "englishName": "Oyster",
+      "thaiName": "หอยนางรม",
+      "visualToken": "🦪",
+      "category": "mollusks"
+    },
+    {
+      "id": "panda",
+      "englishName": "Giant panda",
+      "thaiName": "แพนด้ายักษ์",
+      "visualToken": "🐼",
+      "category": "mammals"
+    },
+    {
+      "id": "panther",
+      "englishName": "Black panther",
+      "thaiName": "เสือดำ",
+      "visualToken": "🐈‍⬛",
+      "category": "mammals"
+    },
+    {
+      "id": "pig",
+      "englishName": "PIG",
+      "thaiName": "หมู",
+      "visualToken": "🐷",
+      "category": "mammals"
+    },
+    {
+      "id": "polar_bear",
+      "englishName": "Polar bear",
+      "thaiName": "หมีขั้วโลก",
+      "visualToken": "🐻‍❄️",
+      "category": "mammals"
+    },
+    {
+      "id": "porcupine",
+      "englishName": "Porcupine",
+      "thaiName": "เม่น",
+      "visualToken": "🐾",
+      "category": "mammals"
+    },
+    {
+      "id": "praying_mantis",
+      "englishName": "Praying mantis",
+      "thaiName": "ตั๊กแตนตำข้าว",
+      "visualToken": "🦗",
+      "category": "insects"
+    },
+    {
+      "id": "rabbit",
+      "englishName": "RABBIT",
+      "thaiName": "กระต่าย",
+      "visualToken": "🐰",
+      "category": "mammals"
+    },
+    {
+      "id": "raccoon",
+      "englishName": "Raccoon",
+      "thaiName": "แร็กคูน",
+      "visualToken": "🦝",
+      "category": "mammals"
+    },
+    {
+      "id": "rat",
+      "englishName": "Rat",
+      "thaiName": "หนูท่อ",
+      "visualToken": "🐀",
+      "category": "mammals"
+    },
+    {
+      "id": "reindeer",
+      "englishName": "Reindeer",
+      "thaiName": "กวางเรนเดียร์",
+      "visualToken": "🦌",
+      "category": "mammals"
+    },
+    {
+      "id": "rhinoceros",
+      "englishName": "Rhinoceros",
+      "thaiName": "แรด",
+      "visualToken": "🦏",
+      "category": "mammals"
+    },
+    {
+      "id": "scallop",
+      "englishName": "Scallop",
+      "thaiName": "หอยเชลล์",
+      "visualToken": "🦪",
+      "category": "mollusks"
+    },
+    {
+      "id": "scorpion",
+      "englishName": "Scorpion",
+      "thaiName": "แมงป่อง",
+      "visualToken": "🦂",
+      "category": "arachnids"
+    },
+    {
+      "id": "sea_cucumber",
+      "englishName": "Sea cucumber",
+      "thaiName": "ปลิงทะเล",
+      "visualToken": "🪸",
+      "category": "invertebrates"
+    },
+    {
+      "id": "sea_urchin",
+      "englishName": "Sea urchin",
+      "thaiName": "เม่นทะเล",
+      "visualToken": "🦔",
+      "category": "invertebrates"
+    },
+    {
+      "id": "sheep",
+      "englishName": "Sheep",
+      "thaiName": "แกะ",
+      "visualToken": "🐑",
+      "category": "mammals"
+    },
+    {
+      "id": "shrimp",
+      "englishName": "Shrimp",
+      "thaiName": "กุ้ง",
+      "visualToken": "🦐",
+      "category": "crustaceans"
+    },
+    {
+      "id": "skunk",
+      "englishName": "Skunk",
+      "thaiName": "สกังก์",
+      "visualToken": "🦨",
+      "category": "mammals"
+    },
+    {
+      "id": "sloth",
+      "englishName": "Sloth",
+      "thaiName": "สลอธ",
+      "visualToken": "🦥",
+      "category": "mammals"
+    },
+    {
+      "id": "slug",
+      "englishName": "Slug",
+      "thaiName": "ทาก",
+      "visualToken": "🐌",
+      "category": "mollusks"
+    },
+    {
+      "id": "snail",
+      "englishName": "Garden snail",
+      "thaiName": "หอยทาก",
+      "visualToken": "🐌",
+      "category": "mollusks"
+    },
+    {
+      "id": "snow_leopard",
+      "englishName": "Snow leopard",
+      "thaiName": "เสือดาวหิมะ",
+      "visualToken": "🐆",
+      "category": "mammals"
+    },
+    {
+      "id": "spider",
+      "englishName": "Spider",
+      "thaiName": "แมงมุม",
+      "visualToken": "🕷️",
+      "category": "arachnids"
+    },
+    {
+      "id": "squid",
+      "englishName": "Squid",
+      "thaiName": "ปลาหมึกกล้วย",
+      "visualToken": "🦑",
+      "category": "mollusks"
+    },
+    {
+      "id": "squirrel",
+      "englishName": "Squirrel",
+      "thaiName": "กระรอก",
+      "visualToken": "🐿️",
+      "category": "mammals"
+    },
+    {
+      "id": "starfish",
+      "englishName": "Sea star",
+      "thaiName": "ดาวทะเล",
+      "visualToken": "⭐",
+      "category": "invertebrates"
+    },
+    {
+      "id": "tarantula",
+      "englishName": "Tarantula",
+      "thaiName": "แมงมุมทารันทูลา",
+      "visualToken": "🕷️",
+      "category": "arachnids"
+    },
+    {
+      "id": "termite",
+      "englishName": "Termite",
+      "thaiName": "ปลวก",
+      "visualToken": "🐜",
+      "category": "insects"
+    },
+    {
+      "id": "tick",
+      "englishName": "Tick",
+      "thaiName": "เห็บ",
+      "visualToken": "🕷️",
+      "category": "arachnids"
+    },
+    {
+      "id": "tiger",
+      "englishName": "Tiger",
+      "thaiName": "เสือโคร่ง",
+      "visualToken": "🐅",
+      "category": "mammals"
+    },
+    {
+      "id": "wasp",
+      "englishName": "Wasp",
+      "thaiName": "ตัวต่อ",
+      "visualToken": "🐝",
+      "category": "insects"
+    },
+    {
+      "id": "wolf",
+      "englishName": "Gray wolf",
+      "thaiName": "หมาป่าสีเทา",
+      "visualToken": "🐺",
+      "category": "mammals"
+    },
+    {
+      "id": "wombat",
+      "englishName": "Wombat",
+      "thaiName": "วอมแบต",
+      "visualToken": "🐾",
+      "category": "mammals"
+    },
+    {
+      "id": "yak",
+      "englishName": "Yak",
+      "thaiName": "จามรี",
+      "visualToken": "🐂",
+      "category": "mammals"
+    },
+    {
+      "id": "zebra",
+      "englishName": "Zebra",
+      "thaiName": "ม้าลาย",
+      "visualToken": "🦓",
+      "category": "mammals"
     }
   ]
 }
