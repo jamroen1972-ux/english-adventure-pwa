@@ -1,2 +1,44 @@
 # English Adventure — ส่งมอบ
-Repo english-adventure-pwa. README ระบุ 10.8; sw.js cache english-adventure-v61 (คนละตัวเลขกับ app version). PWA GitHub Pages. index.html เป็น UI; app.js จัด state, profile, course/version, report, translation/interpreter, quiz; courses.js เนื้อหา ป.1–6; learning-plus.js จัด daily timer, eye break, vocabulary, reading, listening, spelling, sentence order, A–Z assessment. phonics-p1.html ถึง phonics-p6.html, animal-words.html, word-jump-grades-3-6/ เป็นกิจกรรมแยก. sw.js และ manifest.webmanifest คุม offline/install. ใช้คู่มือในโปรไฟล์ตาม README. ทดสอบทุกระดับ, คะแนนเดิม, speech/mic, translator, timer, offline update. Deploy GitHub Pages โดยรักษาโครงสร้าง root; ตรวจ Pages build จริง. ยังไม่ audit ไฟล์เกมทั้งหมดหรือ runtime. ดู FEATURE_MAP และ API_AND_DATABASE.
+
+Repo: `jamroen1972-ux/english-adventure-pwa`.
+
+README ระบุ 10.8; `sw.js` cache `english-adventure-v61` (คนละตัวเลขกับ app version). PWA. `index.html` เป็น UI; `app.js` จัด state, profile, course/version, report, translation/interpreter, quiz; `courses.js` เนื้อหา ป.1–6; `learning-plus.js` จัด daily timer, eye break, vocabulary, reading, listening, spelling, sentence order, A–Z assessment. `phonics-p1.html` ถึง `phonics-p6.html`, `animal-words.html`, `word-jump-grades-3-6/` เป็นกิจกรรมแยก. `sw.js` และ `manifest.webmanifest` คุม offline/install. ใช้คู่มือในโปรไฟล์ตาม README.
+
+ทดสอบทุกระดับ, คะแนนเดิม, speech/mic, translator, timer, offline update. Deploy ตามการตั้งค่าของโฮสต์จริงและตรวจ deployment ก่อนแจ้งว่าสำเร็จ. ยังไม่ audit ไฟล์เกมทั้งหมดหรือ runtime. ดู `FEATURE_MAP.md` และ `API_AND_DATABASE.md`.
+
+## รายงานงานเพิ่มคลังสื่อสำหรับครู — 22 ธันวาคม 2569
+
+### ความต้องการที่ยืนยันล่าสุด
+- ต้องคงเกม English Adventure เดิมไว้เหมือนเดิม ไม่เพิ่มจำนวนคำศัพท์เข้าไปในเกม ไม่เปลี่ยนวิธีเล่น หน้าจอ หรือระบบคะแนน
+- งานที่ต้องการคือเพิ่มคลังภาพ/สื่อประกอบการสอนให้ครูเลือกใช้แยกจากเกมเดิม เช่น สัตว์เลี้ยง สัตว์ฟาร์ม สัตว์ป่า นก สัตว์น้ำ สิ่งของรอบตัว และธรรมชาติ
+- ไม่ถือว่าคลังคำศัพท์ที่เกมโหลดไปใช้เป็นคลังสื่อสำหรับครู และไม่ถือว่าเพิ่มข้อมูลคำศัพท์ในเกมคือการทำสื่อการสอนสำเร็จ
+
+### สิ่งที่ทำไปแล้วในรอบทดลอง (ยังไม่ถือว่าส่งมอบ)
+- สร้าง/จัดระเบียบข้อมูลคำศัพท์รวม 1,200 รายการบน feature branch: สัตว์ 589 รายการ และคำ/สิ่งของที่ไม่ใช่สัตว์ 611 รายการ
+- เพิ่ม loader เพื่ออ่าน ตรวจสอบ และแปลงข้อมูลดังกล่าวให้เป็นรูปแบบที่เกมเดิมใช้ได้
+- เปิด feature flag บน branch ทดลอง และแก้ mapping หมวดหมู่
+- ทดสอบ loader แบบแยกส่วนด้วยข้อมูลจริง: โหลดได้ 1,200 รายการ, สัตว์ 589, หมวดหมู่ 18; ตรวจพบรายการซ้ำ/ข้อมูลขาด/โหลดออฟไลน์แล้วปฏิเสธตามที่ออกแบบ
+- การทดสอบข้างต้นเป็น unit/integration-style source test เท่านั้น ไม่ใช่การทดสอบการเล่นจริงบนเบราว์เซอร์หรือ Android
+- คลังภาพถ่ายสัตว์จริงที่มีการตรวจสอบในรอบนี้มีเพียง 3 ภาพ (แมวบ้าน, สุนัขจิ้งจอกแดง, สิงโตแอฟริกา); รายการสัตว์ส่วนใหญ่ใช้ emoji visual token ไม่ใช่ภาพถ่ายจริง
+
+### ปัญหาและเหตุที่ยังไม่สำเร็จ
+- สิ่งที่ทำไปเน้นขยายคำศัพท์ที่เกมโหลดไปใช้ ซึ่งไม่ตรงกับเป้าหมายล่าสุดที่ต้องการเพิ่มสื่อให้ครู
+- ยังไม่มีหน้าหรือเมนูคลังสื่อการสอนแยกสำหรับครูที่ทำงานได้จริง
+- ลิงก์ Preview ที่ผู้ใช้ทดสอบยังแสดงระบบเดิม จึงยังไม่มีหลักฐานว่า branch ทดลองถูก deploy ไปยัง URL นั้น
+- ยังไม่ได้ยืนยัน deployment จาก Cloudflare Pages และยังไม่ได้ทดสอบการใช้งานจริงบน Android/อุปกรณ์ครู
+- ยังไม่ควรกล่าวว่าคลังภาพสัตว์ 1,000 ภาพหรือคลังสื่อสำหรับครูพร้อมใช้งาน
+
+### สถานะความปลอดภัยและการเผยแพร่
+- งานทดลองอยู่บน branch `feature/animal-photo-library-1000` เท่านั้น
+- ยังไม่ได้ merge เข้า `main` และยังไม่มีหลักฐานว่า deploy งาน branch นี้ขึ้น production
+- ห้ามนำ branch ทดลองนี้ขึ้น production เพราะ feature flag ถูกเปิดเพื่อทดสอบการโหลดคลังคำศัพท์เข้ากับเกม ซึ่งอาจทำให้เกมเปลี่ยนจากระบบเดิม
+- ระบบเดิมบน `main` ยังเป็นฐานอ้างอิงสำหรับการคงการเล่นเกมแบบเดิม
+
+### แนวทางทำต่อที่ถูกต้อง
+1. หยุดการเพิ่มคำศัพท์เข้าเกมและไม่ขยาย scope ของเกมเดิม
+2. ออกแบบคลังสื่อการสอนแยกจากเกม โดยให้ครูค้นหา/เลือกภาพตามหมวดหมู่ได้
+3. ตรวจแหล่งภาพ สิทธิ์ใช้งาน คุณภาพ และความเหมาะสมของภาพแต่ละรายการก่อนเพิ่ม
+4. ทดสอบคลังสื่อแยกจากระบบเกม และทดสอบ regression ว่าเกมเดิมไม่เปลี่ยน
+5. ให้ผู้ใช้ตรวจบน Android/อุปกรณ์จริงก่อนพิจารณา merge หรือ deploy
+6. เก็บทางย้อนกลับไปยังระบบเดิม และไม่เปลี่ยน `main` โดยไม่มีการอนุมัติ
+
