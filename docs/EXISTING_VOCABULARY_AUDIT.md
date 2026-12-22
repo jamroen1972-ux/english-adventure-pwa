@@ -116,3 +116,10 @@ Every record has one emoji-style visual token. This matches the existing game's 
 - Replaced the penguin symbol for Puffin and the eagle symbol for Secretary bird with a neutral bird symbol; neither has a suitable dedicated emoji in the current visual style.
 - Other generic bird symbols remain representative cues, not species-accurate illustrations. Remaining animal categories still require review before integration.
 - The 1,200-entry library remains separate from game source; feature flag remains disabled.
+
+
+## Animal review — reptiles, fish, amphibians and insects (2026-12-22)
+- Checked these categories for clear Thai-label and visual-token mismatches.
+- Updated Thai labels for Asian common toad, caecilian, marsh frog, painted turtle, Atlantic herring, and sea cucumber.
+- Replaced misleading insect emoji assignments for dragonfly, dragonfly nymph, flea, louse, leaf insect, water strider, mayfly, tsetse fly and whitefly with a neutral small-creature symbol. This is a representative emoji, not an exact illustration.
+- The catalog remains 1,200 entries (589 animals and 611 non-animal vocabulary items). Review is ongoing; no game source, main branch, deployment, or feature flag was changed.
