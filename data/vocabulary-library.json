@@ -4936,7 +4936,7 @@
       "id": "teal",
       "englishName": "Teal duck",
       "thaiName": "เป็ดเทล",
-      "visualToken": "🦆",
+      "visualToken": "#008080",
       "category": "birds",
       "source": "animal-subcatalog",
       "status": "existing"
@@ -5592,7 +5592,7 @@
     {
       "id": "vocab-brown",
       "englishName": "brown",
-      "thaiName": "น้ำตาล",
+      "thaiName": "สีน้ำตาล",
       "visualToken": "🟤",
       "category": "colors_shapes",
       "source": "course:p1colors",
@@ -5898,7 +5898,7 @@
     {
       "id": "vocab-ears",
       "englishName": "ears",
-      "thaiName": "หู",
+      "thaiName": "หูทั้งสองข้าง",
       "visualToken": "👂",
       "category": "body_parts",
       "source": "course:p1body",
@@ -5916,7 +5916,7 @@
     {
       "id": "vocab-hands",
       "englishName": "hands",
-      "thaiName": "มือ",
+      "thaiName": "มือทั้งสองข้าง",
       "visualToken": "🙌",
       "category": "body_parts",
       "source": "course:p1body",
@@ -5925,7 +5925,7 @@
     {
       "id": "vocab-feet",
       "englishName": "feet",
-      "thaiName": "เท้า",
+      "thaiName": "เท้าทั้งสองข้าง",
       "visualToken": "🦶",
       "category": "body_parts",
       "source": "course:p1body",
@@ -8121,7 +8121,7 @@
     {
       "id": "vocab-make-a-plan",
       "englishName": "make a plan",
-      "thaiName": "วางแผน",
+      "thaiName": "จัดทำแผน",
       "visualToken": "📋",
       "category": "actions_routines",
       "source": "course:p5problem",
@@ -8976,7 +8976,7 @@
     {
       "id": "vocab-straight",
       "englishName": "straight",
-      "thaiName": "ตรงไป",
+      "thaiName": "ตรง",
       "visualToken": "⬆️",
       "category": "places_buildings",
       "source": "course:daily-life",
@@ -9247,7 +9247,7 @@
       "id": "vocab-turquoise",
       "englishName": "turquoise",
       "thaiName": "สีเทอร์ควอยซ์",
-      "visualToken": "🩵",
+      "visualToken": "#40E0D0",
       "category": "colors_shapes",
       "source": "new-curated",
       "status": "new"
@@ -9256,7 +9256,7 @@
       "id": "vocab-navy",
       "englishName": "navy",
       "thaiName": "สีน้ำเงินกรมท่า",
-      "visualToken": "🔵",
+      "visualToken": "#000080",
       "category": "colors_shapes",
       "source": "new-curated",
       "status": "new"
@@ -9265,7 +9265,7 @@
       "id": "vocab-beige",
       "englishName": "beige",
       "thaiName": "สีเบจ",
-      "visualToken": "🟫",
+      "visualToken": "#F5F5DC",
       "category": "colors_shapes",
       "source": "new-curated",
       "status": "new"
@@ -9274,7 +9274,7 @@
       "id": "vocab-gold",
       "englishName": "gold",
       "thaiName": "สีทอง",
-      "visualToken": "🟨",
+      "visualToken": "#FFD700",
       "category": "colors_shapes",
       "source": "new-curated",
       "status": "new"
@@ -9283,7 +9283,7 @@
       "id": "vocab-silver",
       "englishName": "silver",
       "thaiName": "สีเงิน",
-      "visualToken": "⚪",
+      "visualToken": "#C0C0C0",
       "category": "colors_shapes",
       "source": "new-curated",
       "status": "new"
@@ -9292,7 +9292,7 @@
       "id": "vocab-maroon",
       "englishName": "maroon",
       "thaiName": "สีเลือดหมู",
-      "visualToken": "🟥",
+      "visualToken": "#800000",
       "category": "colors_shapes",
       "source": "new-curated",
       "status": "new"
@@ -9301,7 +9301,7 @@
       "id": "vocab-teal",
       "englishName": "teal",
       "thaiName": "สีเขียวอมฟ้า",
-      "visualToken": "🟦",
+      "visualToken": "#008080",
       "category": "colors_shapes",
       "source": "new-curated",
       "status": "new"
@@ -9310,7 +9310,7 @@
       "id": "vocab-charcoal",
       "englishName": "charcoal",
       "thaiName": "สีเทาถ่าน",
-      "visualToken": "🩶",
+      "visualToken": "#36454F",
       "category": "colors_shapes",
       "source": "new-curated",
       "status": "new"
@@ -9319,7 +9319,7 @@
       "id": "vocab-lime",
       "englishName": "lime",
       "thaiName": "สีเขียวมะนาว",
-      "visualToken": "🟢",
+      "visualToken": "#00FF00",
       "category": "colors_shapes",
       "source": "new-curated",
       "status": "new"
@@ -9328,7 +9328,7 @@
       "id": "vocab-indigo",
       "englishName": "indigo",
       "thaiName": "สีคราม",
-      "visualToken": "🟪",
+      "visualToken": "#4B0082",
       "category": "colors_shapes",
       "source": "new-curated",
       "status": "new"
@@ -9337,7 +9337,7 @@
       "id": "vocab-magenta",
       "englishName": "magenta",
       "thaiName": "สีม่วงแดง",
-      "visualToken": "🟣",
+      "visualToken": "#FF00FF",
       "category": "colors_shapes",
       "source": "new-curated",
       "status": "new"
@@ -9346,7 +9346,7 @@
       "id": "vocab-cyan",
       "englishName": "cyan",
       "thaiName": "สีฟ้าอมเขียว",
-      "visualToken": "🩵",
+      "visualToken": "#00FFFF",
       "category": "colors_shapes",
       "source": "new-curated",
       "status": "new"
@@ -9355,7 +9355,7 @@
       "id": "vocab-bronze",
       "englishName": "bronze",
       "thaiName": "สีบรอนซ์",
-      "visualToken": "🟤",
+      "visualToken": "#CD7F32",
       "category": "colors_shapes",
       "source": "new-curated",
       "status": "new"
@@ -9364,7 +9364,7 @@
       "id": "vocab-cream",
       "englishName": "cream",
       "thaiName": "สีครีม",
-      "visualToken": "🤍",
+      "visualToken": "#FFFDD0",
       "category": "colors_shapes",
       "source": "new-curated",
       "status": "new"
@@ -9373,7 +9373,7 @@
       "id": "vocab-lavender",
       "englishName": "lavender",
       "thaiName": "สีลาเวนเดอร์",
-      "visualToken": "🪻",
+      "visualToken": "#E6E6FA",
       "category": "colors_shapes",
       "source": "new-curated",
       "status": "new"
