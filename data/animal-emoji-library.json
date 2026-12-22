@@ -6,10 +6,108 @@
   "targetCount": 1000,
   "items": [
     {
+      "id": "aardvark",
+      "englishName": "Aardvark",
+      "thaiName": "อาร์ดวาร์ก",
+      "visualToken": "🐾",
+      "category": "mammals"
+    },
+    {
+      "id": "aardwolf",
+      "englishName": "Aardwolf",
+      "thaiName": "หมาป่าเอิร์ธวูล์ฟ",
+      "visualToken": "🐺",
+      "category": "mammals"
+    },
+    {
+      "id": "addax",
+      "englishName": "Addax",
+      "thaiName": "แอดแดกซ์",
+      "visualToken": "🦌",
+      "category": "mammals"
+    },
+    {
+      "id": "african_elephant",
+      "englishName": "African elephant",
+      "thaiName": "ช้างแอฟริกา",
+      "visualToken": "🐘",
+      "category": "mammals"
+    },
+    {
+      "id": "african_fish_eagle",
+      "englishName": "African fish eagle",
+      "thaiName": "นกอินทรีปลาแอฟริกา",
+      "visualToken": "🦅",
+      "category": "birds"
+    },
+    {
+      "id": "african_golden_cat",
+      "englishName": "African golden cat",
+      "thaiName": "แมวทองแอฟริกา",
+      "visualToken": "🐈",
+      "category": "mammals"
+    },
+    {
+      "id": "african_grey_parrot",
+      "englishName": "African grey parrot",
+      "thaiName": "นกแก้วแอฟริกันเกรย์",
+      "visualToken": "🦜",
+      "category": "birds"
+    },
+    {
+      "id": "african_jacana",
+      "englishName": "African jacana",
+      "thaiName": "นกอีแจวแอฟริกา",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "african_penguin",
+      "englishName": "African penguin",
+      "thaiName": "เพนกวินแอฟริกา",
+      "visualToken": "🐧",
+      "category": "birds"
+    },
+    {
+      "id": "african_rock_python",
+      "englishName": "African rock python",
+      "thaiName": "งูหลามแอฟริกา",
+      "visualToken": "🐍",
+      "category": "reptiles"
+    },
+    {
+      "id": "african_spurred_tortoise",
+      "englishName": "African spurred tortoise",
+      "thaiName": "เต่าซูคาตา",
+      "visualToken": "🐢",
+      "category": "reptiles"
+    },
+    {
+      "id": "african_wild_dog",
+      "englishName": "African wild dog",
+      "thaiName": "หมาป่าแอฟริกา",
+      "visualToken": "🐕",
+      "category": "mammals"
+    },
+    {
+      "id": "agouti",
+      "englishName": "Agouti",
+      "thaiName": "อะกูตี",
+      "visualToken": "🐾",
+      "category": "mammals"
+    },
+    {
       "id": "albatross",
       "englishName": "Albatross",
       "thaiName": "นกอัลบาทรอส",
       "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "albatross_chick",
+      "englishName": "Albatross chick",
+      "thaiName": "ลูกนกอัลบาทรอส",
+      "visualToken": "🐣",
       "category": "birds"
     },
     {
@@ -18,6 +116,13 @@
       "thaiName": "ปลาอัลลิเกเตอร์การ์",
       "visualToken": "🐟",
       "category": "fish"
+    },
+    {
+      "id": "alligator_snapping_turtle",
+      "englishName": "Alligator snapping turtle",
+      "thaiName": "เต่าจระเข้",
+      "visualToken": "🐢",
+      "category": "reptiles"
     },
     {
       "id": "alpaca",
@@ -34,6 +139,13 @@
       "category": "reptiles"
     },
     {
+      "id": "american_bison",
+      "englishName": "American bison",
+      "thaiName": "ไบซันอเมริกัน",
+      "visualToken": "🦬",
+      "category": "mammals"
+    },
+    {
       "id": "black_bear",
       "englishName": "American black bear",
       "thaiName": "หมีดำอเมริกัน",
@@ -46,6 +158,27 @@
       "thaiName": "กบบูลฟร็อกอเมริกัน",
       "visualToken": "🐸",
       "category": "amphibians"
+    },
+    {
+      "id": "american_flamingo",
+      "englishName": "American flamingo",
+      "thaiName": "นกฟลามิงโกอเมริกัน",
+      "visualToken": "🦩",
+      "category": "birds"
+    },
+    {
+      "id": "american_goldfinch",
+      "englishName": "American goldfinch",
+      "thaiName": "นกโกลด์ฟินช์อเมริกัน",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "american_mink",
+      "englishName": "American mink",
+      "thaiName": "มิงก์อเมริกัน",
+      "visualToken": "🦦",
+      "category": "mammals"
     },
     {
       "id": "anchovy",
@@ -69,6 +202,13 @@
       "category": "fish"
     },
     {
+      "id": "Anhinga",
+      "englishName": "Anhinga",
+      "thaiName": "นกอานฮิงกา",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
       "id": "ant",
       "englishName": "Ant",
       "thaiName": "มด",
@@ -90,6 +230,27 @@
       "category": "fish"
     },
     {
+      "id": "arctic_fox",
+      "englishName": "Arctic fox",
+      "thaiName": "สุนัขจิ้งจอกอาร์กติก",
+      "visualToken": "🦊",
+      "category": "mammals"
+    },
+    {
+      "id": "arctic_hare",
+      "englishName": "Arctic hare",
+      "thaiName": "กระต่ายอาร์กติก",
+      "visualToken": "🐇",
+      "category": "mammals"
+    },
+    {
+      "id": "arctic_tern",
+      "englishName": "Arctic tern",
+      "thaiName": "นกนางนวลแกลบอาร์กติก",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
       "id": "armadillo",
       "englishName": "Armadillo",
       "thaiName": "อาร์มาดิลโล",
@@ -104,11 +265,32 @@
       "category": "fish"
     },
     {
+      "id": "house_frog",
+      "englishName": "Asian common toad",
+      "thaiName": "คางคกบ้านเอเชีย",
+      "visualToken": "🐸",
+      "category": "amphibians"
+    },
+    {
+      "id": "asian_elephant",
+      "englishName": "Asian elephant",
+      "thaiName": "ช้างเอเชีย",
+      "visualToken": "🐘",
+      "category": "mammals"
+    },
+    {
       "id": "monitor_lizard",
       "englishName": "Asian water monitor",
       "thaiName": "ตัวเงินตัวทอง",
       "visualToken": "🦎",
       "category": "reptiles"
+    },
+    {
+      "id": "atlantic_canary",
+      "englishName": "Atlantic canary",
+      "thaiName": "นกคีรีบูนแอตแลนติก",
+      "visualToken": "🐤",
+      "category": "birds"
     },
     {
       "id": "cod",
@@ -125,6 +307,13 @@
       "category": "fish"
     },
     {
+      "id": "atlantic_puffin",
+      "englishName": "Atlantic puffin",
+      "thaiName": "นกพัฟฟินแอตแลนติก",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
       "id": "salmon",
       "englishName": "Atlantic salmon",
       "thaiName": "ปลาแซลมอนแอตแลนติก",
@@ -132,11 +321,53 @@
       "category": "fish"
     },
     {
+      "id": "Atlas moth",
+      "englishName": "Atlas moth",
+      "thaiName": "ผีเสื้อยักษ์แอตลาส",
+      "visualToken": "🦋",
+      "category": "insects"
+    },
+    {
+      "id": "auk",
+      "englishName": "Auk",
+      "thaiName": "นกออค",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "avocet",
+      "englishName": "Avocet",
+      "thaiName": "นกปากงอน",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
       "id": "axolotl",
       "englishName": "Axolotl",
       "thaiName": "แอกโซลอเติล",
       "visualToken": "🐸",
       "category": "amphibians"
+    },
+    {
+      "id": "aye_aye",
+      "englishName": "Aye-aye",
+      "thaiName": "อาย-อาย",
+      "visualToken": "🐒",
+      "category": "mammals"
+    },
+    {
+      "id": "baboon",
+      "englishName": "Baboon",
+      "thaiName": "ลิงบาบูน",
+      "visualToken": "🐒",
+      "category": "mammals"
+    },
+    {
+      "id": "bactrian_camel",
+      "englishName": "Bactrian camel",
+      "thaiName": "อูฐสองหนอก",
+      "visualToken": "🐫",
+      "category": "mammals"
     },
     {
       "id": "badger",
@@ -151,6 +382,27 @@
       "thaiName": "นกอินทรีหัวขาว",
       "visualToken": "🦅",
       "category": "birds"
+    },
+    {
+      "id": "baleen_whale",
+      "englishName": "Baleen whale",
+      "thaiName": "วาฬบาลีน",
+      "visualToken": "🐋",
+      "category": "mammals"
+    },
+    {
+      "id": "banded_mongoose",
+      "englishName": "Banded mongoose",
+      "thaiName": "พังพอนลาย",
+      "visualToken": "🐾",
+      "category": "mammals"
+    },
+    {
+      "id": "bandicoot",
+      "englishName": "Bandicoot",
+      "thaiName": "แบนดิคูต",
+      "visualToken": "🐾",
+      "category": "mammals"
     },
     {
       "id": "barn_owl",
@@ -174,6 +426,13 @@
       "category": "fish"
     },
     {
+      "id": "basilisk_lizard",
+      "englishName": "Basilisk lizard",
+      "thaiName": "กิ้งก่าบาซิลิสก์",
+      "visualToken": "🦎",
+      "category": "reptiles"
+    },
+    {
       "id": "bat",
       "englishName": "Bat",
       "thaiName": "ค้างคาว",
@@ -181,11 +440,32 @@
       "category": "mammals"
     },
     {
+      "id": "bearded_dragon",
+      "englishName": "Bearded dragon",
+      "thaiName": "กิ้งก่าเครา",
+      "visualToken": "🦎",
+      "category": "reptiles"
+    },
+    {
       "id": "beaver",
       "englishName": "Beaver",
       "thaiName": "บีเวอร์",
       "visualToken": "🦫",
       "category": "mammals"
+    },
+    {
+      "id": "Bee hummingbird",
+      "englishName": "Bee hummingbird",
+      "thaiName": "นกฮัมมิงเบิร์ดผึ้ง",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "bee_eater",
+      "englishName": "Bee-eater",
+      "thaiName": "นกจาบคา",
+      "visualToken": "🐦",
+      "category": "birds"
     },
     {
       "id": "beetle",
@@ -200,6 +480,27 @@
       "thaiName": "นกระฆัง",
       "visualToken": "🐦",
       "category": "birds"
+    },
+    {
+      "id": "belted_kingfisher",
+      "englishName": "Belted kingfisher",
+      "thaiName": "นกกระเต็นคาดอก",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "beluga_whale",
+      "englishName": "Beluga whale",
+      "thaiName": "วาฬเบลูกา",
+      "visualToken": "🐋",
+      "category": "mammals"
+    },
+    {
+      "id": "binturong",
+      "englishName": "Binturong",
+      "thaiName": "หมีขอ",
+      "visualToken": "🐾",
+      "category": "mammals"
     },
     {
       "id": "bird",
@@ -223,6 +524,13 @@
       "category": "mammals"
     },
     {
+      "id": "black_caiman",
+      "englishName": "Black caiman",
+      "thaiName": "เคแมนดำ",
+      "visualToken": "🐊",
+      "category": "reptiles"
+    },
+    {
       "id": "kite",
       "englishName": "Black kite",
       "thaiName": "เหยี่ยวดำ",
@@ -244,6 +552,55 @@
       "category": "mammals"
     },
     {
+      "id": "black_swan",
+      "englishName": "Black swan",
+      "thaiName": "หงส์ดำ",
+      "visualToken": "🦢",
+      "category": "birds"
+    },
+    {
+      "id": "black_crowned_night_heron",
+      "englishName": "Black-crowned night heron",
+      "thaiName": "นกกระสากลางคืนมงกุฎดำ",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "black_footed_ferret",
+      "englishName": "Black-footed ferret",
+      "thaiName": "เฟอร์เร็ตเท้าดำ",
+      "visualToken": "🦦",
+      "category": "mammals"
+    },
+    {
+      "id": "black_necked_grebe",
+      "englishName": "Black-necked grebe",
+      "thaiName": "นกเป็ดผีคอดำ",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "black_necked_stilt",
+      "englishName": "Black-necked stilt",
+      "thaiName": "นกขาเทาดำ",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "blackbird",
+      "englishName": "Blackbird",
+      "thaiName": "นกแบล็กเบิร์ด",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "Blue crab",
+      "englishName": "Blue crab",
+      "thaiName": "ปูม้า",
+      "visualToken": "🦀",
+      "category": "crustaceans"
+    },
+    {
       "id": "blue_dragon",
       "englishName": "Blue dragon sea slug",
       "thaiName": "ทากทะเลมังกรสีน้ำเงิน",
@@ -251,11 +608,53 @@
       "category": "mollusks"
     },
     {
+      "id": "blue_jay",
+      "englishName": "Blue jay",
+      "thaiName": "นกบลูเจย์",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
       "id": "surgeonfish",
       "englishName": "Blue tang",
       "thaiName": "ปลาขี้ตังเบ็ดฟ้า",
       "visualToken": "🐠",
       "category": "fish"
+    },
+    {
+      "id": "blue_whale",
+      "englishName": "Blue whale",
+      "thaiName": "วาฬสีน้ำเงิน",
+      "visualToken": "🐋",
+      "category": "mammals"
+    },
+    {
+      "id": "blue_and_yellow_macaw",
+      "englishName": "Blue-and-yellow macaw",
+      "thaiName": "นกมาคอว์สีน้ำเงินเหลือง",
+      "visualToken": "🦜",
+      "category": "birds"
+    },
+    {
+      "id": "blue_footed_booby",
+      "englishName": "Blue-footed booby",
+      "thaiName": "นกบูบีตีนฟ้า",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "blue_ringed_octopus",
+      "englishName": "Blue-ringed octopus",
+      "thaiName": "หมึกสายวงน้ำเงิน",
+      "visualToken": "🐙",
+      "category": "mollusks"
+    },
+    {
+      "id": "blue_tongued_skink",
+      "englishName": "Blue-tongued skink",
+      "thaiName": "กิ้งก่าลิ้นสีน้ำเงิน",
+      "visualToken": "🦎",
+      "category": "reptiles"
     },
     {
       "id": "bluebird",
@@ -286,6 +685,48 @@
       "category": "mammals"
     },
     {
+      "id": "Bombardier beetle",
+      "englishName": "Bombardier beetle",
+      "thaiName": "ด้วงบอมบาร์เดียร์",
+      "visualToken": "🪲",
+      "category": "insects"
+    },
+    {
+      "id": "Bongo",
+      "englishName": "Bongo",
+      "thaiName": "บองโก",
+      "visualToken": "🦌",
+      "category": "mammals"
+    },
+    {
+      "id": "bonobo",
+      "englishName": "Bonobo",
+      "thaiName": "โบโนโบ",
+      "visualToken": "🐒",
+      "category": "mammals"
+    },
+    {
+      "id": "booby",
+      "englishName": "Booby",
+      "thaiName": "นกบูบี",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "bornean_orangutan",
+      "englishName": "Bornean orangutan",
+      "thaiName": "อุรังอุตังบอร์เนียว",
+      "visualToken": "🦧",
+      "category": "mammals"
+    },
+    {
+      "id": "bottlenose_dolphin",
+      "englishName": "Bottlenose dolphin",
+      "thaiName": "โลมาปากขวด",
+      "visualToken": "🐬",
+      "category": "mammals"
+    },
+    {
       "id": "bowerbird",
       "englishName": "Bowerbird",
       "thaiName": "นกบาวเวอร์เบิร์ด",
@@ -297,6 +738,20 @@
       "englishName": "Brown bear",
       "thaiName": "หมีสีน้ำตาล",
       "visualToken": "🐻",
+      "category": "mammals"
+    },
+    {
+      "id": "brown_booby",
+      "englishName": "Brown booby",
+      "thaiName": "นกบูบีสีน้ำตาล",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "brown_hyena",
+      "englishName": "Brown hyena",
+      "thaiName": "ไฮยีนาสีน้ำตาล",
+      "visualToken": "🐾",
       "category": "mammals"
     },
     {
@@ -314,9 +769,37 @@
       "category": "birds"
     },
     {
+      "id": "bulbul",
+      "englishName": "Bulbul",
+      "thaiName": "นกปรอด",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "Bumblebee",
+      "englishName": "Bumblebee",
+      "thaiName": "แมลงภู่",
+      "visualToken": "🐝",
+      "category": "insects"
+    },
+    {
       "id": "bunting",
       "englishName": "Bunting",
       "thaiName": "นกบันติง",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "Bushbaby",
+      "englishName": "Bushbaby",
+      "thaiName": "บุชเบบี",
+      "visualToken": "🐒",
+      "category": "mammals"
+    },
+    {
+      "id": "bustard",
+      "englishName": "Bustard",
+      "thaiName": "นกอีแร้งทุ่ง",
       "visualToken": "🐦",
       "category": "birds"
     },
@@ -356,6 +839,13 @@
       "category": "reptiles"
     },
     {
+      "id": "calf",
+      "englishName": "Calf",
+      "thaiName": "ลูกวัว",
+      "visualToken": "🐄",
+      "category": "mammals"
+    },
+    {
       "id": "camel",
       "englishName": "Camel",
       "thaiName": "อูฐ",
@@ -384,6 +874,13 @@
       "category": "mammals"
     },
     {
+      "id": "caracal",
+      "englishName": "Caracal",
+      "thaiName": "คาราคัล",
+      "visualToken": "🐈",
+      "category": "mammals"
+    },
+    {
       "id": "cassowary",
       "englishName": "Cassowary",
       "thaiName": "นกคาสโซแวรี",
@@ -403,6 +900,20 @@
       "thaiName": "ปลาดุก",
       "visualToken": "🐟",
       "category": "fish"
+    },
+    {
+      "id": "centipede",
+      "englishName": "Centipede",
+      "thaiName": "ตะขาบ",
+      "visualToken": "🐛",
+      "category": "invertebrates"
+    },
+    {
+      "id": "chaffinch",
+      "englishName": "Chaffinch",
+      "thaiName": "นกแชฟฟินช์",
+      "visualToken": "🐦",
+      "category": "birds"
     },
     {
       "id": "nautilus",
@@ -433,6 +944,20 @@
       "category": "birds"
     },
     {
+      "id": "chicken",
+      "englishName": "Chicken",
+      "thaiName": "ไก่",
+      "visualToken": "🐔",
+      "category": "birds"
+    },
+    {
+      "id": "chinchilla",
+      "englishName": "Chinchilla",
+      "thaiName": "ชินชิลลา",
+      "visualToken": "🐭",
+      "category": "mammals"
+    },
+    {
       "id": "chipmunk",
       "englishName": "Chipmunk",
       "thaiName": "ชิปมังก์",
@@ -447,6 +972,13 @@
       "category": "insects"
     },
     {
+      "id": "Civet",
+      "englishName": "Civet",
+      "thaiName": "ชะมด",
+      "visualToken": "🐾",
+      "category": "mammals"
+    },
+    {
       "id": "clam",
       "englishName": "Clam",
       "thaiName": "หอยกาบ",
@@ -454,11 +986,39 @@
       "category": "mollusks"
     },
     {
+      "id": "climbing_perch",
+      "englishName": "Climbing perch",
+      "thaiName": "ปลาหมอไทย",
+      "visualToken": "🐟",
+      "category": "fish"
+    },
+    {
+      "id": "Clouded leopard",
+      "englishName": "Clouded leopard",
+      "thaiName": "เสือลายเมฆ",
+      "visualToken": "🐆",
+      "category": "mammals"
+    },
+    {
       "id": "clownfish",
       "englishName": "Clownfish",
       "thaiName": "ปลาการ์ตูน",
       "visualToken": "🐠",
       "category": "fish"
+    },
+    {
+      "id": "Coati",
+      "englishName": "Coati",
+      "thaiName": "โคอาติ",
+      "visualToken": "🐾",
+      "category": "mammals"
+    },
+    {
+      "id": "Cockatiel",
+      "englishName": "Cockatiel",
+      "thaiName": "นกค็อกคาเทล",
+      "visualToken": "🦜",
+      "category": "birds"
     },
     {
       "id": "cockatoo",
@@ -489,6 +1049,13 @@
       "category": "fish"
     },
     {
+      "id": "common_kingfisher",
+      "englishName": "Common kingfisher",
+      "thaiName": "นกกระเต็นธรรมดา",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
       "id": "loon",
       "englishName": "Common loon",
       "thaiName": "นก loon",
@@ -503,11 +1070,39 @@
       "category": "birds"
     },
     {
+      "id": "common_raven",
+      "englishName": "Common raven",
+      "thaiName": "อีกาดำ",
+      "visualToken": "🐦‍⬛",
+      "category": "birds"
+    },
+    {
+      "id": "common_snapping_turtle",
+      "englishName": "Common snapping turtle",
+      "thaiName": "เต่ากระดองกัด",
+      "visualToken": "🐢",
+      "category": "reptiles"
+    },
+    {
+      "id": "common_swift",
+      "englishName": "Common swift",
+      "thaiName": "นกแอ่นบ้าน",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
       "id": "toad",
       "englishName": "Common toad",
       "thaiName": "คางคก",
       "visualToken": "🐸",
       "category": "amphibians"
+    },
+    {
+      "id": "common_wombat",
+      "englishName": "Common wombat",
+      "thaiName": "วอมแบตธรรมดา",
+      "visualToken": "🐾",
+      "category": "mammals"
     },
     {
       "id": "coral",
@@ -566,6 +1161,20 @@
       "category": "crustaceans"
     },
     {
+      "id": "Crested ibis",
+      "englishName": "Crested ibis",
+      "thaiName": "นกช้อนหอยหงอน",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "crested_penguin",
+      "englishName": "Crested penguin",
+      "thaiName": "เพนกวินหงอน",
+      "visualToken": "🐧",
+      "category": "birds"
+    },
+    {
       "id": "cricket",
       "englishName": "Cricket",
       "thaiName": "จิ้งหรีด",
@@ -601,9 +1210,23 @@
       "category": "mammals"
     },
     {
+      "id": "Dik-dik",
+      "englishName": "Dik-dik",
+      "thaiName": "ดิกดิก",
+      "visualToken": "🦌",
+      "category": "mammals"
+    },
+    {
       "id": "dipper",
       "englishName": "Dipper",
       "thaiName": "นกดิปเปอร์",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "dodo",
+      "englishName": "Dodo",
+      "thaiName": "นกโดโด",
       "visualToken": "🐦",
       "category": "birds"
     },
@@ -622,6 +1245,13 @@
       "category": "mammals"
     },
     {
+      "id": "double_crested_cormorant",
+      "englishName": "Double-crested cormorant",
+      "thaiName": "นกกาน้ำสองหงอน",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
       "id": "dove",
       "englishName": "Dove",
       "thaiName": "นกเขา",
@@ -636,11 +1266,74 @@
       "category": "insects"
     },
     {
+      "id": "dragonfly_nymph",
+      "englishName": "Dragonfly nymph",
+      "thaiName": "ตัวอ่อนแมลงปอ",
+      "visualToken": "🪲",
+      "category": "insects"
+    },
+    {
+      "id": "dromedary_camel",
+      "englishName": "Dromedary camel",
+      "thaiName": "อูฐหนอกเดียว",
+      "visualToken": "🐫",
+      "category": "mammals"
+    },
+    {
       "id": "duck",
       "englishName": "DUCK",
       "thaiName": "เป็ด",
       "visualToken": "🦆",
       "category": "birds"
+    },
+    {
+      "id": "dugong",
+      "englishName": "Dugong",
+      "thaiName": "พะยูน",
+      "visualToken": "🦭",
+      "category": "mammals"
+    },
+    {
+      "id": "Dung beetle",
+      "englishName": "Dung beetle",
+      "thaiName": "ด้วงมูลสัตว์",
+      "visualToken": "🪲",
+      "category": "insects"
+    },
+    {
+      "id": "Eagle owl",
+      "englishName": "Eagle owl",
+      "thaiName": "นกเค้าอินทรียูเรเชีย",
+      "visualToken": "🦉",
+      "category": "birds"
+    },
+    {
+      "id": "earthworm",
+      "englishName": "Earthworm",
+      "thaiName": "ไส้เดือนดิน",
+      "visualToken": "🪱",
+      "category": "invertebrates"
+    },
+    {
+      "id": "eastern_green_mamba",
+      "englishName": "Eastern green mamba",
+      "thaiName": "งูแมมบาเขียวตะวันออก",
+      "visualToken": "🐍",
+      "category": "reptiles"
+    },
+    {
+      "id": "eastern_grey_kangaroo",
+      "englishName": "Eastern grey kangaroo",
+      "thaiName": "จิงโจ้เทาตะวันออก",
+      "visualToken": "🦘",
+      "category": "mammals"
+    },
+    {
+      "id": "Echidna",
+      "englishName": "Echidna",
+      "thaiName": "อีคิดนา",
+      "visualToken": "🦔",
+      "category": "mammals"
     },
     {
       "id": "egret",
@@ -657,6 +1350,13 @@
       "category": "birds"
     },
     {
+      "id": "Eland",
+      "englishName": "Eland",
+      "thaiName": "อีแลนด์",
+      "visualToken": "🦌",
+      "category": "mammals"
+    },
+    {
       "id": "electric_eel",
       "englishName": "Electric eel",
       "thaiName": "ปลาไหลไฟฟ้า",
@@ -671,9 +1371,37 @@
       "category": "mammals"
     },
     {
+      "id": "Emperor penguin",
+      "englishName": "Emperor penguin",
+      "thaiName": "เพนกวินจักรพรรดิ",
+      "visualToken": "🐧",
+      "category": "birds"
+    },
+    {
       "id": "emu",
       "englishName": "Emu",
       "thaiName": "นกอีมู",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "eurasian_otter",
+      "englishName": "Eurasian otter",
+      "thaiName": "นากยุโรป",
+      "visualToken": "🦦",
+      "category": "mammals"
+    },
+    {
+      "id": "european_bee_eater",
+      "englishName": "European bee-eater",
+      "thaiName": "นกจาบคายุโรป",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "european_goldfinch",
+      "englishName": "European goldfinch",
+      "thaiName": "นกโกลด์ฟินช์ยุโรป",
       "visualToken": "🐦",
       "category": "birds"
     },
@@ -683,6 +1411,20 @@
       "thaiName": "นกโรบิน",
       "visualToken": "🐦",
       "category": "birds"
+    },
+    {
+      "id": "fennec_fox",
+      "englishName": "Fennec fox",
+      "thaiName": "สุนัขจิ้งจอกเฟนเนก",
+      "visualToken": "🦊",
+      "category": "mammals"
+    },
+    {
+      "id": "ferret",
+      "englishName": "Ferret",
+      "thaiName": "เฟอร์เร็ต",
+      "visualToken": "🐾",
+      "category": "mammals"
     },
     {
       "id": "finch",
@@ -741,6 +1483,13 @@
       "category": "fish"
     },
     {
+      "id": "Flying squirrel",
+      "englishName": "Flying squirrel",
+      "thaiName": "กระรอกบิน",
+      "visualToken": "🐿️",
+      "category": "mammals"
+    },
+    {
       "id": "turtle",
       "englishName": "Freshwater turtle",
       "thaiName": "เต่าน้ำจืด",
@@ -797,6 +1546,27 @@
       "category": "reptiles"
     },
     {
+      "id": "Genet",
+      "englishName": "Genet",
+      "thaiName": "เจเน็ต",
+      "visualToken": "🐾",
+      "category": "mammals"
+    },
+    {
+      "id": "gerbil",
+      "englishName": "Gerbil",
+      "thaiName": "หนูเจอร์บิล",
+      "visualToken": "🐭",
+      "category": "mammals"
+    },
+    {
+      "id": "gharial",
+      "englishName": "Gharial",
+      "thaiName": "ตะโขง",
+      "visualToken": "🐊",
+      "category": "reptiles"
+    },
+    {
       "id": "anteater",
       "englishName": "Giant anteater",
       "thaiName": "ตัวกินมดยักษ์",
@@ -815,6 +1585,20 @@
       "englishName": "Giant panda",
       "thaiName": "แพนด้ายักษ์",
       "visualToken": "🐼",
+      "category": "mammals"
+    },
+    {
+      "id": "Giant squid",
+      "englishName": "Giant squid",
+      "thaiName": "หมึกยักษ์",
+      "visualToken": "🦑",
+      "category": "mollusks"
+    },
+    {
+      "id": "gibbon",
+      "englishName": "Gibbon",
+      "thaiName": "ชะนี",
+      "visualToken": "🐒",
       "category": "mammals"
     },
     {
@@ -853,6 +1637,13 @@
       "category": "mammals"
     },
     {
+      "id": "goat_kid",
+      "englishName": "Goat kid",
+      "thaiName": "ลูกแพะ",
+      "visualToken": "🐐",
+      "category": "mammals"
+    },
+    {
       "id": "goby",
       "englishName": "Goby",
       "thaiName": "ปลาบู่",
@@ -860,11 +1651,39 @@
       "category": "fish"
     },
     {
+      "id": "goldcrest",
+      "englishName": "Goldcrest",
+      "thaiName": "นกโกลด์เครสต์",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
       "id": "golden_eagle",
       "englishName": "Golden eagle",
       "thaiName": "นกอินทรีทอง",
       "visualToken": "🦅",
       "category": "birds"
+    },
+    {
+      "id": "golden_hamster",
+      "englishName": "Golden hamster",
+      "thaiName": "แฮมสเตอร์สีทอง",
+      "visualToken": "🐹",
+      "category": "mammals"
+    },
+    {
+      "id": "golden_lion_tamarin",
+      "englishName": "Golden lion tamarin",
+      "thaiName": "ลิงทามารินสิงโตสีทอง",
+      "visualToken": "🐒",
+      "category": "mammals"
+    },
+    {
+      "id": "golden_retriever",
+      "englishName": "Golden retriever",
+      "thaiName": "สุนัขพันธุ์โกลเดนรีทรีฟเวอร์",
+      "visualToken": "🐕",
+      "category": "mammals"
     },
     {
       "id": "goldfinch",
@@ -881,11 +1700,25 @@
       "category": "fish"
     },
     {
+      "id": "Goliath beetle",
+      "englishName": "Goliath beetle",
+      "thaiName": "ด้วงโกไลแอท",
+      "visualToken": "🪲",
+      "category": "insects"
+    },
+    {
       "id": "goose",
       "englishName": "Goose",
       "thaiName": "ห่าน",
       "visualToken": "🪿",
       "category": "birds"
+    },
+    {
+      "id": "gorilla",
+      "englishName": "Gorilla",
+      "thaiName": "กอริลลา",
+      "visualToken": "🦍",
+      "category": "mammals"
     },
     {
       "id": "goshawk",
@@ -909,11 +1742,46 @@
       "category": "mammals"
     },
     {
+      "id": "great_blue_heron",
+      "englishName": "Great blue heron",
+      "thaiName": "นกกระสาสีน้ำเงินใหญ่",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "great_cormorant",
+      "englishName": "Great cormorant",
+      "thaiName": "นกกาน้ำใหญ่",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "great_horned_owl",
+      "englishName": "Great horned owl",
+      "thaiName": "นกเค้าใหญ่เขาสั้น",
+      "visualToken": "🦉",
+      "category": "birds"
+    },
+    {
+      "id": "Great tit",
+      "englishName": "Great tit",
+      "thaiName": "นกติ๊ดใหญ่",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
       "id": "shark",
       "englishName": "Great white shark",
       "thaiName": "ฉลามขาว",
       "visualToken": "🦈",
       "category": "fish"
+    },
+    {
+      "id": "greater_flamingo",
+      "englishName": "Greater flamingo",
+      "thaiName": "นกฟลามิงโกใหญ่",
+      "visualToken": "🦩",
+      "category": "birds"
     },
     {
       "id": "grebe",
@@ -937,6 +1805,13 @@
       "category": "reptiles"
     },
     {
+      "id": "green_heron",
+      "englishName": "Green heron",
+      "thaiName": "นกกระสาเขียว",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
       "id": "iguana",
       "englishName": "Green iguana",
       "thaiName": "อีกัวนาเขียว",
@@ -944,11 +1819,39 @@
       "category": "reptiles"
     },
     {
+      "id": "green_sea_turtle",
+      "englishName": "Green sea turtle",
+      "thaiName": "เต่าตนุ",
+      "visualToken": "🐢",
+      "category": "reptiles"
+    },
+    {
+      "id": "groundhog",
+      "englishName": "Groundhog",
+      "thaiName": "กราวด์ฮอก",
+      "visualToken": "🐿️",
+      "category": "mammals"
+    },
+    {
       "id": "grouper",
       "englishName": "Grouper",
       "thaiName": "ปลาเก๋า",
       "visualToken": "🐟",
       "category": "fish"
+    },
+    {
+      "id": "grouse",
+      "englishName": "Grouse",
+      "thaiName": "นกเกราส์",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "Guanaco",
+      "englishName": "Guanaco",
+      "thaiName": "กัวนาโก",
+      "visualToken": "🦙",
+      "category": "mammals"
     },
     {
       "id": "guinea_fowl",
@@ -993,11 +1896,46 @@
       "category": "mammals"
     },
     {
+      "id": "harbor_seal",
+      "englishName": "Harbor seal",
+      "thaiName": "แมวน้ำท่าเรือ",
+      "visualToken": "🦭",
+      "category": "mammals"
+    },
+    {
+      "id": "Harpy eagle",
+      "englishName": "Harpy eagle",
+      "thaiName": "นกอินทรีฮาร์ปี",
+      "visualToken": "🦅",
+      "category": "birds"
+    },
+    {
       "id": "harrier",
       "englishName": "Harrier",
       "thaiName": "เหยี่ยวทุ่ง",
       "visualToken": "🦅",
       "category": "birds"
+    },
+    {
+      "id": "harris_s_hawk",
+      "englishName": "Harris's hawk",
+      "thaiName": "เหยี่ยวแฮร์ริส",
+      "visualToken": "🦅",
+      "category": "birds"
+    },
+    {
+      "id": "Hartebeest",
+      "englishName": "Hartebeest",
+      "thaiName": "ฮาร์ทีบีสต์",
+      "visualToken": "🦌",
+      "category": "mammals"
+    },
+    {
+      "id": "daddy_longlegs",
+      "englishName": "Harvestman",
+      "thaiName": "แมงมุมขายาว",
+      "visualToken": "🕷️",
+      "category": "arachnids"
     },
     {
       "id": "hawk",
@@ -1021,6 +1959,20 @@
       "category": "birds"
     },
     {
+      "id": "Hercules beetle",
+      "englishName": "Hercules beetle",
+      "thaiName": "ด้วงเฮอร์คิวลีส",
+      "visualToken": "🪲",
+      "category": "insects"
+    },
+    {
+      "id": "Hermit crab",
+      "englishName": "Hermit crab",
+      "thaiName": "ปูเสฉวน",
+      "visualToken": "🦀",
+      "category": "crustaceans"
+    },
+    {
       "id": "heron",
       "englishName": "Heron",
       "thaiName": "นกกระสาน้ำ",
@@ -1033,6 +1985,13 @@
       "thaiName": "ฮิปโปโปเตมัส",
       "visualToken": "🦛",
       "category": "mammals"
+    },
+    {
+      "id": "Hoatzin",
+      "englishName": "Hoatzin",
+      "thaiName": "นกโฮแอทซิน",
+      "visualToken": "🐦",
+      "category": "birds"
     },
     {
       "id": "bee",
@@ -1077,6 +2036,27 @@
       "category": "crustaceans"
     },
     {
+      "id": "house_crow",
+      "englishName": "House crow",
+      "thaiName": "อีกาบ้าน",
+      "visualToken": "🐦‍⬛",
+      "category": "birds"
+    },
+    {
+      "id": "house_gecko",
+      "englishName": "House gecko",
+      "thaiName": "จิ้งจกบ้าน",
+      "visualToken": "🦎",
+      "category": "reptiles"
+    },
+    {
+      "id": "house_mouse",
+      "englishName": "House mouse",
+      "thaiName": "หนูบ้าน",
+      "visualToken": "🐁",
+      "category": "mammals"
+    },
+    {
       "id": "sparrow",
       "englishName": "House sparrow",
       "thaiName": "นกกระจอก",
@@ -1091,6 +2071,13 @@
       "category": "insects"
     },
     {
+      "id": "howler_monkey",
+      "englishName": "Howler monkey",
+      "thaiName": "ลิงฮาวเลอร์",
+      "visualToken": "🐒",
+      "category": "mammals"
+    },
+    {
       "id": "hummingbird",
       "englishName": "Hummingbird",
       "thaiName": "นกฮัมมิงเบิร์ด",
@@ -1098,9 +2085,51 @@
       "category": "birds"
     },
     {
+      "id": "Ibex",
+      "englishName": "Ibex",
+      "thaiName": "แพะไอเบกซ์",
+      "visualToken": "🐐",
+      "category": "mammals"
+    },
+    {
       "id": "ibis",
       "englishName": "Ibis",
       "thaiName": "นกช้อนหอย",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "Impala",
+      "englishName": "Impala",
+      "thaiName": "อิมพาลา",
+      "visualToken": "🦌",
+      "category": "mammals"
+    },
+    {
+      "id": "indian_peafowl",
+      "englishName": "Indian peafowl",
+      "thaiName": "นกยูงอินเดีย",
+      "visualToken": "🦚",
+      "category": "birds"
+    },
+    {
+      "id": "indian_rhinoceros",
+      "englishName": "Indian rhinoceros",
+      "thaiName": "แรดอินเดีย",
+      "visualToken": "🦏",
+      "category": "mammals"
+    },
+    {
+      "id": "indian_roller",
+      "englishName": "Indian roller",
+      "thaiName": "นกตะขาบทุ่งอินเดีย",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "Jacana",
+      "englishName": "Jacana",
+      "thaiName": "นกอีแจว",
       "visualToken": "🐦",
       "category": "birds"
     },
@@ -1119,6 +2148,13 @@
       "category": "mammals"
     },
     {
+      "id": "japanese_macaque",
+      "englishName": "Japanese macaque",
+      "thaiName": "ลิงกังญี่ปุ่น",
+      "visualToken": "🐒",
+      "category": "mammals"
+    },
+    {
       "id": "jellyfish",
       "englishName": "Jellyfish",
       "thaiName": "แมงกะพรุน",
@@ -1131,6 +2167,20 @@
       "thaiName": "จิงโจ้",
       "visualToken": "🦘",
       "category": "mammals"
+    },
+    {
+      "id": "kangaroo_rat",
+      "englishName": "Kangaroo rat",
+      "thaiName": "หนูจิงโจ้",
+      "visualToken": "🐭",
+      "category": "mammals"
+    },
+    {
+      "id": "kea",
+      "englishName": "Kea",
+      "thaiName": "นกแก้วเคีย",
+      "visualToken": "🦜",
+      "category": "birds"
     },
     {
       "id": "kestrel",
@@ -1147,6 +2197,13 @@
       "category": "reptiles"
     },
     {
+      "id": "King crab",
+      "englishName": "King crab",
+      "thaiName": "ปูอลาสกา",
+      "visualToken": "🦀",
+      "category": "crustaceans"
+    },
+    {
       "id": "kingbird",
       "englishName": "Kingbird",
       "thaiName": "นกคิงเบิร์ด",
@@ -1159,6 +2216,13 @@
       "thaiName": "นกกระเต็น",
       "visualToken": "🐦",
       "category": "birds"
+    },
+    {
+      "id": "Kinkajou",
+      "englishName": "Kinkajou",
+      "thaiName": "คินคาจู",
+      "visualToken": "🐾",
+      "category": "mammals"
     },
     {
       "id": "kiwi",
@@ -1203,11 +2267,53 @@
       "category": "crustaceans"
     },
     {
+      "id": "Kudu",
+      "englishName": "Kudu",
+      "thaiName": "คูดู",
+      "visualToken": "🦌",
+      "category": "mammals"
+    },
+    {
       "id": "ladybug",
       "englishName": "Ladybug",
       "thaiName": "เต่าทอง",
       "visualToken": "🐞",
       "category": "insects"
+    },
+    {
+      "id": "lamb",
+      "englishName": "Lamb",
+      "thaiName": "ลูกแกะ",
+      "visualToken": "🐑",
+      "category": "mammals"
+    },
+    {
+      "id": "Leaf insect",
+      "englishName": "Leaf insect",
+      "thaiName": "แมลงใบไม้",
+      "visualToken": "🦗",
+      "category": "insects"
+    },
+    {
+      "id": "least_weasel",
+      "englishName": "Least weasel",
+      "thaiName": "เพียงพอนเล็ก",
+      "visualToken": "🐾",
+      "category": "mammals"
+    },
+    {
+      "id": "leatherback_sea_turtle",
+      "englishName": "Leatherback sea turtle",
+      "thaiName": "เต่ามะเฟือง",
+      "visualToken": "🐢",
+      "category": "reptiles"
+    },
+    {
+      "id": "lemur",
+      "englishName": "Lemur",
+      "thaiName": "ลีเมอร์",
+      "visualToken": "🐒",
+      "category": "mammals"
     },
     {
       "id": "leopard",
@@ -1229,6 +2335,13 @@
       "thaiName": "ตุ๊กแกเสือดาว",
       "visualToken": "🦎",
       "category": "reptiles"
+    },
+    {
+      "id": "Limpet",
+      "englishName": "Limpet",
+      "thaiName": "หอยฝาเดียวเกาะหิน",
+      "visualToken": "🐚",
+      "category": "mollusks"
     },
     {
       "id": "lion",
@@ -1273,6 +2386,13 @@
       "category": "birds"
     },
     {
+      "id": "Luna moth",
+      "englishName": "Luna moth",
+      "thaiName": "ผีเสื้อลูน่า",
+      "visualToken": "🦋",
+      "category": "insects"
+    },
+    {
       "id": "lynx",
       "englishName": "Lynx",
       "thaiName": "ลิงซ์",
@@ -1308,6 +2428,13 @@
       "category": "birds"
     },
     {
+      "id": "Manatee",
+      "englishName": "Manatee",
+      "thaiName": "แมนนาที",
+      "visualToken": "🦭",
+      "category": "mammals"
+    },
+    {
       "id": "mandarin_duck",
       "englishName": "Mandarin duck",
       "thaiName": "เป็ดแมนดาริน",
@@ -1329,6 +2456,27 @@
       "category": "amphibians"
     },
     {
+      "id": "Mantis shrimp",
+      "englishName": "Mantis shrimp",
+      "thaiName": "กั้งตั๊กแตน",
+      "visualToken": "🦐",
+      "category": "crustaceans"
+    },
+    {
+      "id": "marine_iguana",
+      "englishName": "Marine iguana",
+      "thaiName": "อีกัวนาทะเล",
+      "visualToken": "🦎",
+      "category": "reptiles"
+    },
+    {
+      "id": "Marmot",
+      "englishName": "Marmot",
+      "thaiName": "มาร์มอต",
+      "visualToken": "🐿️",
+      "category": "mammals"
+    },
+    {
       "id": "marsh_frog",
       "englishName": "Marsh frog",
       "thaiName": "กบหนอง",
@@ -1336,11 +2484,60 @@
       "category": "amphibians"
     },
     {
+      "id": "matschie_s_tree_kangaroo",
+      "englishName": "Matschie's tree-kangaroo",
+      "thaiName": "จิงโจ้ต้นไม้มัตชี",
+      "visualToken": "🦘",
+      "category": "mammals"
+    },
+    {
+      "id": "Mayfly",
+      "englishName": "Mayfly",
+      "thaiName": "แมลงชีปะขาว",
+      "visualToken": "🪰",
+      "category": "insects"
+    },
+    {
       "id": "meerkat",
       "englishName": "Meerkat",
       "thaiName": "เมียร์แคต",
       "visualToken": "🐾",
       "category": "mammals"
+    },
+    {
+      "id": "milk_snake",
+      "englishName": "Milk snake",
+      "thaiName": "งูนม",
+      "visualToken": "🐍",
+      "category": "reptiles"
+    },
+    {
+      "id": "millipede",
+      "englishName": "Millipede",
+      "thaiName": "กิ้งกือ",
+      "visualToken": "🐛",
+      "category": "invertebrates"
+    },
+    {
+      "id": "Moa",
+      "englishName": "Moa",
+      "thaiName": "นกโมอา",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "Mole",
+      "englishName": "Mole",
+      "thaiName": "ตุ่น",
+      "visualToken": "🐾",
+      "category": "mammals"
+    },
+    {
+      "id": "molly",
+      "englishName": "Molly fish",
+      "thaiName": "ปลามอลลี่",
+      "visualToken": "🐠",
+      "category": "fish"
     },
     {
       "id": "mongoose",
@@ -1385,6 +2582,20 @@
       "category": "insects"
     },
     {
+      "id": "Mountain goat",
+      "englishName": "Mountain goat",
+      "thaiName": "แพะภูเขา",
+      "visualToken": "🐐",
+      "category": "mammals"
+    },
+    {
+      "id": "mountain_gorilla",
+      "englishName": "Mountain gorilla",
+      "thaiName": "กอริลลาภูเขา",
+      "visualToken": "🦍",
+      "category": "mammals"
+    },
+    {
       "id": "mouse",
       "englishName": "Mouse",
       "thaiName": "หนู",
@@ -1399,11 +2610,32 @@
       "category": "fish"
     },
     {
+      "id": "mule",
+      "englishName": "Mule",
+      "thaiName": "ล่อ",
+      "visualToken": "🐴",
+      "category": "mammals"
+    },
+    {
+      "id": "muntjac",
+      "englishName": "Muntjac",
+      "thaiName": "เก้ง",
+      "visualToken": "🦌",
+      "category": "mammals"
+    },
+    {
       "id": "muscovy_duck",
       "englishName": "Muscovy duck",
       "thaiName": "เป็ดเทศ",
       "visualToken": "🦆",
       "category": "birds"
+    },
+    {
+      "id": "Musk ox",
+      "englishName": "Musk ox",
+      "thaiName": "วัวมัสก์",
+      "visualToken": "🐂",
+      "category": "mammals"
     },
     {
       "id": "mussel",
@@ -1413,11 +2645,32 @@
       "category": "mollusks"
     },
     {
+      "id": "mute_swan",
+      "englishName": "Mute swan",
+      "thaiName": "หงส์ใบ้",
+      "visualToken": "🦢",
+      "category": "birds"
+    },
+    {
+      "id": "narwhal",
+      "englishName": "Narwhal",
+      "thaiName": "นาร์วาล",
+      "visualToken": "🐋",
+      "category": "mammals"
+    },
+    {
       "id": "newt",
       "englishName": "Newt",
       "thaiName": "นิวต์",
       "visualToken": "🐸",
       "category": "amphibians"
+    },
+    {
+      "id": "nightingale",
+      "englishName": "Nightingale",
+      "thaiName": "นกไนติงเกล",
+      "visualToken": "🐦",
+      "category": "birds"
     },
     {
       "id": "nightjar",
@@ -1441,6 +2694,13 @@
       "category": "fish"
     },
     {
+      "id": "northern_cardinal",
+      "englishName": "Northern cardinal",
+      "thaiName": "นกคาร์ดินัลเหนือ",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
       "id": "pintail",
       "englishName": "Northern pintail",
       "thaiName": "เป็ดหางแหลม",
@@ -1462,6 +2722,13 @@
       "category": "mollusks"
     },
     {
+      "id": "Numbat",
+      "englishName": "Numbat",
+      "thaiName": "นัมแบต",
+      "visualToken": "🐾",
+      "category": "mammals"
+    },
+    {
       "id": "oarfish",
       "englishName": "Oarfish",
       "thaiName": "ปลาริบบิ้น",
@@ -1476,6 +2743,13 @@
       "category": "fish"
     },
     {
+      "id": "ocelot",
+      "englishName": "Ocelot",
+      "thaiName": "โอเซลอต",
+      "visualToken": "🐈",
+      "category": "mammals"
+    },
+    {
       "id": "octopus",
       "englishName": "Octopus",
       "thaiName": "ปลาหมึกยักษ์",
@@ -1483,11 +2757,46 @@
       "category": "mollusks"
     },
     {
+      "id": "okapi",
+      "englishName": "Okapi",
+      "thaiName": "โอคาพี",
+      "visualToken": "🦓",
+      "category": "mammals"
+    },
+    {
       "id": "opossum",
       "englishName": "Opossum",
       "thaiName": "โอพอสซัม",
       "visualToken": "🐾",
       "category": "mammals"
+    },
+    {
+      "id": "orangutan",
+      "englishName": "Orangutan",
+      "thaiName": "อุรังอุตัง",
+      "visualToken": "🦧",
+      "category": "mammals"
+    },
+    {
+      "id": "orca",
+      "englishName": "Orca",
+      "thaiName": "วาฬเพชฌฆาต",
+      "visualToken": "🐋",
+      "category": "mammals"
+    },
+    {
+      "id": "garden_lizard",
+      "englishName": "Oriental garden lizard",
+      "thaiName": "กิ้งก่าสวน",
+      "visualToken": "🦎",
+      "category": "reptiles"
+    },
+    {
+      "id": "oriental_magpie_robin",
+      "englishName": "Oriental magpie-robin",
+      "thaiName": "นกกางเขนบ้าน",
+      "visualToken": "🐦",
+      "category": "birds"
     },
     {
       "id": "oriole",
@@ -1532,6 +2841,27 @@
       "category": "mollusks"
     },
     {
+      "id": "painted_turtle",
+      "englishName": "Painted turtle",
+      "thaiName": "เต่าทาสี",
+      "visualToken": "🐢",
+      "category": "reptiles"
+    },
+    {
+      "id": "pangolin",
+      "englishName": "Pangolin",
+      "thaiName": "ตัวนิ่ม",
+      "visualToken": "🐾",
+      "category": "mammals"
+    },
+    {
+      "id": "panther_chameleon",
+      "englishName": "Panther chameleon",
+      "thaiName": "กิ้งก่าคาเมเลียนแพนเทอร์",
+      "visualToken": "🦎",
+      "category": "reptiles"
+    },
+    {
       "id": "parrot",
       "englishName": "Parrot",
       "thaiName": "นกแก้ว",
@@ -1560,6 +2890,13 @@
       "category": "birds"
     },
     {
+      "id": "Pearl oyster",
+      "englishName": "Pearl oyster",
+      "thaiName": "หอยมุก",
+      "visualToken": "🦪",
+      "category": "mollusks"
+    },
+    {
       "id": "pelican",
       "englishName": "Pelican",
       "thaiName": "นกกระทุง",
@@ -1579,6 +2916,20 @@
       "thaiName": "เหยี่ยวเพเรกริน",
       "visualToken": "🦅",
       "category": "birds"
+    },
+    {
+      "id": "Periwinkle",
+      "englishName": "Periwinkle",
+      "thaiName": "หอยหมวกเจ๊ก",
+      "visualToken": "🐚",
+      "category": "mollusks"
+    },
+    {
+      "id": "persian_cat",
+      "englishName": "Persian cat",
+      "thaiName": "แมวเปอร์เซีย",
+      "visualToken": "🐈",
+      "category": "mammals"
     },
     {
       "id": "pheasant",
@@ -1609,11 +2960,39 @@
       "category": "birds"
     },
     {
+      "id": "piglet",
+      "englishName": "Piglet",
+      "thaiName": "ลูกหมู",
+      "visualToken": "🐖",
+      "category": "mammals"
+    },
+    {
+      "id": "Pika",
+      "englishName": "Pika",
+      "thaiName": "พิกา",
+      "visualToken": "🐾",
+      "category": "mammals"
+    },
+    {
       "id": "pipit",
       "englishName": "Pipit",
       "thaiName": "นกเด้าลม",
       "visualToken": "🐦",
       "category": "birds"
+    },
+    {
+      "id": "platy",
+      "englishName": "Platy fish",
+      "thaiName": "ปลาพลาตี้",
+      "visualToken": "🐠",
+      "category": "fish"
+    },
+    {
+      "id": "platypus",
+      "englishName": "Platypus",
+      "thaiName": "ตุ่นปากเป็ด",
+      "visualToken": "🦦",
+      "category": "mammals"
     },
     {
       "id": "pochard",
@@ -1637,6 +3016,20 @@
       "category": "mammals"
     },
     {
+      "id": "pony",
+      "englishName": "Pony",
+      "thaiName": "ม้าแคระ",
+      "visualToken": "🐴",
+      "category": "mammals"
+    },
+    {
+      "id": "poodle",
+      "englishName": "Poodle",
+      "thaiName": "สุนัขพันธุ์พุดเดิล",
+      "visualToken": "🐩",
+      "category": "mammals"
+    },
+    {
       "id": "porcupine",
       "englishName": "Porcupine",
       "thaiName": "เม่น",
@@ -1644,11 +3037,39 @@
       "category": "mammals"
     },
     {
+      "id": "Potto",
+      "englishName": "Potto",
+      "thaiName": "พอตโต",
+      "visualToken": "🐒",
+      "category": "mammals"
+    },
+    {
+      "id": "Prawn",
+      "englishName": "Prawn",
+      "thaiName": "กุ้งก้ามกราม",
+      "visualToken": "🦐",
+      "category": "crustaceans"
+    },
+    {
       "id": "praying_mantis",
       "englishName": "Praying mantis",
       "thaiName": "ตั๊กแตนตำข้าว",
       "visualToken": "🦗",
       "category": "insects"
+    },
+    {
+      "id": "Pronghorn",
+      "englishName": "Pronghorn",
+      "thaiName": "พรองฮอร์น",
+      "visualToken": "🦌",
+      "category": "mammals"
+    },
+    {
+      "id": "puff_adder",
+      "englishName": "Puff adder",
+      "thaiName": "งูพัฟแอดเดอร์",
+      "visualToken": "🐍",
+      "category": "reptiles"
     },
     {
       "id": "pufferfish",
@@ -1665,11 +3086,25 @@
       "category": "birds"
     },
     {
+      "id": "puma",
+      "englishName": "Puma",
+      "thaiName": "พูมา",
+      "visualToken": "🐈",
+      "category": "mammals"
+    },
+    {
       "id": "quail",
       "englishName": "Quail",
       "thaiName": "นกกระทา",
       "visualToken": "🐦",
       "category": "birds"
+    },
+    {
+      "id": "quokka",
+      "englishName": "Quokka",
+      "thaiName": "ควอกกา",
+      "visualToken": "🐾",
+      "category": "mammals"
     },
     {
       "id": "rabbit",
@@ -1700,6 +3135,13 @@
       "category": "fish"
     },
     {
+      "id": "Ramshorn snail",
+      "englishName": "Ramshorn snail",
+      "thaiName": "หอยเขาแกะ",
+      "visualToken": "🐌",
+      "category": "mollusks"
+    },
+    {
       "id": "rat",
       "englishName": "Rat",
       "thaiName": "หนูท่อ",
@@ -1728,11 +3170,25 @@
       "category": "mammals"
     },
     {
+      "id": "junglefowl",
+      "englishName": "Red junglefowl",
+      "thaiName": "ไก่ป่า",
+      "visualToken": "🐓",
+      "category": "birds"
+    },
+    {
       "id": "red_kite",
       "englishName": "Red kite",
       "thaiName": "เหยี่ยวแดง",
       "visualToken": "🦅",
       "category": "birds"
+    },
+    {
+      "id": "red_panda",
+      "englishName": "Red panda",
+      "thaiName": "แพนด้าแดง",
+      "visualToken": "🐾",
+      "category": "mammals"
     },
     {
       "id": "snapper",
@@ -1749,11 +3205,25 @@
       "category": "fish"
     },
     {
+      "id": "red_eared_slider",
+      "englishName": "Red-eared slider",
+      "thaiName": "เต่าแก้มแดง",
+      "visualToken": "🐢",
+      "category": "reptiles"
+    },
+    {
       "id": "red_eyed_tree_frog",
       "englishName": "Red-eyed tree frog",
       "thaiName": "กบต้นไม้ตาแดง",
       "visualToken": "🐸",
       "category": "amphibians"
+    },
+    {
+      "id": "red_whiskered_bulbul",
+      "englishName": "Red-whiskered bulbul",
+      "thaiName": "นกปรอดหัวโขน",
+      "visualToken": "🐦",
+      "category": "birds"
     },
     {
       "id": "reindeer",
@@ -1784,6 +3254,20 @@
       "category": "mammals"
     },
     {
+      "id": "paddy_crab",
+      "englishName": "Rice-field crab",
+      "thaiName": "ปูนา",
+      "visualToken": "🦀",
+      "category": "crustaceans"
+    },
+    {
+      "id": "ring_tailed_lemur",
+      "englishName": "Ring-tailed lemur",
+      "thaiName": "ลีเมอร์หางแหวน",
+      "visualToken": "🐒",
+      "category": "mammals"
+    },
+    {
       "id": "roadrunner",
       "englishName": "Roadrunner",
       "thaiName": "นกโรดรันเนอร์",
@@ -1791,10 +3275,24 @@
       "category": "birds"
     },
     {
+      "id": "rock_hyrax",
+      "englishName": "Rock hyrax",
+      "thaiName": "ไฮแรกซ์หิน",
+      "visualToken": "🐾",
+      "category": "mammals"
+    },
+    {
       "id": "rooster",
       "englishName": "Rooster",
       "thaiName": "ไก่ตัวผู้",
       "visualToken": "🐓",
+      "category": "birds"
+    },
+    {
+      "id": "Roseate spoonbill",
+      "englishName": "Roseate spoonbill",
+      "thaiName": "นกปากช้อนสีชมพู",
+      "visualToken": "🐦",
       "category": "birds"
     },
     {
@@ -1810,6 +3308,13 @@
       "thaiName": "ซาลาแมนเดอร์",
       "visualToken": "🐸",
       "category": "amphibians"
+    },
+    {
+      "id": "Sandgrouse",
+      "englishName": "Sandgrouse",
+      "thaiName": "นกทราย",
+      "visualToken": "🐦",
+      "category": "birds"
     },
     {
       "id": "sardine",
@@ -1831,6 +3336,20 @@
       "thaiName": "หอยเชลล์",
       "visualToken": "🦪",
       "category": "mollusks"
+    },
+    {
+      "id": "scaly_breasted_munia",
+      "englishName": "Scaly-breasted munia",
+      "thaiName": "นกกระติ๊ดขี้หมู",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "Scarlet ibis",
+      "englishName": "Scarlet ibis",
+      "thaiName": "นกช้อนหอยสีแดง",
+      "visualToken": "🐦",
+      "category": "birds"
     },
     {
       "id": "scorpion",
@@ -1866,6 +3385,13 @@
       "thaiName": "เหาทะเล",
       "visualToken": "🦐",
       "category": "crustaceans"
+    },
+    {
+      "id": "sea_otter",
+      "englishName": "Sea otter",
+      "thaiName": "นากทะเล",
+      "visualToken": "🦦",
+      "category": "mammals"
     },
     {
       "id": "sea_slug",
@@ -1917,6 +3443,20 @@
       "category": "fish"
     },
     {
+      "id": "secretary_bird",
+      "englishName": "Secretary bird",
+      "thaiName": "นกเลขานุการ",
+      "visualToken": "🦅",
+      "category": "birds"
+    },
+    {
+      "id": "Serval",
+      "englishName": "Serval",
+      "thaiName": "เซอร์วัล",
+      "visualToken": "🐈",
+      "category": "mammals"
+    },
+    {
       "id": "sheep",
       "englishName": "Sheep",
       "thaiName": "แกะ",
@@ -1924,11 +3464,32 @@
       "category": "mammals"
     },
     {
+      "id": "sheepdog",
+      "englishName": "Sheepdog",
+      "thaiName": "สุนัขต้อนแกะ",
+      "visualToken": "🐕",
+      "category": "mammals"
+    },
+    {
+      "id": "shoebill",
+      "englishName": "Shoebill",
+      "thaiName": "นกกระสาปากพลั่ว",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
       "id": "shrimp",
       "englishName": "Shrimp",
       "thaiName": "กุ้ง",
       "visualToken": "🦐",
       "category": "crustaceans"
+    },
+    {
+      "id": "siamese_cat",
+      "englishName": "Siamese cat",
+      "thaiName": "แมวสยาม",
+      "visualToken": "🐈",
+      "category": "mammals"
     },
     {
       "id": "betta",
@@ -1973,11 +3534,32 @@
       "category": "mollusks"
     },
     {
+      "id": "Snow crab",
+      "englishName": "Snow crab",
+      "thaiName": "ปูหิมะ",
+      "visualToken": "🦀",
+      "category": "crustaceans"
+    },
+    {
+      "id": "Snow goose",
+      "englishName": "Snow goose",
+      "thaiName": "ห่านหิมะ",
+      "visualToken": "🪿",
+      "category": "birds"
+    },
+    {
       "id": "snow_leopard",
       "englishName": "Snow leopard",
       "thaiName": "เสือดาวหิมะ",
       "visualToken": "🐆",
       "category": "mammals"
+    },
+    {
+      "id": "snowy_owl",
+      "englishName": "Snowy owl",
+      "thaiName": "นกเค้าแมวหิมะ",
+      "visualToken": "🦉",
+      "category": "birds"
     },
     {
       "id": "spadefoot_toad",
@@ -1994,11 +3576,25 @@
       "category": "birds"
     },
     {
+      "id": "spectacled_bear",
+      "englishName": "Spectacled bear",
+      "thaiName": "หมีแว่น",
+      "visualToken": "🐻",
+      "category": "mammals"
+    },
+    {
       "id": "spider",
       "englishName": "Spider",
       "thaiName": "แมงมุม",
       "visualToken": "🕷️",
       "category": "arachnids"
+    },
+    {
+      "id": "spoon_billed_sandpiper",
+      "englishName": "Spoon-billed sandpiper",
+      "thaiName": "นกชายเลนปากช้อน",
+      "visualToken": "🐦",
+      "category": "birds"
     },
     {
       "id": "spoonbill",
@@ -2012,6 +3608,13 @@
       "englishName": "Spotted hyena",
       "thaiName": "ไฮยีนาลายจุด",
       "visualToken": "🐾",
+      "category": "mammals"
+    },
+    {
+      "id": "Springbok",
+      "englishName": "Springbok",
+      "thaiName": "สปริงบอก",
+      "visualToken": "🦌",
       "category": "mammals"
     },
     {
@@ -2029,11 +3632,25 @@
       "category": "mammals"
     },
     {
+      "id": "Stag beetle",
+      "englishName": "Stag beetle",
+      "thaiName": "ด้วงคีม",
+      "visualToken": "🪲",
+      "category": "insects"
+    },
+    {
       "id": "starling",
       "englishName": "Starling",
       "thaiName": "นกเอี้ยง",
       "visualToken": "🐦",
       "category": "birds"
+    },
+    {
+      "id": "Stick insect",
+      "englishName": "Stick insect",
+      "thaiName": "แมลงกิ่งไม้",
+      "visualToken": "🦗",
+      "category": "insects"
     },
     {
       "id": "stingray",
@@ -2050,6 +3667,13 @@
       "category": "birds"
     },
     {
+      "id": "snakehead",
+      "englishName": "Striped snakehead",
+      "thaiName": "ปลาช่อน",
+      "visualToken": "🐟",
+      "category": "fish"
+    },
+    {
       "id": "sturgeon",
       "englishName": "Sturgeon",
       "thaiName": "ปลาสเตอร์เจียน",
@@ -2057,11 +3681,25 @@
       "category": "fish"
     },
     {
+      "id": "sugar_glider",
+      "englishName": "Sugar glider",
+      "thaiName": "ชูการ์ไกลเดอร์",
+      "visualToken": "🐿️",
+      "category": "mammals"
+    },
+    {
       "id": "sunbird",
       "englishName": "Sunbird",
       "thaiName": "นกกินปลี",
       "visualToken": "🐦",
       "category": "birds"
+    },
+    {
+      "id": "sunda_pangolin",
+      "englishName": "Sunda pangolin",
+      "thaiName": "ตัวนิ่มซุนดา",
+      "visualToken": "🐾",
+      "category": "mammals"
     },
     {
       "id": "surinam_toad",
@@ -2099,11 +3737,32 @@
       "category": "fish"
     },
     {
+      "id": "tapir",
+      "englishName": "Tapir",
+      "thaiName": "สมเสร็จ",
+      "visualToken": "🐾",
+      "category": "mammals"
+    },
+    {
       "id": "tarantula",
       "englishName": "Tarantula",
       "thaiName": "แมงมุมทารันทูลา",
       "visualToken": "🕷️",
       "category": "arachnids"
+    },
+    {
+      "id": "tasmanian_devil",
+      "englishName": "Tasmanian devil",
+      "thaiName": "แทสเมเนียนเดวิล",
+      "visualToken": "🐾",
+      "category": "mammals"
+    },
+    {
+      "id": "Tawny owl",
+      "englishName": "Tawny owl",
+      "thaiName": "นกเค้าแมวสีน้ำตาล",
+      "visualToken": "🦉",
+      "category": "birds"
     },
     {
       "id": "teal",
@@ -2113,11 +3772,25 @@
       "category": "birds"
     },
     {
+      "id": "Tenrec",
+      "englishName": "Tenrec",
+      "thaiName": "เทนเรก",
+      "visualToken": "🐾",
+      "category": "mammals"
+    },
+    {
       "id": "termite",
       "englishName": "Termite",
       "thaiName": "ปลวก",
       "visualToken": "🐜",
       "category": "insects"
+    },
+    {
+      "id": "tern",
+      "englishName": "Tern",
+      "thaiName": "นกนางนวลแกลบ",
+      "visualToken": "🐦",
+      "category": "birds"
     },
     {
       "id": "thrush",
@@ -2162,6 +3835,20 @@
       "category": "amphibians"
     },
     {
+      "id": "tree_shrew",
+      "englishName": "Tree shrew",
+      "thaiName": "กระแต",
+      "visualToken": "🐾",
+      "category": "mammals"
+    },
+    {
+      "id": "Tsetse fly",
+      "englishName": "Tsetse fly",
+      "thaiName": "แมลงวันเซตซี",
+      "visualToken": "🪰",
+      "category": "insects"
+    },
+    {
       "id": "tuatara",
       "englishName": "Tuatara",
       "thaiName": "ทัวทารา",
@@ -2176,11 +3863,25 @@
       "category": "birds"
     },
     {
+      "id": "vicuna",
+      "englishName": "Vicuña",
+      "thaiName": "วิกูญา",
+      "visualToken": "🦙",
+      "category": "mammals"
+    },
+    {
       "id": "viper",
       "englishName": "Viper",
       "thaiName": "งูพิษตระกูลงูแมวเซา",
       "visualToken": "🐍",
       "category": "reptiles"
+    },
+    {
+      "id": "Viscacha",
+      "englishName": "Viscacha",
+      "thaiName": "วิสคาชา",
+      "visualToken": "🐿️",
+      "category": "mammals"
     },
     {
       "id": "vulture",
@@ -2197,11 +3898,39 @@
       "category": "birds"
     },
     {
+      "id": "Wallaby",
+      "englishName": "Wallaby",
+      "thaiName": "วอลลาบี",
+      "visualToken": "🦘",
+      "category": "mammals"
+    },
+    {
+      "id": "walrus",
+      "englishName": "Walrus",
+      "thaiName": "วอลรัส",
+      "visualToken": "🦭",
+      "category": "mammals"
+    },
+    {
+      "id": "wandering_albatross",
+      "englishName": "Wandering albatross",
+      "thaiName": "นกอัลบาทรอสพเนจร",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
       "id": "warbler",
       "englishName": "Warbler",
       "thaiName": "นกวอร์เบลอร์",
       "visualToken": "🐦",
       "category": "birds"
+    },
+    {
+      "id": "Warthog",
+      "englishName": "Warthog",
+      "thaiName": "หมูป่าแอฟริกา",
+      "visualToken": "🐗",
+      "category": "mammals"
     },
     {
       "id": "wasp",
@@ -2218,6 +3947,20 @@
       "category": "mammals"
     },
     {
+      "id": "water_strider",
+      "englishName": "Water strider",
+      "thaiName": "จิงโจ้น้ำ",
+      "visualToken": "🪲",
+      "category": "insects"
+    },
+    {
+      "id": "waxwing",
+      "englishName": "Waxwing",
+      "thaiName": "นกแว็กซ์วิง",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
       "id": "weaverbird",
       "englishName": "Weaver bird",
       "thaiName": "นกกระจาบ",
@@ -2225,11 +3968,81 @@
       "category": "birds"
     },
     {
+      "id": "Weevil",
+      "englishName": "Weevil",
+      "thaiName": "ด้วงงวง",
+      "visualToken": "🪲",
+      "category": "insects"
+    },
+    {
       "id": "whale_shark",
       "englishName": "Whale shark",
       "thaiName": "ฉลามวาฬ",
       "visualToken": "🦈",
       "category": "fish"
+    },
+    {
+      "id": "Whelk",
+      "englishName": "Whelk",
+      "thaiName": "หอยสังข์ทะเล",
+      "visualToken": "🐚",
+      "category": "mollusks"
+    },
+    {
+      "id": "whip_poor_will",
+      "englishName": "Whip-poor-will",
+      "thaiName": "นกวิปพัวร์วิล",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "white_rhinoceros",
+      "englishName": "White rhinoceros",
+      "thaiName": "แรดขาว",
+      "visualToken": "🦏",
+      "category": "mammals"
+    },
+    {
+      "id": "white_handed_gibbon",
+      "englishName": "White-handed gibbon",
+      "thaiName": "ชะนีมือขาว",
+      "visualToken": "🐒",
+      "category": "mammals"
+    },
+    {
+      "id": "white_vented_myna",
+      "englishName": "White-vented myna",
+      "thaiName": "นกเอี้ยงหงอน",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "Whitefly",
+      "englishName": "Whitefly",
+      "thaiName": "แมลงหวี่ขาว",
+      "visualToken": "🪰",
+      "category": "insects"
+    },
+    {
+      "id": "whooping_crane",
+      "englishName": "Whooping crane",
+      "thaiName": "นกกระเรียนอเมริกัน",
+      "visualToken": "🐦",
+      "category": "birds"
+    },
+    {
+      "id": "Wild boar",
+      "englishName": "Wild boar",
+      "thaiName": "หมูป่า",
+      "visualToken": "🐗",
+      "category": "mammals"
+    },
+    {
+      "id": "wolverine",
+      "englishName": "Wolverine",
+      "thaiName": "วูล์ฟเวอรีน",
+      "visualToken": "🐾",
+      "category": "mammals"
     },
     {
       "id": "wombat",
@@ -2281,438 +4094,11 @@
       "category": "mammals"
     },
     {
-      "id": "zebra",
-      "englishName": "Zebra",
-      "thaiName": "ม้าลาย",
-      "visualToken": "🦓",
-      "category": "mammals"
-    },
-    {
-      "id": "aardvark",
-      "englishName": "Aardvark",
-      "thaiName": "อาร์ดวาร์ก",
+      "id": "Yellow mongoose",
+      "englishName": "Yellow mongoose",
+      "thaiName": "พังพอนเหลือง",
       "visualToken": "🐾",
       "category": "mammals"
-    },
-    {
-      "id": "aardwolf",
-      "englishName": "Aardwolf",
-      "thaiName": "หมาป่าเอิร์ธวูล์ฟ",
-      "visualToken": "🐺",
-      "category": "mammals"
-    },
-    {
-      "id": "african_elephant",
-      "englishName": "African elephant",
-      "thaiName": "ช้างแอฟริกา",
-      "visualToken": "🐘",
-      "category": "mammals"
-    },
-    {
-      "id": "african_wild_dog",
-      "englishName": "African wild dog",
-      "thaiName": "หมาป่าแอฟริกา",
-      "visualToken": "🐕",
-      "category": "mammals"
-    },
-    {
-      "id": "american_bison",
-      "englishName": "American bison",
-      "thaiName": "ไบซันอเมริกัน",
-      "visualToken": "🦬",
-      "category": "mammals"
-    },
-    {
-      "id": "american_mink",
-      "englishName": "American mink",
-      "thaiName": "มิงก์อเมริกัน",
-      "visualToken": "🦦",
-      "category": "mammals"
-    },
-    {
-      "id": "arctic_fox",
-      "englishName": "Arctic fox",
-      "thaiName": "สุนัขจิ้งจอกอาร์กติก",
-      "visualToken": "🦊",
-      "category": "mammals"
-    },
-    {
-      "id": "arctic_hare",
-      "englishName": "Arctic hare",
-      "thaiName": "กระต่ายอาร์กติก",
-      "visualToken": "🐇",
-      "category": "mammals"
-    },
-    {
-      "id": "baboon",
-      "englishName": "Baboon",
-      "thaiName": "ลิงบาบูน",
-      "visualToken": "🐒",
-      "category": "mammals"
-    },
-    {
-      "id": "bandicoot",
-      "englishName": "Bandicoot",
-      "thaiName": "แบนดิคูต",
-      "visualToken": "🐾",
-      "category": "mammals"
-    },
-    {
-      "id": "binturong",
-      "englishName": "Binturong",
-      "thaiName": "หมีขอ",
-      "visualToken": "🐾",
-      "category": "mammals"
-    },
-    {
-      "id": "blue_whale",
-      "englishName": "Blue whale",
-      "thaiName": "วาฬสีน้ำเงิน",
-      "visualToken": "🐋",
-      "category": "mammals"
-    },
-    {
-      "id": "bonobo",
-      "englishName": "Bonobo",
-      "thaiName": "โบโนโบ",
-      "visualToken": "🐒",
-      "category": "mammals"
-    },
-    {
-      "id": "caracal",
-      "englishName": "Caracal",
-      "thaiName": "คาราคัล",
-      "visualToken": "🐈",
-      "category": "mammals"
-    },
-    {
-      "id": "chinchilla",
-      "englishName": "Chinchilla",
-      "thaiName": "ชินชิลลา",
-      "visualToken": "🐭",
-      "category": "mammals"
-    },
-    {
-      "id": "dugong",
-      "englishName": "Dugong",
-      "thaiName": "พะยูน",
-      "visualToken": "🦭",
-      "category": "mammals"
-    },
-    {
-      "id": "fennec_fox",
-      "englishName": "Fennec fox",
-      "thaiName": "สุนัขจิ้งจอกเฟนเนก",
-      "visualToken": "🦊",
-      "category": "mammals"
-    },
-    {
-      "id": "gibbon",
-      "englishName": "Gibbon",
-      "thaiName": "ชะนี",
-      "visualToken": "🐒",
-      "category": "mammals"
-    },
-    {
-      "id": "golden_hamster",
-      "englishName": "Golden hamster",
-      "thaiName": "แฮมสเตอร์สีทอง",
-      "visualToken": "🐹",
-      "category": "mammals"
-    },
-    {
-      "id": "gorilla",
-      "englishName": "Gorilla",
-      "thaiName": "กอริลลา",
-      "visualToken": "🦍",
-      "category": "mammals"
-    },
-    {
-      "id": "groundhog",
-      "englishName": "Groundhog",
-      "thaiName": "กราวด์ฮอก",
-      "visualToken": "🐿️",
-      "category": "mammals"
-    },
-    {
-      "id": "howler_monkey",
-      "englishName": "Howler monkey",
-      "thaiName": "ลิงฮาวเลอร์",
-      "visualToken": "🐒",
-      "category": "mammals"
-    },
-    {
-      "id": "lemur",
-      "englishName": "Lemur",
-      "thaiName": "ลีเมอร์",
-      "visualToken": "🐒",
-      "category": "mammals"
-    },
-    {
-      "id": "narwhal",
-      "englishName": "Narwhal",
-      "thaiName": "นาร์วาล",
-      "visualToken": "🐋",
-      "category": "mammals"
-    },
-    {
-      "id": "ocelot",
-      "englishName": "Ocelot",
-      "thaiName": "โอเซลอต",
-      "visualToken": "🐈",
-      "category": "mammals"
-    },
-    {
-      "id": "okapi",
-      "englishName": "Okapi",
-      "thaiName": "โอคาพี",
-      "visualToken": "🦓",
-      "category": "mammals"
-    },
-    {
-      "id": "orangutan",
-      "englishName": "Orangutan",
-      "thaiName": "อุรังอุตัง",
-      "visualToken": "🦧",
-      "category": "mammals"
-    },
-    {
-      "id": "orca",
-      "englishName": "Orca",
-      "thaiName": "วาฬเพชฌฆาต",
-      "visualToken": "🐋",
-      "category": "mammals"
-    },
-    {
-      "id": "pangolin",
-      "englishName": "Pangolin",
-      "thaiName": "ตัวนิ่ม",
-      "visualToken": "🐾",
-      "category": "mammals"
-    },
-    {
-      "id": "platypus",
-      "englishName": "Platypus",
-      "thaiName": "ตุ่นปากเป็ด",
-      "visualToken": "🦦",
-      "category": "mammals"
-    },
-    {
-      "id": "puma",
-      "englishName": "Puma",
-      "thaiName": "พูมา",
-      "visualToken": "🐈",
-      "category": "mammals"
-    },
-    {
-      "id": "quokka",
-      "englishName": "Quokka",
-      "thaiName": "ควอกกา",
-      "visualToken": "🐾",
-      "category": "mammals"
-    },
-    {
-      "id": "red_panda",
-      "englishName": "Red panda",
-      "thaiName": "แพนด้าแดง",
-      "visualToken": "🐾",
-      "category": "mammals"
-    },
-    {
-      "id": "ring_tailed_lemur",
-      "englishName": "Ring-tailed lemur",
-      "thaiName": "ลีเมอร์หางแหวน",
-      "visualToken": "🐒",
-      "category": "mammals"
-    },
-    {
-      "id": "tapir",
-      "englishName": "Tapir",
-      "thaiName": "สมเสร็จ",
-      "visualToken": "🐾",
-      "category": "mammals"
-    },
-    {
-      "id": "tasmanian_devil",
-      "englishName": "Tasmanian devil",
-      "thaiName": "แทสเมเนียนเดวิล",
-      "visualToken": "🐾",
-      "category": "mammals"
-    },
-    {
-      "id": "walrus",
-      "englishName": "Walrus",
-      "thaiName": "วอลรัส",
-      "visualToken": "🦭",
-      "category": "mammals"
-    },
-    {
-      "id": "wolverine",
-      "englishName": "Wolverine",
-      "thaiName": "วูล์ฟเวอรีน",
-      "visualToken": "🐾",
-      "category": "mammals"
-    },
-    {
-      "id": "auk",
-      "englishName": "Auk",
-      "thaiName": "นกออค",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "avocet",
-      "englishName": "Avocet",
-      "thaiName": "นกปากงอน",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "bee_eater",
-      "englishName": "Bee-eater",
-      "thaiName": "นกจาบคา",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "blackbird",
-      "englishName": "Blackbird",
-      "thaiName": "นกแบล็กเบิร์ด",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "blue_jay",
-      "englishName": "Blue jay",
-      "thaiName": "นกบลูเจย์",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "booby",
-      "englishName": "Booby",
-      "thaiName": "นกบูบี",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "bulbul",
-      "englishName": "Bulbul",
-      "thaiName": "นกปรอด",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "bustard",
-      "englishName": "Bustard",
-      "thaiName": "นกอีแร้งทุ่ง",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "chaffinch",
-      "englishName": "Chaffinch",
-      "thaiName": "นกแชฟฟินช์",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "chicken",
-      "englishName": "Chicken",
-      "thaiName": "ไก่",
-      "visualToken": "🐔",
-      "category": "birds"
-    },
-    {
-      "id": "double_crested_cormorant",
-      "englishName": "Double-crested cormorant",
-      "thaiName": "นกกาน้ำสองหงอน",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "dodo",
-      "englishName": "Dodo",
-      "thaiName": "นกโดโด",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "goldcrest",
-      "englishName": "Goldcrest",
-      "thaiName": "นกโกลด์เครสต์",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "grouse",
-      "englishName": "Grouse",
-      "thaiName": "นกเกราส์",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "nightingale",
-      "englishName": "Nightingale",
-      "thaiName": "นกไนติงเกล",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "secretary_bird",
-      "englishName": "Secretary bird",
-      "thaiName": "นกเลขานุการ",
-      "visualToken": "🦅",
-      "category": "birds"
-    },
-    {
-      "id": "shoebill",
-      "englishName": "Shoebill",
-      "thaiName": "นกกระสาปากพลั่ว",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "snowy_owl",
-      "englishName": "Snowy owl",
-      "thaiName": "นกเค้าแมวหิมะ",
-      "visualToken": "🦉",
-      "category": "birds"
-    },
-    {
-      "id": "spoon_billed_sandpiper",
-      "englishName": "Spoon-billed sandpiper",
-      "thaiName": "นกชายเลนปากช้อน",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "tern",
-      "englishName": "Tern",
-      "thaiName": "นกนางนวลแกลบ",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "waxwing",
-      "englishName": "Waxwing",
-      "thaiName": "นกแว็กซ์วิง",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "whip_poor_will",
-      "englishName": "Whip-poor-will",
-      "thaiName": "นกวิปพัวร์วิล",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "whooping_crane",
-      "englishName": "Whooping crane",
-      "thaiName": "นกกระเรียนอเมริกัน",
-      "visualToken": "🐦",
-      "category": "birds"
     },
     {
       "id": "yellowhammer",
@@ -2722,1145 +4108,18 @@
       "category": "birds"
     },
     {
-      "id": "addax",
-      "englishName": "Addax",
-      "thaiName": "แอดแดกซ์",
-      "visualToken": "🦌",
+      "id": "zebra",
+      "englishName": "Zebra",
+      "thaiName": "ม้าลาย",
+      "visualToken": "🦓",
       "category": "mammals"
     },
     {
-      "id": "african_golden_cat",
-      "englishName": "African golden cat",
-      "thaiName": "แมวทองแอฟริกา",
-      "visualToken": "🐈",
-      "category": "mammals"
-    },
-    {
-      "id": "african_penguin",
-      "englishName": "African penguin",
-      "thaiName": "เพนกวินแอฟริกา",
-      "visualToken": "🐧",
+      "id": "zebra_dove",
+      "englishName": "Zebra dove",
+      "thaiName": "นกเขาชวา",
+      "visualToken": "🕊️",
       "category": "birds"
-    },
-    {
-      "id": "agouti",
-      "englishName": "Agouti",
-      "thaiName": "อะกูตี",
-      "visualToken": "🐾",
-      "category": "mammals"
-    },
-    {
-      "id": "aye_aye",
-      "englishName": "Aye-aye",
-      "thaiName": "อาย-อาย",
-      "visualToken": "🐒",
-      "category": "mammals"
-    },
-    {
-      "id": "baleen_whale",
-      "englishName": "Baleen whale",
-      "thaiName": "วาฬบาลีน",
-      "visualToken": "🐋",
-      "category": "mammals"
-    },
-    {
-      "id": "Bongo",
-      "englishName": "Bongo",
-      "thaiName": "บองโก",
-      "visualToken": "🦌",
-      "category": "mammals"
-    },
-    {
-      "id": "Bushbaby",
-      "englishName": "Bushbaby",
-      "thaiName": "บุชเบบี",
-      "visualToken": "🐒",
-      "category": "mammals"
-    },
-    {
-      "id": "Civet",
-      "englishName": "Civet",
-      "thaiName": "ชะมด",
-      "visualToken": "🐾",
-      "category": "mammals"
-    },
-    {
-      "id": "Clouded leopard",
-      "englishName": "Clouded leopard",
-      "thaiName": "เสือลายเมฆ",
-      "visualToken": "🐆",
-      "category": "mammals"
-    },
-    {
-      "id": "Coati",
-      "englishName": "Coati",
-      "thaiName": "โคอาติ",
-      "visualToken": "🐾",
-      "category": "mammals"
-    },
-    {
-      "id": "Dik-dik",
-      "englishName": "Dik-dik",
-      "thaiName": "ดิกดิก",
-      "visualToken": "🦌",
-      "category": "mammals"
-    },
-    {
-      "id": "Eland",
-      "englishName": "Eland",
-      "thaiName": "อีแลนด์",
-      "visualToken": "🦌",
-      "category": "mammals"
-    },
-    {
-      "id": "Echidna",
-      "englishName": "Echidna",
-      "thaiName": "อีคิดนา",
-      "visualToken": "🦔",
-      "category": "mammals"
-    },
-    {
-      "id": "Flying squirrel",
-      "englishName": "Flying squirrel",
-      "thaiName": "กระรอกบิน",
-      "visualToken": "🐿️",
-      "category": "mammals"
-    },
-    {
-      "id": "Genet",
-      "englishName": "Genet",
-      "thaiName": "เจเน็ต",
-      "visualToken": "🐾",
-      "category": "mammals"
-    },
-    {
-      "id": "Guanaco",
-      "englishName": "Guanaco",
-      "thaiName": "กัวนาโก",
-      "visualToken": "🦙",
-      "category": "mammals"
-    },
-    {
-      "id": "Hartebeest",
-      "englishName": "Hartebeest",
-      "thaiName": "ฮาร์ทีบีสต์",
-      "visualToken": "🦌",
-      "category": "mammals"
-    },
-    {
-      "id": "Ibex",
-      "englishName": "Ibex",
-      "thaiName": "แพะไอเบกซ์",
-      "visualToken": "🐐",
-      "category": "mammals"
-    },
-    {
-      "id": "Impala",
-      "englishName": "Impala",
-      "thaiName": "อิมพาลา",
-      "visualToken": "🦌",
-      "category": "mammals"
-    },
-    {
-      "id": "Kinkajou",
-      "englishName": "Kinkajou",
-      "thaiName": "คินคาจู",
-      "visualToken": "🐾",
-      "category": "mammals"
-    },
-    {
-      "id": "Kudu",
-      "englishName": "Kudu",
-      "thaiName": "คูดู",
-      "visualToken": "🦌",
-      "category": "mammals"
-    },
-    {
-      "id": "Manatee",
-      "englishName": "Manatee",
-      "thaiName": "แมนนาที",
-      "visualToken": "🦭",
-      "category": "mammals"
-    },
-    {
-      "id": "Marmot",
-      "englishName": "Marmot",
-      "thaiName": "มาร์มอต",
-      "visualToken": "🐿️",
-      "category": "mammals"
-    },
-    {
-      "id": "Mole",
-      "englishName": "Mole",
-      "thaiName": "ตุ่น",
-      "visualToken": "🐾",
-      "category": "mammals"
-    },
-    {
-      "id": "Mountain goat",
-      "englishName": "Mountain goat",
-      "thaiName": "แพะภูเขา",
-      "visualToken": "🐐",
-      "category": "mammals"
-    },
-    {
-      "id": "Musk ox",
-      "englishName": "Musk ox",
-      "thaiName": "วัวมัสก์",
-      "visualToken": "🐂",
-      "category": "mammals"
-    },
-    {
-      "id": "Numbat",
-      "englishName": "Numbat",
-      "thaiName": "นัมแบต",
-      "visualToken": "🐾",
-      "category": "mammals"
-    },
-    {
-      "id": "Pika",
-      "englishName": "Pika",
-      "thaiName": "พิกา",
-      "visualToken": "🐾",
-      "category": "mammals"
-    },
-    {
-      "id": "Potto",
-      "englishName": "Potto",
-      "thaiName": "พอตโต",
-      "visualToken": "🐒",
-      "category": "mammals"
-    },
-    {
-      "id": "Pronghorn",
-      "englishName": "Pronghorn",
-      "thaiName": "พรองฮอร์น",
-      "visualToken": "🦌",
-      "category": "mammals"
-    },
-    {
-      "id": "Serval",
-      "englishName": "Serval",
-      "thaiName": "เซอร์วัล",
-      "visualToken": "🐈",
-      "category": "mammals"
-    },
-    {
-      "id": "Springbok",
-      "englishName": "Springbok",
-      "thaiName": "สปริงบอก",
-      "visualToken": "🦌",
-      "category": "mammals"
-    },
-    {
-      "id": "Tenrec",
-      "englishName": "Tenrec",
-      "thaiName": "เทนเรก",
-      "visualToken": "🐾",
-      "category": "mammals"
-    },
-    {
-      "id": "vicuna",
-      "englishName": "Vicuña",
-      "thaiName": "วิกูญา",
-      "visualToken": "🦙",
-      "category": "mammals"
-    },
-    {
-      "id": "Viscacha",
-      "englishName": "Viscacha",
-      "thaiName": "วิสคาชา",
-      "visualToken": "🐿️",
-      "category": "mammals"
-    },
-    {
-      "id": "Wallaby",
-      "englishName": "Wallaby",
-      "thaiName": "วอลลาบี",
-      "visualToken": "🦘",
-      "category": "mammals"
-    },
-    {
-      "id": "Warthog",
-      "englishName": "Warthog",
-      "thaiName": "หมูป่าแอฟริกา",
-      "visualToken": "🐗",
-      "category": "mammals"
-    },
-    {
-      "id": "white_rhinoceros",
-      "englishName": "White rhinoceros",
-      "thaiName": "แรดขาว",
-      "visualToken": "🦏",
-      "category": "mammals"
-    },
-    {
-      "id": "Wild boar",
-      "englishName": "Wild boar",
-      "thaiName": "หมูป่า",
-      "visualToken": "🐗",
-      "category": "mammals"
-    },
-    {
-      "id": "Yellow mongoose",
-      "englishName": "Yellow mongoose",
-      "thaiName": "พังพอนเหลือง",
-      "visualToken": "🐾",
-      "category": "mammals"
-    },
-    {
-      "id": "african_grey_parrot",
-      "englishName": "African grey parrot",
-      "thaiName": "นกแก้วแอฟริกันเกรย์",
-      "visualToken": "🦜",
-      "category": "birds"
-    },
-    {
-      "id": "albatross_chick",
-      "englishName": "Albatross chick",
-      "thaiName": "ลูกนกอัลบาทรอส",
-      "visualToken": "🐣",
-      "category": "birds"
-    },
-    {
-      "id": "Anhinga",
-      "englishName": "Anhinga",
-      "thaiName": "นกอานฮิงกา",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "Bee hummingbird",
-      "englishName": "Bee hummingbird",
-      "thaiName": "นกฮัมมิงเบิร์ดผึ้ง",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "black_necked_stilt",
-      "englishName": "Black-necked stilt",
-      "thaiName": "นกขาเทาดำ",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "blue_footed_booby",
-      "englishName": "Blue-footed booby",
-      "thaiName": "นกบูบีตีนฟ้า",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "Cockatiel",
-      "englishName": "Cockatiel",
-      "thaiName": "นกค็อกคาเทล",
-      "visualToken": "🦜",
-      "category": "birds"
-    },
-    {
-      "id": "common_kingfisher",
-      "englishName": "Common kingfisher",
-      "thaiName": "นกกระเต็นธรรมดา",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "Crested ibis",
-      "englishName": "Crested ibis",
-      "thaiName": "นกช้อนหอยหงอน",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "Eagle owl",
-      "englishName": "Eagle owl",
-      "thaiName": "นกเค้าอินทรียูเรเชีย",
-      "visualToken": "🦉",
-      "category": "birds"
-    },
-    {
-      "id": "Emperor penguin",
-      "englishName": "Emperor penguin",
-      "thaiName": "เพนกวินจักรพรรดิ",
-      "visualToken": "🐧",
-      "category": "birds"
-    },
-    {
-      "id": "european_goldfinch",
-      "englishName": "European goldfinch",
-      "thaiName": "นกโกลด์ฟินช์ยุโรป",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "great_horned_owl",
-      "englishName": "Great horned owl",
-      "thaiName": "นกเค้าใหญ่เขาสั้น",
-      "visualToken": "🦉",
-      "category": "birds"
-    },
-    {
-      "id": "Great tit",
-      "englishName": "Great tit",
-      "thaiName": "นกติ๊ดใหญ่",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "Harpy eagle",
-      "englishName": "Harpy eagle",
-      "thaiName": "นกอินทรีฮาร์ปี",
-      "visualToken": "🦅",
-      "category": "birds"
-    },
-    {
-      "id": "Hoatzin",
-      "englishName": "Hoatzin",
-      "thaiName": "นกโฮแอทซิน",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "indian_peafowl",
-      "englishName": "Indian peafowl",
-      "thaiName": "นกยูงอินเดีย",
-      "visualToken": "🦚",
-      "category": "birds"
-    },
-    {
-      "id": "Jacana",
-      "englishName": "Jacana",
-      "thaiName": "นกอีแจว",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "Moa",
-      "englishName": "Moa",
-      "thaiName": "นกโมอา",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "Roseate spoonbill",
-      "englishName": "Roseate spoonbill",
-      "thaiName": "นกปากช้อนสีชมพู",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "Sandgrouse",
-      "englishName": "Sandgrouse",
-      "thaiName": "นกทราย",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "Scarlet ibis",
-      "englishName": "Scarlet ibis",
-      "thaiName": "นกช้อนหอยสีแดง",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "Snow goose",
-      "englishName": "Snow goose",
-      "thaiName": "ห่านหิมะ",
-      "visualToken": "🪿",
-      "category": "birds"
-    },
-    {
-      "id": "Tawny owl",
-      "englishName": "Tawny owl",
-      "thaiName": "นกเค้าแมวสีน้ำตาล",
-      "visualToken": "🦉",
-      "category": "birds"
-    },
-    {
-      "id": "wandering_albatross",
-      "englishName": "Wandering albatross",
-      "thaiName": "นกอัลบาทรอสพเนจร",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "Atlas moth",
-      "englishName": "Atlas moth",
-      "thaiName": "ผีเสื้อยักษ์แอตลาส",
-      "visualToken": "🦋",
-      "category": "insects"
-    },
-    {
-      "id": "Bombardier beetle",
-      "englishName": "Bombardier beetle",
-      "thaiName": "ด้วงบอมบาร์เดียร์",
-      "visualToken": "🪲",
-      "category": "insects"
-    },
-    {
-      "id": "Bumblebee",
-      "englishName": "Bumblebee",
-      "thaiName": "แมลงภู่",
-      "visualToken": "🐝",
-      "category": "insects"
-    },
-    {
-      "id": "Dung beetle",
-      "englishName": "Dung beetle",
-      "thaiName": "ด้วงมูลสัตว์",
-      "visualToken": "🪲",
-      "category": "insects"
-    },
-    {
-      "id": "Goliath beetle",
-      "englishName": "Goliath beetle",
-      "thaiName": "ด้วงโกไลแอท",
-      "visualToken": "🪲",
-      "category": "insects"
-    },
-    {
-      "id": "Hercules beetle",
-      "englishName": "Hercules beetle",
-      "thaiName": "ด้วงเฮอร์คิวลีส",
-      "visualToken": "🪲",
-      "category": "insects"
-    },
-    {
-      "id": "Leaf insect",
-      "englishName": "Leaf insect",
-      "thaiName": "แมลงใบไม้",
-      "visualToken": "🦗",
-      "category": "insects"
-    },
-    {
-      "id": "Luna moth",
-      "englishName": "Luna moth",
-      "thaiName": "ผีเสื้อลูน่า",
-      "visualToken": "🦋",
-      "category": "insects"
-    },
-    {
-      "id": "Mayfly",
-      "englishName": "Mayfly",
-      "thaiName": "แมลงชีปะขาว",
-      "visualToken": "🪰",
-      "category": "insects"
-    },
-    {
-      "id": "Stick insect",
-      "englishName": "Stick insect",
-      "thaiName": "แมลงกิ่งไม้",
-      "visualToken": "🦗",
-      "category": "insects"
-    },
-    {
-      "id": "Stag beetle",
-      "englishName": "Stag beetle",
-      "thaiName": "ด้วงคีม",
-      "visualToken": "🪲",
-      "category": "insects"
-    },
-    {
-      "id": "Tsetse fly",
-      "englishName": "Tsetse fly",
-      "thaiName": "แมลงวันเซตซี",
-      "visualToken": "🪰",
-      "category": "insects"
-    },
-    {
-      "id": "Weevil",
-      "englishName": "Weevil",
-      "thaiName": "ด้วงงวง",
-      "visualToken": "🪲",
-      "category": "insects"
-    },
-    {
-      "id": "Whitefly",
-      "englishName": "Whitefly",
-      "thaiName": "แมลงหวี่ขาว",
-      "visualToken": "🪰",
-      "category": "insects"
-    },
-    {
-      "id": "blue_ringed_octopus",
-      "englishName": "Blue-ringed octopus",
-      "thaiName": "หมึกสายวงน้ำเงิน",
-      "visualToken": "🐙",
-      "category": "mollusks"
-    },
-    {
-      "id": "Giant squid",
-      "englishName": "Giant squid",
-      "thaiName": "หมึกยักษ์",
-      "visualToken": "🦑",
-      "category": "mollusks"
-    },
-    {
-      "id": "Limpet",
-      "englishName": "Limpet",
-      "thaiName": "หอยฝาเดียวเกาะหิน",
-      "visualToken": "🐚",
-      "category": "mollusks"
-    },
-    {
-      "id": "Pearl oyster",
-      "englishName": "Pearl oyster",
-      "thaiName": "หอยมุก",
-      "visualToken": "🦪",
-      "category": "mollusks"
-    },
-    {
-      "id": "Periwinkle",
-      "englishName": "Periwinkle",
-      "thaiName": "หอยหมวกเจ๊ก",
-      "visualToken": "🐚",
-      "category": "mollusks"
-    },
-    {
-      "id": "Ramshorn snail",
-      "englishName": "Ramshorn snail",
-      "thaiName": "หอยเขาแกะ",
-      "visualToken": "🐌",
-      "category": "mollusks"
-    },
-    {
-      "id": "Whelk",
-      "englishName": "Whelk",
-      "thaiName": "หอยสังข์ทะเล",
-      "visualToken": "🐚",
-      "category": "mollusks"
-    },
-    {
-      "id": "Blue crab",
-      "englishName": "Blue crab",
-      "thaiName": "ปูม้า",
-      "visualToken": "🦀",
-      "category": "crustaceans"
-    },
-    {
-      "id": "Hermit crab",
-      "englishName": "Hermit crab",
-      "thaiName": "ปูเสฉวน",
-      "visualToken": "🦀",
-      "category": "crustaceans"
-    },
-    {
-      "id": "King crab",
-      "englishName": "King crab",
-      "thaiName": "ปูอลาสกา",
-      "visualToken": "🦀",
-      "category": "crustaceans"
-    },
-    {
-      "id": "Mantis shrimp",
-      "englishName": "Mantis shrimp",
-      "thaiName": "กั้งตั๊กแตน",
-      "visualToken": "🦐",
-      "category": "crustaceans"
-    },
-    {
-      "id": "Prawn",
-      "englishName": "Prawn",
-      "thaiName": "กุ้งก้ามกราม",
-      "visualToken": "🦐",
-      "category": "crustaceans"
-    },
-    {
-      "id": "Snow crab",
-      "englishName": "Snow crab",
-      "thaiName": "ปูหิมะ",
-      "visualToken": "🦀",
-      "category": "crustaceans"
-    },
-    {
-      "id": "bactrian_camel",
-      "englishName": "Bactrian camel",
-      "thaiName": "อูฐสองหนอก",
-      "visualToken": "🐫",
-      "category": "mammals"
-    },
-    {
-      "id": "black_footed_ferret",
-      "englishName": "Black-footed ferret",
-      "thaiName": "เฟอร์เร็ตเท้าดำ",
-      "visualToken": "🦦",
-      "category": "mammals"
-    },
-    {
-      "id": "african_fish_eagle",
-      "englishName": "African fish eagle",
-      "thaiName": "นกอินทรีปลาแอฟริกา",
-      "visualToken": "🦅",
-      "category": "birds"
-    },
-    {
-      "id": "american_flamingo",
-      "englishName": "American flamingo",
-      "thaiName": "นกฟลามิงโกอเมริกัน",
-      "visualToken": "🦩",
-      "category": "birds"
-    },
-    {
-      "id": "atlantic_puffin",
-      "englishName": "Atlantic puffin",
-      "thaiName": "นกพัฟฟินแอตแลนติก",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "belted_kingfisher",
-      "englishName": "Belted kingfisher",
-      "thaiName": "นกกระเต็นคาดอก",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "black_swan",
-      "englishName": "Black swan",
-      "thaiName": "หงส์ดำ",
-      "visualToken": "🦢",
-      "category": "birds"
-    },
-    {
-      "id": "common_raven",
-      "englishName": "Common raven",
-      "thaiName": "อีกาดำ",
-      "visualToken": "🐦‍⬛",
-      "category": "birds"
-    },
-    {
-      "id": "great_blue_heron",
-      "englishName": "Great blue heron",
-      "thaiName": "นกกระสาสีน้ำเงินใหญ่",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "green_heron",
-      "englishName": "Green heron",
-      "thaiName": "นกกระสาเขียว",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "kea",
-      "englishName": "Kea",
-      "thaiName": "นกแก้วเคีย",
-      "visualToken": "🦜",
-      "category": "birds"
-    },
-    {
-      "id": "african_spurred_tortoise",
-      "englishName": "African spurred tortoise",
-      "thaiName": "เต่าซูคาตา",
-      "visualToken": "🐢",
-      "category": "reptiles"
-    },
-    {
-      "id": "basilisk_lizard",
-      "englishName": "Basilisk lizard",
-      "thaiName": "กิ้งก่าบาซิลิสก์",
-      "visualToken": "🦎",
-      "category": "reptiles"
-    },
-    {
-      "id": "gharial",
-      "englishName": "Gharial",
-      "thaiName": "ตะโขง",
-      "visualToken": "🐊",
-      "category": "reptiles"
-    },
-    {
-      "id": "leatherback_sea_turtle",
-      "englishName": "Leatherback sea turtle",
-      "thaiName": "เต่ามะเฟือง",
-      "visualToken": "🐢",
-      "category": "reptiles"
-    },
-    {
-      "id": "milk_snake",
-      "englishName": "Milk snake",
-      "thaiName": "งูนม",
-      "visualToken": "🐍",
-      "category": "reptiles"
-    },
-    {
-      "id": "puff_adder",
-      "englishName": "Puff adder",
-      "thaiName": "งูพัฟแอดเดอร์",
-      "visualToken": "🐍",
-      "category": "reptiles"
-    },
-    {
-      "id": "asian_elephant",
-      "englishName": "Asian elephant",
-      "thaiName": "ช้างเอเชีย",
-      "visualToken": "🐘",
-      "category": "mammals"
-    },
-    {
-      "id": "banded_mongoose",
-      "englishName": "Banded mongoose",
-      "thaiName": "พังพอนลาย",
-      "visualToken": "🐾",
-      "category": "mammals"
-    },
-    {
-      "id": "beluga_whale",
-      "englishName": "Beluga whale",
-      "thaiName": "วาฬเบลูกา",
-      "visualToken": "🐋",
-      "category": "mammals"
-    },
-    {
-      "id": "bornean_orangutan",
-      "englishName": "Bornean orangutan",
-      "thaiName": "อุรังอุตังบอร์เนียว",
-      "visualToken": "🦧",
-      "category": "mammals"
-    },
-    {
-      "id": "bottlenose_dolphin",
-      "englishName": "Bottlenose dolphin",
-      "thaiName": "โลมาปากขวด",
-      "visualToken": "🐬",
-      "category": "mammals"
-    },
-    {
-      "id": "brown_hyena",
-      "englishName": "Brown hyena",
-      "thaiName": "ไฮยีนาสีน้ำตาล",
-      "visualToken": "🐾",
-      "category": "mammals"
-    },
-    {
-      "id": "common_wombat",
-      "englishName": "Common wombat",
-      "thaiName": "วอมแบตธรรมดา",
-      "visualToken": "🐾",
-      "category": "mammals"
-    },
-    {
-      "id": "dromedary_camel",
-      "englishName": "Dromedary camel",
-      "thaiName": "อูฐหนอกเดียว",
-      "visualToken": "🐫",
-      "category": "mammals"
-    },
-    {
-      "id": "eastern_grey_kangaroo",
-      "englishName": "Eastern grey kangaroo",
-      "thaiName": "จิงโจ้เทาตะวันออก",
-      "visualToken": "🦘",
-      "category": "mammals"
-    },
-    {
-      "id": "eurasian_otter",
-      "englishName": "Eurasian otter",
-      "thaiName": "นากยุโรป",
-      "visualToken": "🦦",
-      "category": "mammals"
-    },
-    {
-      "id": "golden_lion_tamarin",
-      "englishName": "Golden lion tamarin",
-      "thaiName": "ลิงทามารินสิงโตสีทอง",
-      "visualToken": "🐒",
-      "category": "mammals"
-    },
-    {
-      "id": "harbor_seal",
-      "englishName": "Harbor seal",
-      "thaiName": "แมวน้ำท่าเรือ",
-      "visualToken": "🦭",
-      "category": "mammals"
-    },
-    {
-      "id": "indian_rhinoceros",
-      "englishName": "Indian rhinoceros",
-      "thaiName": "แรดอินเดีย",
-      "visualToken": "🦏",
-      "category": "mammals"
-    },
-    {
-      "id": "japanese_macaque",
-      "englishName": "Japanese macaque",
-      "thaiName": "ลิงกังญี่ปุ่น",
-      "visualToken": "🐒",
-      "category": "mammals"
-    },
-    {
-      "id": "kangaroo_rat",
-      "englishName": "Kangaroo rat",
-      "thaiName": "หนูจิงโจ้",
-      "visualToken": "🐭",
-      "category": "mammals"
-    },
-    {
-      "id": "least_weasel",
-      "englishName": "Least weasel",
-      "thaiName": "เพียงพอนเล็ก",
-      "visualToken": "🐾",
-      "category": "mammals"
-    },
-    {
-      "id": "matschie_s_tree_kangaroo",
-      "englishName": "Matschie's tree-kangaroo",
-      "thaiName": "จิงโจ้ต้นไม้มัตชี",
-      "visualToken": "🦘",
-      "category": "mammals"
-    },
-    {
-      "id": "mountain_gorilla",
-      "englishName": "Mountain gorilla",
-      "thaiName": "กอริลลาภูเขา",
-      "visualToken": "🦍",
-      "category": "mammals"
-    },
-    {
-      "id": "rock_hyrax",
-      "englishName": "Rock hyrax",
-      "thaiName": "ไฮแรกซ์หิน",
-      "visualToken": "🐾",
-      "category": "mammals"
-    },
-    {
-      "id": "sea_otter",
-      "englishName": "Sea otter",
-      "thaiName": "นากทะเล",
-      "visualToken": "🦦",
-      "category": "mammals"
-    },
-    {
-      "id": "spectacled_bear",
-      "englishName": "Spectacled bear",
-      "thaiName": "หมีแว่น",
-      "visualToken": "🐻",
-      "category": "mammals"
-    },
-    {
-      "id": "sunda_pangolin",
-      "englishName": "Sunda pangolin",
-      "thaiName": "ตัวนิ่มซุนดา",
-      "visualToken": "🐾",
-      "category": "mammals"
-    },
-    {
-      "id": "tree_shrew",
-      "englishName": "Tree shrew",
-      "thaiName": "กระแต",
-      "visualToken": "🐾",
-      "category": "mammals"
-    },
-    {
-      "id": "white_handed_gibbon",
-      "englishName": "White-handed gibbon",
-      "thaiName": "ชะนีมือขาว",
-      "visualToken": "🐒",
-      "category": "mammals"
-    },
-    {
-      "id": "african_jacana",
-      "englishName": "African jacana",
-      "thaiName": "นกอีแจวแอฟริกา",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "american_goldfinch",
-      "englishName": "American goldfinch",
-      "thaiName": "นกโกลด์ฟินช์อเมริกัน",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "arctic_tern",
-      "englishName": "Arctic tern",
-      "thaiName": "นกนางนวลแกลบอาร์กติก",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "atlantic_canary",
-      "englishName": "Atlantic canary",
-      "thaiName": "นกคีรีบูนแอตแลนติก",
-      "visualToken": "🐤",
-      "category": "birds"
-    },
-    {
-      "id": "black_crowned_night_heron",
-      "englishName": "Black-crowned night heron",
-      "thaiName": "นกกระสากลางคืนมงกุฎดำ",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "black_necked_grebe",
-      "englishName": "Black-necked grebe",
-      "thaiName": "นกเป็ดผีคอดำ",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "blue_and_yellow_macaw",
-      "englishName": "Blue-and-yellow macaw",
-      "thaiName": "นกมาคอว์สีน้ำเงินเหลือง",
-      "visualToken": "🦜",
-      "category": "birds"
-    },
-    {
-      "id": "brown_booby",
-      "englishName": "Brown booby",
-      "thaiName": "นกบูบีสีน้ำตาล",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "common_swift",
-      "englishName": "Common swift",
-      "thaiName": "นกแอ่นบ้าน",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "crested_penguin",
-      "englishName": "Crested penguin",
-      "thaiName": "เพนกวินหงอน",
-      "visualToken": "🐧",
-      "category": "birds"
-    },
-    {
-      "id": "european_bee_eater",
-      "englishName": "European bee-eater",
-      "thaiName": "นกจาบคายุโรป",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "great_cormorant",
-      "englishName": "Great cormorant",
-      "thaiName": "นกกาน้ำใหญ่",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "greater_flamingo",
-      "englishName": "Greater flamingo",
-      "thaiName": "นกฟลามิงโกใหญ่",
-      "visualToken": "🦩",
-      "category": "birds"
-    },
-    {
-      "id": "harris_s_hawk",
-      "englishName": "Harris's hawk",
-      "thaiName": "เหยี่ยวแฮร์ริส",
-      "visualToken": "🦅",
-      "category": "birds"
-    },
-    {
-      "id": "indian_roller",
-      "englishName": "Indian roller",
-      "thaiName": "นกตะขาบทุ่งอินเดีย",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "mute_swan",
-      "englishName": "Mute swan",
-      "thaiName": "หงส์ใบ้",
-      "visualToken": "🦢",
-      "category": "birds"
-    },
-    {
-      "id": "northern_cardinal",
-      "englishName": "Northern cardinal",
-      "thaiName": "นกคาร์ดินัลเหนือ",
-      "visualToken": "🐦",
-      "category": "birds"
-    },
-    {
-      "id": "african_rock_python",
-      "englishName": "African rock python",
-      "thaiName": "งูหลามแอฟริกา",
-      "visualToken": "🐍",
-      "category": "reptiles"
-    },
-    {
-      "id": "alligator_snapping_turtle",
-      "englishName": "Alligator snapping turtle",
-      "thaiName": "เต่าจระเข้",
-      "visualToken": "🐢",
-      "category": "reptiles"
-    },
-    {
-      "id": "bearded_dragon",
-      "englishName": "Bearded dragon",
-      "thaiName": "กิ้งก่าเครา",
-      "visualToken": "🦎",
-      "category": "reptiles"
-    },
-    {
-      "id": "black_caiman",
-      "englishName": "Black caiman",
-      "thaiName": "เคแมนดำ",
-      "visualToken": "🐊",
-      "category": "reptiles"
-    },
-    {
-      "id": "blue_tongued_skink",
-      "englishName": "Blue-tongued skink",
-      "thaiName": "กิ้งก่าลิ้นสีน้ำเงิน",
-      "visualToken": "🦎",
-      "category": "reptiles"
-    },
-    {
-      "id": "common_snapping_turtle",
-      "englishName": "Common snapping turtle",
-      "thaiName": "เต่ากระดองกัด",
-      "visualToken": "🐢",
-      "category": "reptiles"
-    },
-    {
-      "id": "eastern_green_mamba",
-      "englishName": "Eastern green mamba",
-      "thaiName": "งูแมมบาเขียวตะวันออก",
-      "visualToken": "🐍",
-      "category": "reptiles"
-    },
-    {
-      "id": "green_sea_turtle",
-      "englishName": "Green sea turtle",
-      "thaiName": "เต่าตนุ",
-      "visualToken": "🐢",
-      "category": "reptiles"
-    },
-    {
-      "id": "marine_iguana",
-      "englishName": "Marine iguana",
-      "thaiName": "อีกัวนาทะเล",
-      "visualToken": "🦎",
-      "category": "reptiles"
-    },
-    {
-      "id": "painted_turtle",
-      "englishName": "Painted turtle",
-      "thaiName": "เต่าทาสี",
-      "visualToken": "🐢",
-      "category": "reptiles"
-    },
-    {
-      "id": "panther_chameleon",
-      "englishName": "Panther chameleon",
-      "thaiName": "กิ้งก่าคาเมเลียนแพนเทอร์",
-      "visualToken": "🦎",
-      "category": "reptiles"
-    },
-    {
-      "id": "red_eared_slider",
-      "englishName": "Red-eared slider",
-      "thaiName": "เต่าแก้มแดง",
-      "visualToken": "🐢",
-      "category": "reptiles"
     }
   ]
 }
